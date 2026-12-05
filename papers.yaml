@@ -153204,3 +153204,301 @@ papers:
     and thermal annealing, contributing to increased mechanical stability and structural
     reliability of components produced by additive manufacturing
   venue: riUfes (Universidade Federal do Espírito Santo)
+- title: 'MSDA-YOLO: a multiscale direction-aware network for surface defect detection
+    in arc additive manufacturing'
+  date: 2026-09
+  url: https://doi.org/10.1117/12.3124744
+  category: defects
+  subcategory: defects
+  authors:
+  - Xuze Cai
+  abstract: Wire and arc additive manufacturing (WAAM) enables efficient fabrication
+    of complex metal components, but surface defects can compromise structural integrity.
+    Detecting such defects from point-cloud projection images remains challenging
+    due to low contrast, scale variation, and detail loss. This paper proposes MSDA-YOLO,
+    a multi-scale direction-aware defect detection network based on YOLOv11. The network
+    incorporates a local multi-scale channel– spatial attention mechanism, a multi-pooling
+    direction fusion module, and a direction-aware upsampling module. Experiments
+    on a self-built WAAM dataset and the public NEU-DET dataset show that MSDA-YOLO
+    achieves mAP@0.5 scores of 89.49% and 84.92%, respectively, with an inference
+    speed of 68 FPS, demonstrating superior performance for real-time WAAM surface
+    defect detection.
+  venue: International Conference on Testing Technology and Automation Engineering
+    (TTAE)
+- title: Defect detection in laser melting deposition for improving reliability and
+    quality of additive manufacturing components
+  date: 2026-12
+  url: https://doi.org/10.1007/s12206-026-1037-8
+  category: defects
+  subcategory: defects
+  authors:
+  - Yu Shen
+  abstract: ''
+  venue: Journal of Mechanical Science and Technology
+- title: 'Artificial Intelligence and Machine Learning for Intelligent Quality Assurance
+    and Defect Detection in Additive Manufacturing Processes: A Review'
+  date: 2026-12
+  url: https://doi.org/10.6084/m9.figshare.35170204
+  category: defects
+  subcategory: defects
+  authors:
+  - Mohsen Soori
+  abstract: Additive Manufacturing (AM) enables the production of complex geometries,
+    customized components, and functional parts with reduced material waste. However,
+    variations in process parameters, material characteristics, and machine conditions
+    can cause defects, including porosity, lack of fusion, cracks, delamination, warpage,
+    and dimensional inaccuracies. Conventional quality-assurance methods are mainly
+    based on post-process inspection and are often time-consuming, costly, and unable
+    to prevent defects during fabrication. Artificial Intelligence (AI) and Machine
+    Learning (ML) provide promising approaches for transforming AM quality assurance
+    toward predictive, optimized, and autonomous manufacturing. This review examines
+    AI/ML applications for in situ monitoring, defect detection, quality prediction,
+    process optimization, and adaptive control across major AM technologies. Optical,
+    thermal, melt-pool, acoustic, vibration, and machine-process data are explored
+    for intelligent quality assessment. Supervised and unsupervised learning, artificial
+    neural networks, support vector machines, decision trees, random forests, and
+    convolutional neural networks are discussed for defect classification, feature
+    extraction, and process-state monitoring. Also, AI/ML-based parameter optimization,
+    defect risk assessment, uncertainty quantification, quality decision-making, and
+    closed-loop control for enabling timely corrective actions during the AM process
+    are discussed. Thus, this review highlights the potential of integrating real-time
+    monitoring, predictive analysis, and adaptive control to reduce defect formation
+    and support reliable, scalable, and increasingly autonomous AM systems.
+  venue: Figshare
+- title: A Computer Vision-Based Intelligent Framework for Real-Time Defect Detection
+    and Corrective Control in Fused Filament Additive Manufacturing
+  date: 2026-12
+  url: https://doi.org/10.3390/electronics15235645
+  category: defects
+  subcategory: fdm-process
+  authors:
+  - Dena Bazazian
+  - Adam Sheptienko
+  abstract: Fused filament fabrication (FFF) is widely used in additive manufacturing
+    (AM), but its reliability remains limited by defects such as under-extrusion,
+    over-extrusion, nozzle blockage, stringing, and layer displacement. Undetected
+    failures increase material waste, production time, and manufacturing costs. This
+    paper proposes a cost-effective, vision-guided framework for real-time defect
+    detection and corrective control in desktop-scale FFF systems. The framework integrates
+    RGB image acquisition, image preprocessing, deep learning-based defect detection,
+    temporal verification, and safety-aware decision-making to support closed-loop
+    process monitoring and intervention. A dataset of 6240 annotated images covering
+    six classes, including normal printing, was developed and divided into training,
+    validation, and test sets. Classical computer vision and a YOLO-based detector
+    were evaluated using precision, recall, and F1-score, alongside computational
+    performance and corrective-control measures. On the held-out test set, the YOLO-based
+    detector achieved a precision of 0.89, recall of 0.84, and F1-score of 0.86, outperforming
+    the classical baseline, which achieved 0.78, 0.65, and 0.71, respectively. The
+    framework further incorporates defect-specific responses, including extrusion
+    parameter adjustment, print pausing, and operator notification, with post-intervention
+    visual verification. These results demonstrate the potential of combining low-cost
+    visual monitoring with intelligent corrective decision-making to improve FFF process
+    reliability. The proposed framework provides a practical foundation for more adaptive
+    and autonomous additive manufacturing, although further validation across diverse
+    printers, materials, and operating conditions is required.
+  venue: Electronics
+- title: 'Effect of Infill Pattern and Amount of Boric Acid on the Characterization
+    of Semi‐Solid Extrusion 3D Printed Chitosan Films for Wound Dressing Applications:
+    Optimization by Design of Experiments'
+  date: 2026-12
+  url: https://doi.org/10.1002/pat.70815
+  category: infill
+  subcategory: fdm-process
+  authors:
+  - Ayşe Nur Büke
+  - Müge Kılıçarslan
+  - Osama Ali Hindy
+  abstract: This study aims to develop and systematically optimize boric acid (BA)
+    loaded semi‐solid extrusion (SSE) 3D printed chitosan films using a Central Composite
+    Design (CCD). It investigates the previously unexamined combined effects of the
+    amount of BA (10, 20, and 30 mg) and infill pattern (honeycomb, grid, triangular)
+    on critical film properties. The transition of the infill pattern from triangular
+    to honeycomb and the increase of BA content significantly enhanced thickness,
+    adhesion, mechanical strength, swelling degree. Conversely, extending the diffusion
+    path decreased the drug release. The optimized formulation (honeycomb pattern
+    and 30 mg of BA, desirability 0.762) exhibited 301.67 ± 4.08 μm thickness, 1.30
+    ± 0.03 N adhesiveness, 14.78 ± 1.10 MPa mechanical strength, 726.66 ± 3.07% swelling
+    degree and 38.96 ± 1.06% cumulative release at 15th minute. Micro‐CT confirmed
+    high anisotropy and connectivity of film. DSC and FTIR indicated a molecular interaction
+    between chitosan and BA. Drug release was best fitted by the Weibull model. Antimicrobial
+    tests demonstrated efficacy against both Gram‐positive and Gram‐negative bacteria.
+    By systematically evaluating multiple parameters, CCD‐based design of experiments
+    (DoE) enables precise tailoring of 3D printed film properties and offers a robust
+    strategy for developing optimized pharmaceutical films as potential antimicrobial
+    wound dressings.
+  venue: Polymers for Advanced Technologies
+- title: Study on Low Viscosity and High Toughness Ultraviolet Resin Used in Electronic
+    Encapsulation With Inkjet 3D Printing
+  date: 2026-12
+  url: https://doi.org/10.1002/joep.70000
+  category: sla-dlp
+  subcategory: polymer-materials
+  authors:
+  - Qi Ge
+  - Xiang Zhang
+  - Haiyan Xu
+  abstract: With the miniaturization and increasing integration of electronic devices,
+    packaging technologies are required to achieve more functions within increasingly
+    limited space, thereby imposing higher requirements on packaging materials and
+    fabrication processes. In this study, a low‐viscosity UV‐curable inkjet ink for
+    printed circuit board (PCB) encapsulation and protection was investigated. An
+    orthogonal experimental design was employed using oligomer content, the mass ratio
+    of tetrahydrofurfuryl acrylate (THFA) to 3,3,5‐trimethylcyclohexyl acrylate (TMCHA),
+    and photoinitiator concentration as variables, whereas viscosity, volumetric shrinkage,
+    and toughness were selected as evaluation indices. In addition, the effects of
+    exposure energy density and irradiation time on curing depth were investigated,
+    and the conversion during the curing process was monitored by Fourier transform
+    infrared spectroscopy (FTIR). Water absorption, water contact angle, and adhesion
+    properties were also evaluated. Thermogravimetric analysis was performed on the
+    optimized formulation (S11), which consisted of 15 wt% oligomer, a THFA/TMCHA
+    mass ratio of 1:5, and 1 wt% photoinitiator. The formulation exhibited a T 5%
+    value of 295.2°C, indicating excellent thermal stability. The inkjet printing
+    parameters were subsequently optimized, and an optimum printing voltage of 110
+    V was determined at a printhead temperature of 45°C. The reliability of the S11
+    formulation was further evaluated through surface insulation resistance (SIR)
+    measurements before and after damp‐heat aging, adhesion tests before and after
+    thermal cycling, and salt spray tests. The results demonstrated excellent reliability
+    of the developed material. This study highlights the considerable potential of
+    combining inkjet printing technology with photopolymer materials for electronic
+    packaging applications.
+  venue: Journal of Electronic Packaging
+- title: 'Efficient Image Segmentation for In-Situ Lattice Structure Inspection in
+    Additive Manufacturing: A Comparison Study'
+  date: 2026-11
+  url: https://doi.org/10.1007/978-3-032-44811-8_28
+  category: lattice-design
+  subcategory: defects
+  authors:
+  - Matteo Bugatti
+  - Stefano Raimondo
+  - Marco Grasso
+  abstract: As additive manufacturing (AM) advances in high-value production, efficient
+    methods for process and part qualification are increasingly critical. The geometric
+    complexity enabled by AM necessitates costly inspection techniques that may be
+    impractical for large-scale applications. However, the layerwise nature of AM
+    offers the potential for in-line, in-process qualification using in-situ sensors,
+    enabling early defect detection. This advantage is particularly significant for
+    lattice structures. In laser powder bed fusion (LPBF) images of the solidified
+    layer can be gathered in-situ, during the production of the structure. Image segmentation
+    allows reconstructing the geometry of the printed part on a layer-by-layer basis,
+    and estimate the deviation from the nominal shape, enabling an anticipated detection
+    of distortions and anomalies compared with the current industrial practice. This
+    study explores the potentials of artificial intelligence (AI)-based segmentation
+    and compares it against competitor machine vision techniques. A real case study
+    in metal LPBF of lattice structures is used as a benchmark. Methods are compared
+    in terms of their accuracy and computational efficiency. Guidelines for the selection
+    of most effective methods based on the natural characteristics of the input image
+    data are also discussed.
+  venue: Lecture notes in mechanical engineering
+- title: 'Democratizing Palpation Sensing: A 3D-Printer-Based Toolkit for Accessible
+    Soft-Tissue Stiffness Mapping'
+  date: 2026-12
+  url: https://doi.org/10.1109/toh.2026.3758817
+  category: calibration
+  subcategory: polymer-materials
+  authors:
+  - Doğa Özbek
+  - Marlon Rodriguez-Aparicio
+  - Ewald Ury
+  abstract: Palpation is a simple yet informative method for assessing soft-tissue
+    stiffness. However, quantitative palpation systems often rely on specialized,
+    expensive, or clinically constrained hardware, limiting their accessibility beyond
+    expert settings. This paper introduces a democratized palpation toolkit that repurposes
+    a standard desktop 3D printer as an automated platform for exploring relative
+    soft-tissue stiffness. The system integrates a fully Do-It-Yourself (DIY), modular
+    tactile probe with a quadrant-based design. It uses low-cost and easily replaceable
+    components together with printable mounting hardware compatible with unmodified
+    printers, enabling rapid fabrication and repair of the tactile probe. The toolkit
+    also supports flexible motion configuration through a Python-based graphical interface,
+    through which users can define custom scanning trajectories with low setup overhead.
+    In addition, the system relies on a configuration and calibration pipeline that
+    supports repeatable palpation measurements across both quasi-static indentation
+    and dynamic scanning modes. This allows for complementary characterization of
+    subsurface stiffness variations through spatial response mapping and motion-induced
+    force signatures. Experiments on silicone phantoms with embedded nodules show
+    that the system can differentiate stiffness variations associated with changes
+    in nodule depth, diameter, and count. By focusing on accessibility, reconfigurability,
+    and open workflows rather than clinical-grade instrumentation, this work supports
+    education, research, and early-stage awareness initiatives through affordable
+    and reproducible tactile exploration.
+  venue: IEEE Transactions on Haptics
+- title: Pixel impulse response images and flat-field correction code for four vat
+    photopolymerization 3D printers
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.24762919
+  category: calibration
+  subcategory: sla-dlp
+  authors:
+  - Hannah Eddy
+  - Dallin S. Miner
+  - Sadie Harline
+  abstract: 'This dataset contains the raw irradiance images and flat-field correction
+    code that support Choosing a vat photopolymerization 3D printer for microfluidic
+    device fabrication: a framework based on pixel impulse response, focus, and resin–optics
+    coupling (Eddy et al., submitted to Lab on a Chip). Images were acquired from
+    four vat photopolymerization printers: an Elegoo Mars 4 Ultra (LCD/MSLA), an Anycubic
+    Photon D2 (DLP with XPR pixel shifting), an Asiga MAX X27 (DLP), and a custom
+    High Resolution version 3.3 (HR3.3) Series DLP printer. Four images are provided
+    for each printer: Dark: printer light source off. Records the camera offset and
+    dark signal. Flat: uniform illumination, with the camera raised out of focus to
+    produce an evenly lit field. Single pixel: raw image of one projected pixel at
+    the polymerization plane (the pixel impulse response, PIR). ~100 µm feature: raw
+    image of a square block of pixels about 100x100 µm. All images were acquired with
+    a custom microscope-based calibration system: an Edmund Optics EO-2018 monochrome
+    camera in global-shutter mode, a Thorlabs LA4102 relay lens, and a Nikon Plan
+    Fluor 20× objective. The image scale is 0.217 µm per camera pixel. The included
+    flat_field_correction.ipynb code applies a flat-field correction to remove nonuniformity
+    introduced by the camera and imaging optics, including dark offset, pixel-to-pixel
+    variation in response, and uneven optical throughput: I_corr = (I − D) / (F −
+    D) × mean(F − D) where I is the raw image, D is the averaged dark image, and F
+    is the averaged flat image. Multiplying by mean(F − D) keeps the corrected image
+    on the same intensity scale as the raw data. Averaging many frames for the dark
+    and flat images reduces noise.'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: Design of A Cost-Effective 3D Food Printing System for Personalized Nutrition
+  date: 2025-11
+  url: https://avesis.deu.edu.tr/publication/details/bc9b467f-75b0-4248-88c8-03ff86af7154/oai
+  category: calibration
+  subcategory: fdm-process
+  authors:
+  - Berkay Berk
+  - Elif Çavdaroğlu
+  - Ilhan Sofuoglu
+  abstract: 'Personalized nutrition offers tailored dietary recommendations based
+    on an individual’s genetic, metabolic, andlifestyle characteristics. This approach
+    is gaining increasing attention due to the recognized role of diet indisease prevention
+    and management. Three-dimensional (3D) food printing is an emerging technology
+    capableof creating complex, customized food structures with precise control over
+    composition and texture. It holdssignificant potential for personalized nutrition,
+    enabling the production of foods suited to specific dietary needssuch as allergies,
+    intolerances, or chronic conditions like diabetes and obesity. Moreover, it supports
+    thedevelopment of personalized supplements and medical foods with precise nutritional
+    formulations. However,high costs and limited system integration have hindered
+    widespread adoption. This study aims to design anddevelop a cost-effective, intelligent
+    3D food printing system integrated with a robotic pre-processing unit andautomated
+    control software. The proposed system allows users to remotely upload personalized
+    recipes andproduce food products tailored to individual dietary requirements.
+    The system developed using a modulararchitecture that integrates a robotic pre-processing
+    unit, a multi-material extrusion-based 3D food printer, andsoftware based control
+    interface. The robotic unit handles ingredient sorting, portioning, and temperaturecontrolled
+    pre-treatment before printing. The software layer, developed in C# and ROS (Robot
+    OperatingSystem), automate recipe processing, convert nutritional data into printable
+    parameters, and allow remoteuploads via a secure web platform. Evaluation includes
+    mechanical calibration tests (e.g., layer resolution,printing speed accuracy),
+    and nutritional analyses of printed samples (protein, carbohydrate, and fat retention).
+    System reliability and automation performance were validated through repeated
+    batch trials. Initial prototypingdemonstrated the system’s capability to reproduce
+    personalized recipes with nutrient deviations of less than 5%from target values
+    while maintaining consistent texture. Nutrient preservation efficiency and printing
+    precisionwere assessed through comparative tests against manually prepared samples.
+    Iterative tuning and calibration ofprinting parameters led to a 20% reduction
+    in material waste compared to baseline printing. These outcomesconfirm the system’s
+    feasibility and usability. This study introduces a novel, software controlled
+    approach to 3Dfood printing with integrated robotic automation and remote personalization
+    capabilities. With no comparablesystem currently available on the market, it represents
+    a significant step toward affordable, data-informedprecision nutrition. As the
+    global 3D food printing market is projected to grow at a 57.5% CAGR by 2027, thisinnovation
+    aligns with the increasing demand for sustainable, personalized food technologies,
+    offering broadsocietal, health, and economic benefits. Keywords: personalized
+    nutrition, 3D food printing, precision nutrition, smart food technology'
+  venue: Dokuz Eylül University - AVESIS
