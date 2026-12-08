@@ -161325,3 +161325,673 @@ papers:
     aided the growth and effectiveness of the journal. Now, it is the ti'
   doi: 10.1186/1749-7922-1-19
   venue: World Journal of Emergency Surgery
+- title: Improved Material Characterization of Fused Deposition Modelling Printed
+    Parts
+  date: 2026-01
+  url: https://www.croris.hr/crosbi/publikacija/resolve/croris/982415
+  category: fdm-process
+  subcategory: fdm-process
+  authors:
+  - Ivan Goran Kovačić
+  - Maja Dundović
+  - Željko Vrcan
+  abstract: Fused deposition modelling (FDM) is one of the most widely used additive
+    manufacturing technologies due to its cost efficiency, accessibility, and operational
+    flexibility. However, FDM – produced components show distinct anisotropy and layer-dependent
+    variations of mechanical properties, complicating accurate prediction of material
+    behavior. The objective of this study is the research into the influence of key
+    FDM process parameters, notably build orientation, printer configuration, and
+    interlayer deposition time, on the mechanical performance of both PLA and PETG
+    specimens. Young’s modulus, ultimate tensile strength, and interlayer bonding
+    strength (IBS) were determined by tensile testing performed in accordance with
+    the ISO 527 standard. The results have indicated that prolonged layer deposition
+    intervals increase cooling and thermal dissipation times between successive layers,
+    leading to reduced interlayer adhesion and weakened bonding integrity. Furthermore,
+    a finite element analysis (FEA) model was developed based on the results of microstructural
+    analysis to accuratly capture the anisotropic and non – linear mechanical response
+    of FDM – printed structures. The scientific contribution of this research will
+    be in the improvement of predictive modelling and optimization of FDM process
+    parameters, offering practical guidelines for enhancing interlayer bonding, structural
+    reliability, and overall improved performance of printed components.
+  venue: CROSBI - Croatian Scientific Bibliography (CroRIS)
+- title: Підвищення точності розмірів деталей з технічних пластиків, виготовлених
+    на 3D-принтерах методом наплавлення
+  date: 2026-06
+  url: https://doi.org/10.32515/2664-262x.2026.14(45).41-52
+  category: fdm-process
+  subcategory: fdm-process
+  authors:
+  - П. М. Єрьомін
+  - Andrii Kyrychenko
+  - Andrii Hrechka
+  abstract: Досліджено сучасний стан використання адитивних FDM-технологій 3D-друку
+    під час виготовлення охоплюємих та охоплюючих деталей із технічних пластиків.
+    Обґрунтовано можливість підвищення геометричної точності виготовлення пластикових
+    виробів шляхом застосування вдосконаленого процесу 3D-друку. Запропоновано покращену
+    методику оцінювання якості виготовлених виробів, зокрема відповідності їх фактично
+    отриманих геометричних параметрів заданим у спеціально розробленій 3D-моделі.
+    Також розроблено рекомендації щодо вибору режимів 3D-друку та адаптованих технологічних
+    підходів до виготовлення деталей із різних марок технічних пластиків.
+  venue: Central Ukrainian Scientific Bulletin Technical Sciences
+- title: Cost Model Framework for Pieces Additively Manufactured in Fused Deposition
+    Modeling for Low to Medium Batches
+  date: 2024-02
+  url: https://doi.org/10.1089/3dp.2022.0044
+  category: fdm-process
+  subcategory: fdm-process
+  authors:
+  - Mario Enrique Hernández Korner
+  - María Pilar Lambán
+  - José Antonio Albajez
+  abstract: The cost impact of implementing additive manufacturing (AM) in the fabrication
+    process is nowadays an issue. The scope of this research is to establish a cost
+    model framework that can predict the cost of a piece in a low to medium batch
+    considering fused deposition modeling (FDM) printing parameters. Every enterprise
+    wants to increase its internal capabilities for tools, prototypes, and the production
+    of pieces for maintenance purposes. FDM is an AM technology increasingly used
+    in aerospace, automotive, and many other sectors. The research methodology consists
+    of developing a cost model based on the extrusion-type AM process for any given
+    machine characteristics and comparing the cost per piece based on diverse lot
+    sizes and raw materials. Two test cases were simulated to show the usefulness
+    of the cost model, one with a conventional polymer material (acrylonitrile butadiene
+    styrene) and another with a high-performance material (polyetheretherketone);
+    materials with very different costs, machine technical requirements, and energy
+    consumption. The framework could be used to predict the best machine size and
+    material type that could be suitable for a certain situation. The strength of
+    our approach lies in the energy cost calculus, which is dependent on machine capabilities
+    and size.
+  venue: 3D Printing and Additive Manufacturing
+- title: Optimization and ANFIS Predictive Modeling of Additive Manufacturing (Fused
+    Deposition Modeling) for PLA Material
+  date: 2024-12
+  url: https://doi.org/10.4271/2024-28-0240
+  category: fdm-process
+  subcategory: fdm-process
+  authors:
+  - Thejasree Pasupuleti
+  - Manikandan Natarajan
+  - Jothi Kiruthika
+  abstract: Additive Manufacturing (AM), specifically Fused Deposition Modeling (FDM),
+    has become a revolutionary technology for creating intricate shapes using different
+    materials. Polylactic Acid (PLA) is a biodegradable thermoplastic that is commonly
+    used in additive manufacturing (AM) because of its environmentally friendly properties,
+    affordability, and ease of use. The objective of this study is to optimize the
+    FDM parameters for PLA material and create predictive models using the Adaptive
+    Neuro-Fuzzy Inference System (ANFIS) to forecast printing performance. An investigation
+    was carried out through experimental trials to examine the impact of important
+    FDM parameters, such as layer thickness, infill density, printing speed, and nozzle
+    temperature, on critical outcomes such as dimensional accuracy, surface finish,
+    and mechanical properties. The utilization of design of experiments (DOE) methodology
+    enabled a methodical exploration of parameters. A predictive model using ANFIS
+    was created to forecast printing performance by utilizing input parameters. The
+    results demonstrated the effectiveness of the ANFIS predictive models in accurately
+    predicting printing performance for PLA material. The models offer valuable insights
+    into the most effective parameter configurations for maximizing printing efficiency
+    and ensuring high-quality parts. This study enhances the comprehension of Fused
+    Deposition Modeling (FDM) for Polylactic Acid (PLA) material and provides a useful
+    tool for optimizing the manufacturing process. Manufacturers can improve printing
+    productivity and quality by utilizing ANFIS predictive models. This will help
+    promote the wider use of FDM technology in different industries such as prototyping,
+    manufacturing, and healthcare.
+  venue: SAE technical papers on CD-ROM/SAE technical paper series
+- title: Real-time Defect Detection for Fused Deposition Modeling based on Machine
+    Learning
+  date: 2024-10
+  url: https://doi.org/10.1109/uv63228.2024.11189134
+  category: fdm-process
+  subcategory: fdm-process
+  authors:
+  - Wenqiang Ge
+  - Longfei Zhou
+  - Hao Zhang
+  abstract: FDM (Fused Deposition Modeling) 3D printing technology, as a type of additive
+    manufacturing technology, is widely used in industrial production and scientific
+    research and education. However, many potential problems in the printing process,
+    such as nozzle clogging and material supply interruption, often lead to printing
+    failure, which seriously affects productivity. In order to solve these problems,
+    this paper proposes an artificial intelligence model RAN based on ResNet_50, which
+    realizes the integration of ResNet_50 and Alex net model for detecting defects
+    in the FDM 3D printing process. By introducing the time window strategy in the
+    RAN model, the prediction level is smoother by modifying the model to improve
+    the accuracy on the one hand and at the same time by introducing the time window
+    strategy in the RAN model. Finally, the classification ability of the two types
+    of images in the data is compared, pointing out the deficiencies in the model,
+    and future models can be more diversified to collect information in order to have
+    better classification ability.
+  venue: International Conference on Universal Village (UV)
+- title: Textile Fibers in 3D Printing
+  date: 2024-01
+  url: https://doi.org/10.2478/9788367405355-016
+  category: polymer-materials
+  subcategory: fdm-process
+  authors:
+  - Eugen Constantin Ailenei
+  - Carmen Tiţă
+  - Carmen Loghin
+  abstract: 'Rapid prototyping, as the concept of 3D printing was first defined by
+    Dr. Hiedo Kodama in 1980, and later in 1986 with Chuck Hull''s first patent for
+    stereo lithography, will open the door to an entire industry. Interest in new
+    prototyping methods was evolved in the late 1980s with the development and patenting
+    of new techniques such as Carl Deckard''s selective laser synthesis (SLS) and
+    Scott Crump''s fused deposition modelling. Dr Adrian Bowyer and the open source
+    RepRap project in 2005, as well as the public domain entry of many of the patents
+    filed in the 1980s, have triggered exponential growth in the market and interest
+    in developing new 3D printing machines and materials for use in prototyping. Becoming
+    an accessible technology but also thanks to its standardization, since 2009 3D
+    printing has turned into a real industry. The main advantages that have led to
+    the widespread adoption of the technology are mainly related to the ease with
+    which one can go from the initial idea to the final product in just a few hours
+    with great design freedom, low labour, energy and raw material costs. Depending
+    on the type of printing, different raw materials are used: traditional petroleum-based
+    polymers, such as polypropylene (PP), polyvinyl chloride (PVC), and polyethylene
+    (PE), polylactic acid (PLA), acrylonitrile butadiene styrene (ABS), nylon, natural
+    polymer and hydrogels. Various additives, plasticisers and fillers have been developed
+    to optimise the print quality in order to improve the crystallisation, flowability,
+    toughness properties and reduce the glass transition period and melting temperature
+    of the polymer matrix used in 3D printing. Textile fibres play an important role
+    in the category of fillers designed to improve both the physical-mechanical properties
+    and the biodegradability of prints. Research on this topic is diverse and addresses
+    different categories of natural and synthetic fibres found in continuous yarns
+    or filaments, fibres and nanofibres used in blends in composites for 3D printing.
+    Through this paper, we want to review the research carried out until now, in which
+    textile fibers are used in 3d printing with the aim of identifying opportunities
+    for further research and new directions.'
+  venue: Sciendo eBooks
+- title: Analysis of the Influence of Infill Density and Infill Geometry on the Tensile
+    Strength of PLA Structures Filled with Photopolymer Resin
+  date: 2026-01
+  url: https://www.croris.hr/crosbi/publikacija/resolve/croris/968104
+  category: infill
+  subcategory: fdm-process
+  authors:
+  - Luka Brčić
+  - Ivan Grgić
+  - Jure Marijić
+  abstract: Additive manufacturing technologies enable the production of components
+    with complex geometries while minimizing material consumption and providing a
+    high degree of design flexibility. One of the major challenges remains improving
+    the mechanical properties of parts manufactured using the Fused Deposition Modeling
+    (FDM) process. This study investigates the influence of photopolymer resin on
+    the tensile strength of PLA structures produced by FDM technology. The research
+    is based on the concept of a hybrid structure in which PLA serves as the load-bearing
+    matrix, while the photopolymer resin fills the internal infill cells. The experiment
+    was designed using a 3² full factorial design of experiments (DOE). The selected
+    input parameters were infill density (12.5%, 25%, and 50%) and infill geometry
+    (Grid, Triangle, and Tri-Hexagon), while tensile strength was considered the output
+    parameter. A total of 27 specimens were manufactured and tested. The specimens
+    were produced from PLA material using the FDM process, after which their internal
+    cells were filled with photopolymer resin and cured under UV radiation. The highest
+    average tensile strength was achieved by specimens with a Grid infill pattern
+    and an infill density of 25%, reaching 22.25 MPa. The lowest tensile strength
+    was recorded for specimens with a Tri-Hexagon infill pattern and an infill density
+    of 50%, with a measured value of 12.70 MPa. Fractographic analysis revealed the
+    presence of porosity and cavities within the cured resin, indicating that the
+    filling and curing processes have a significant influence on the mechanical properties
+    of the manufactured specimens. The obtained results demonstrate that both infill
+    density and infill geometry have a significant effect on the tensile strength
+    of hybrid PLA–photopolymer structures. The study demonstrates the potential of
+    hybrid additive manufacturing approaches and highlights the need for further optimization
+    of the resin filling and curing processes in order to achieve improved mechanical
+    properties of the fabricated structures.
+  venue: CROSBI - Croatian Scientific Bibliography (CroRIS)
+- title: Material Characterization of FDM-Printed PLA Parts of FDM-Printed PLA Parts
+  date: 2026-01
+  url: https://www.croris.hr/crosbi/publikacija/resolve/croris/982413
+  category: strength
+  subcategory: fdm-process
+  authors:
+  - Ivan Goran Kovačić
+  - Maja Dundović
+  - Željko Vrcan
+  abstract: Fused deposition modelling (FDM) is a widely adopted additive manufacturing
+    (AM) technique known for its accessibility and versatility. However, FDM parts
+    exhibit anisotropy and layer-dependent variability in mechanical properties, complicating
+    material behavior prediction. In this study, the effect of the following key FDM
+    parameters, build orientation, printer setup, and layer deposition time on the
+    mechanical performance of PLA specimens, will be examined. Standard ISO 527 tensile
+    tests were performed, and the values of Young’s modulus, ultimate tensile strength,
+    and interlayer bonding strength (IBS) were obtained. The analysis has shown that
+    increased layer laying times result in increased cooling between layers, which
+    in turn reduces IBS and interlayer adhesion. A finite element (FEA) numerical
+    model that accurately represents the anisotropic and nonlinear response of printed
+    parts has been developed based on microstructural analysis. The findings are expected
+    to enable predictive modelling and optimization of FDM process parameters and
+    provide practical guidelines for improved interlayer bonding and overall print
+    reliability.
+  venue: CROSBI - Croatian Scientific Bibliography (CroRIS)
+- title: Topology optimization for additive manufacturing
+  date: 2024-01
+  url: https://www.croris.hr/crosbi/publikacija/resolve/croris/867751
+  category: topology-optimization
+  subcategory: topology-optimization
+  authors:
+  - Damir Godec
+  - Mario Brozović
+  - Jelena Širjan
+  abstract: Topology optimization (TO) is one of the most powerful tools when designing
+    products intended for additive manufacturing (AM) because it enables weight reduction
+    while simultaneously maintaining or even increasing the performance of additively
+    manufactured products. This saves resources, primarily used material, and depending
+    on the application, energy savings, which is most obvious in the field of transport/mobility,
+    better ergonomics, customisation to users, etc. The TO procedure implies the implementation
+    of a computer simulation of the behaviour of the future product under given boundary
+    conditions and with the set optimization criteria. Today, several commercial computer
+    programs can be used for this purpose. The paper will present the basics of topology
+    optimization as well as application examples with the indicated advantages.
+  venue: CROSBI - Croatian Scientific Bibliography (CroRIS)
+- title: A geometric approach for controlling local overheating in topology optimization
+    for additive manufacturing
+  date: 2026-06
+  url: https://resolver.tudelft.nl/f1ed95f1-903a-4b59-82a5-de935a794bcb
+  category: topology-optimization
+  subcategory: defects
+  authors:
+  - M.N.S. DAS
+  abstract: Additive manufacturing (AM) has revolutionized part manufacturing, offering
+    unprecedented design freedom and the ability to fabricate intricate structures.
+    Computational design methods like topology optimization (TO) effectively capitalize
+    on AM's design freedom. However, manufacturability constraints must be considered
+    to ensure reliable manufacturing. A significant constraint is local overheating,
+    prevalent in metal additive manufacturing, leading to defects, part distortion,
+    and diminished mechanical properties. While overhangs are commonly associated
+    with overheating, they are not the only geometric features prone to overheating.
+    This thesis addresses the overheating issue in topology optimization by a novel
+    geometric approach. Specifically, we propose to estimate the local conductivity
+    around each element by evaluating the material distribution in its vicinity. This
+    is then used to generate a pseudo temperature field (i.e., hotspot map) to assess
+    overheating risks. Formulated as a constraint in topology optimization, our approach
+    creates optimized structural layouts free of local overheating during additive
+    manufacturing. Additionally, the approach is implemented in space-time topology
+    optimization, limiting overheating risks by simultaneous optimization of structural
+    layout and fabrication sequence. Compared with existing overheating prevention
+    methods, the geometry-based constraint demonstrates significant computational
+    advantages. Transient thermal AM simulations were conducted on the final designs
+    obtained using the physics-based method from the literature and the novel geometry-based
+    overheating prevention method. The numerical results have shown that the proposed
+    geometric approach is efficient and effective in controlling local overheating
+    in topology optimization for metal additive manufacturing.
+  venue: Research Repository (Delft University of Technology)
+- title: Topology optimization of load bearing structures accounting for additive
+    manufacturing induced mechanical anisotropy
+  date: 2025-06
+  url: https://doi.org/10.1088/1742-6596/3043/1/012075
+  category: topology-optimization
+  subcategory: strength
+  authors:
+  - Shuinan Liu
+  abstract: Additive Manufacturing (AM) has gained increasing attention in a wide
+    range of industries due to its ability to create complex, customized geometries
+    that are not possible with conventional manufacturing methods. However, the anisotropy
+    of AM materials generated during layer-by-layer manufacturing often leads to suboptimal
+    mechanical properties of structures designed and optimized by assuming mechanical
+    isotropy. Current research aimed at additive manufacturing rarely takes into account
+    its anisotropy. This study proposes a new approach for topology optimization of
+    load bearing structures accounting for the anisotropy of AM materials, and it
+    was validated by modelling and optimization of the classical MBB and cantilever
+    beams. By adjusting the material orientation (determined by the printing direction)
+    from 0° to 90°, it was found that the AM printing direction significantly affects
+    the mechanical performance of the load bearing structure. The results show that
+    for MBB bridges, a printing angle of 60° to the horizontal direction leads to
+    the highest structural stiffness, while 0° is the optimal printing angle for a
+    cantilever beam. This implies that taking into consideration the AM induced mechanical
+    anisotropy in the design of AM materials and structures is valuable for the design
+    of more efficient and high-performance AM structures.
+  venue: Journal of Physics Conference Series
+- title: Simulation of Additively Manufactured Auxetic Lattice Structures for the
+    Estimation of Energy Absorption and Dissipation Potentials
+  date: 2025-09
+  url: https://elib.dlr.de/219080/1/2025_11_15_master_thesis_hugo_pamies.pdf
+  category: lattice-design
+  subcategory: polymer-materials
+  authors:
+  - Pamies Moreno, Hugo
+  abstract: 'This thesis investigates the potential of additively manufactured auxetic
+    lattice structures for energy absorption and dissipation with a particular emphasis
+    on their crashworthiness performance. Auxetic materials, characterized by their
+    negative Poisson’s ratio, possess peculiar deformation mechanisms that cause lateral
+    contraction under compression, sugesting potential advantages for energy absorption.
+    Three thermoplastic polymers were selected to explore the influence of mechanical
+    properties on the acquirable performance: TPU, PP, and PA12, which were characterized
+    through mechanical testing following ISO standards for tension and compression.
+    High Speed Sintering (HSS) manufacturing was used to produce specimens and the
+    auxetic structures. From the test data, material models were developed and validated
+    in LS-DYNA, progressing from simple piecewise linear plasticity (MAT_024) to an
+    advanced compression-tension differentiated model (MAT_124). A parametric numerical
+    investigation was carried out in order to evaluate the influence of several design
+    variables on the energy absorption capability of the auxetics. The study included
+    the effects of unit cell base size, relative strut thickness, loading orientation,
+    and material selection on performance metrics such as Specific Energy Absorption
+    (SEA), Peak Crushing Force (PCF), and Mean Crushing Force (MCF). The results demonstrated
+    a 25% higher SEA in 3D reentrant structures loaded at 90° compared to the standard
+    orientation, and an optimal relative thickness of 10% of the base size. Energy
+    dissipation mechanisms were quantified by analyzing both stored elastic energy
+    and irreversibly dissipated energy through loading-unloading simulations. PA12
+    presented the highest dissipation ratio (96%) due to failure, while TPU showed
+    predominantly elastic behavior, and PP provided an intermediate performance, but
+    the highest overall SEA. A comparative analysis later revealed superior crashworthiness
+    in conventional lattice architectures. Similarly, 2D honeycomb and extruded reentrant
+    structures outperformed their 3D counterparts, achieving higher SEA values, but
+    at the cost of increased structural mass. This research establishes a methodology
+    for the design, manufacturing, and simulation of auxetic structures for crash
+    applications. The study provides valuable insights into their trade-offs in terms
+    of structural performance, providing guidance for future accurate simulations
+    of HSS 3D printed crash structures and lattices.'
+  venue: elib (German Aerospace Center)
+- title: 'TARTAN: a transparent, calibratable device for controlled fibre transfer
+    experiments and reproducible ground-truth data generation'
+  date: 2026-12
+  url: https://doi.org/10.1016/j.forsciint.2026.113226
+  category: calibration
+  subcategory: supports
+  authors:
+  - Virginie Galais
+  - Cameron Anderson
+  - Niamh Nic Daéid
+  abstract: Controlled transfer experiments are essential for investigating the mechanisms
+    that govern the transfer and persistence of fibres in forensic science. Such experiments
+    require precise and reproducible control of contact parameters; however, purpose-built
+    devices for controlled transfer studies are sparse, with available approaches
+    largely limited to tailored laboratory setups or industrial abrasion testers that
+    are not specifically designed for forensic science. Building on previous work,
+    this paper presents TARTAN ( T ransfer A pparatus for R epetitive T actile A pplication
+    and N ormalisation), an updated fibre transfer device developed from the repurposed
+    motion system of a consumer-grade 3D printer. The system combines mechanical components
+    with programmable motion control to enable repeatable and configurable transfer
+    conditions while reducing development costs and reliance on custom-built hardware.
+    Key design choices, calibration workflows, and motion-control strategies are described,
+    alongside an evaluation of system repeatability and stability under repeated operation.
+    By enabling well-documented and reproducible experiments, TARTAN could also support,
+    in future, the generation of ground-truth datasets for the development, testing,
+    and evaluation of artificial intelligence and algorithmic approaches in forensic
+    science. TARTAN therefore provides a flexible and transparent device for fibre-transfer
+    and persistence research and supports improved methodological consistency in experimental
+    forensic studies.
+  venue: Forensic Science International
+- title: All-in-a-syringe electrochemical detection and remediation of emerging pollutants
+    in wastewater via fractional 3D printing and recycled adsorbents
+  date: 2026-12
+  url: https://doi.org/10.1016/j.talanta.2026.131063
+  category: quality-control
+  subcategory: polymer-materials
+  authors:
+  - Chiara Del Gaudio
+  - Ada Raucci
+  - Panagiota M. Kalligosfyri
+  abstract: The integration of sample treatment and detection into compact analytical
+    platforms is highly desirable for management of emerging contaminants. Here, we
+    report an all-in-a-syringe approach to remediate and monitor sulfamethoxazole
+    within a single, miniaturized workflow. The platform was fabricated by fractional
+    3D printing through programmed print–pause sequences, enabling the in-situ incorporation
+    and encapsulation of functional materials that cannot be directly processed by
+    conventional additive manufacturing. Waste-derived sulfonated polystyrene (sPS)
+    microspheres, obtained from recycled yogurt containers, were embedded as active
+    adsorbents, while paper-based layers provided filtration and fluid-distribution
+    functions. Sulfamethoxazole (SMX), selected as a model emerging contaminant, was
+    used to optimize and validate the remediation process. Adsorption conditions were
+    systematically investigated by design of experiments, yielding efficient SMX removal
+    while confining the particulate sorbent within a dedicated compartment and eliminating
+    post-treatment adsorbent recovery. The syringe configuration enables direct processing
+    and transfer of the treated sample to a screen-printed electrochemical sensor,
+    providing quantitative evaluation of residual SMX down to legal limit ca. 100
+    nM and, consequently, remediation efficiency. By coupling sample remediation and
+    electrochemical detection in an all-in-a-syringe workflow, this strategy transforms
+    a conventional sampling tool into a compact sample-to-answer analytical platform.
+    The combination of recycled functional materials, fractional additive manufacturing,
+    and electrochemical sensing provides a versatile route toward portable systems
+    incorporating circular-material valorization for the on-site monitoring and treatment
+    of emerging contaminants in water.
+  venue: Talanta
+- title: A Brief Review on Materials and Printing Processes Employed in 3D Fiber Reinforced
+    Concrete for Environmental Sustainability
+  date: 2026-07
+  url: https://doi.org/10.1956/jge.v22i3.948
+  category: composites
+  subcategory: fdm-process
+  authors:
+  - Jyothi kumari Ganta
+  abstract: 3D-printed concrete, a transformative technology in the construction field
+    offering design, flexibility, labor efficiency, allows complex shapes and is more
+    sustainable as it reduces material waste, minimizes formwork, architectural freedom,
+    and energy consumption compared to conventional concrete. Conventional concrete
+    is strong and reliable but completely depends on formwork which requires more
+    labor and results in material waste and carbon emissions. It posses higher compressive
+    strength but lower tensile strength which will be overcome by introducing fibers
+    and the product will emerge as Fiber Reinforced Concrete (FRC). Several reviews
+    were conducted on 3D Fiber Reinforced Concrete (3DFRC) and among those extrusion-based
+    printing technique, binder jetting and spray-based techniques were employed. However,
+    extrusion-based printing technique was significant. Several researchers continued
+    their studies using wide range of fibers like steel, carbon etc., which can provide
+    significant gains in strength and ductility and their impacts on printability,
+    mechanical and durability properties. But basalt fibers offer superior durability
+    in marine environments. The use of supplementary cementitious materials (SCMs)
+    such as recycled aggregates, waste materials like fly-ash, GGBS, Rice husk ash
+    can cause environmental sustainability by reducing higher quantity of cement for
+    minimizing carbon emissions. Some studies related to Life cycle assessments (LCAs)
+    for potential environmental benefits were also carried out.. Absence of conventional
+    reinforcement in printed elements pose structural challenges in tensile and flexural
+    capacities. To mitigate limitations and to enhance characteristics viz., ductility,
+    crack control, and post-crack toughness the technique of fiber reinforcement has
+    become a remarkable strategy. In the present scenario, fibers from synthetic to
+    high-performance materials like basalt and Carbon, plant-based and recycled fibers
+    are being used as fillers in 3D concretes. The present review clearly explains
+    the advancements made in (3DFRC) and the interplay between printing methods, fiber
+    types, and environmental sustainability. Fiber-matrix interfaces, development
+    of multi-scale reinforcement strategies, and establishment of design guidelines
+    for structural 3DFRC elements need to be prioritized for future directions in
+    this field.
+  venue: Journal of Global Economy
+- title: Additive manufacturing for Industry 4.0
+  date: 2026-01
+  url: https://doi.org/10.1016/b978-0-443-54019-6.00005-4
+  category: fleet-management
+  subcategory: fdm-process
+  authors:
+  - Abid Haleem
+  - Mohd Javaid
+  abstract: ''
+  venue: Elsevier eBooks
+- title: ADDITIVELY MANUFACTURED FAÇADES From stress fields to AI-assisted toolpaths
+  date: 2026-05
+  url: https://uwe-repository.worktribe.com/output/16845365
+  category: fleet-management
+  subcategory: polymer-materials
+  authors:
+  - Tavs Jørgensen
+  - Nzar Naqeshbandi
+  - Francisco Sierra
+  abstract: Large-format additive manufacturing (LFAM) enables customised façade components,
+    but printable infill must satisfy structural, material, and fabrication constraints.
+    This research presents a digital workflow for additive-manufactured (AM) façade
+    panels, see Fig.1., by linking structural simulation, stress-informed infill optimisation,
+    and LFAM fabrication constraints. The workflow explores how AI-assisted platforms,
+    such as AiBuild OS and AiBuild CAM, can support robotic additive manufacturing
+    through toolpath generation, printability checking, process planning, and fabrication
+    automation.
+  venue: UWE Research Repository (UWE Bristol)
+- title: A novel wire arc additive and subtractive hybrid manufacturing process optimization
+    method
+  date: 2025-02
+  url: https://journal.hep.com.cn/jseu/EN/10.3969/j.issn.1003-7985.2025.01.014
+  category: fleet-management
+  subcategory: polymer-materials
+  authors:
+  - Yiming GUO
+  - Wanyuan ZHANG
+  - Mingkun XIAO
+  abstract: A reasonable process plan is an important basis for implementing wire
+    arc additive and subtractive hybrid manufacturing (ASHM), and a new optimization
+    method is proposed. Firstly, the target parts and machining tools are modeled
+    by level set functions. Secondly, the mathematical model of the additive direction
+    optimization problem is established, and an improved particle swarm optimization
+    algorithm is designed to decide the best additive direction. Then, the two-step
+    strategy is used to plan the hybrid manufacturing alternating sequence. The target
+    parts are directly divided into various processing regions; each processing region
+    is optimized based on manufacturability and manufacturing efficiency, and the
+    optimal hybrid manufacturing alternating sequence is obtained by merging some
+    processing regions. Finally, the method is used to outline the process plan of
+    the designed example model and applied to the actual hybrid manufacturing process
+    of the model. The manufacturing result shows that the method can meet the main
+    considerations in hybrid manufacturing. In addition, the degree of automation
+    of process planning is high, and the dependence on manual intervention is low.
+  venue: Journal of Southeast University (English Edition)
+- title: Automated Spray Deposition Platform for Additive Manufacturing of P(VDF-TrFE
+    CTFE) Actuators
+  date: 2026-06
+  url: https://resolver.tudelft.nl/8348ea1f-289c-4bc5-a031-455cd6efdcec
+  category: fleet-management
+  subcategory: polymer-materials
+  authors:
+  - S.R. IJssel de Schepper
+  abstract: Unlike conventional actuators, unimorph bending cantilever actuators rely
+    on deformation of bulk material, and therefore require no complex mechanisms or
+    moving components. This allows for simple fabrication, and makes them suitable
+    for miniaturisation. This enables various applications not feasible or practical
+    with conventional actuators, including microrobots, embedded sensing, deformation
+    control, and vibration suppression. Conventional methods used in EAP actuator
+    manufacturing include screen printing, spin coating, and photolithography. These
+    methods are implemented manually, and are not suitable for development of tailored
+    designs. Inkjet printing has shown to be successful in automation and fabrication
+    of tailored designs, but is limited to deposition of material within a narrow
+    range of rheological properties. Spray deposition has been successfully used in
+    EAP manufacturing, but was implemented manually, lacking the repeatability and
+    precision of automation. The objective of this study is to develop an platform
+    and process for automated manufacturing of EAP actuators with both single and
+    multiple active layers. An additive manufacturing platform was designed and built
+    based on a 3D printer platform and two fluid atomizer. The resulting platform
+    is capable of printing at resolution of >0.5 mm and capable of atomizing polymer
+    solutions with loading factor of 7% at a cost of <€1000. Using the platform, unimorph
+    bending cantilever actuators with single and multiple active layers were manufactured
+    based on the P(VDF- TrFE-CTFE) EAP and carbon black electrodes. The actuators
+    dimensions were 18x4 mm, whereas 17.5x3 mm was the active area covered by the
+    top electrode. The fabricated actuators achieved maximum steady state deflection
+    of 720 μm at 440V. This represents a 149% improvement in deflection, and a 139%
+    improvement in strain per volt compared to actuators of similar dimensions and
+    materials from previous studies. The platform’s ability for repeatable deposition
+    of materials with wide range of material properties at multi scale resolution
+    and deposition rates, combined with low cost and simplicity, offers great outlooks
+    for additive manufacturing of EAP actuators of both ionic and electronic type,
+    and other stimuli-responsive devices.
+  venue: Research Repository (Delft University of Technology)
+- title: Tailored anisotropic tensile properties and enhanced wear resistance of annealed
+    FDM-printed CF/POSS/PEKK composites
+  date: 2026-12
+  url: https://doi.org/10.1016/j.compositesa.2026.110501
+  category: post-processing
+  subcategory: fdm-process
+  authors:
+  - Jiaju Hu
+  - Pin Wen
+  - Zhifeng Huang
+  abstract: ''
+  venue: Composites Part A Applied Science and Manufacturing
+- title: 'Optimizing Annealing Conditions for FDM-Printed PET-CF Composites: An Integrated
+    Statistical Modelling and Multi-Criteria Decision-Making Approach with Long-Term
+    Evaluation of Mechanical Properties and Dimensional Stability'
+  date: 2026-12
+  url: https://doi.org/10.3390/app162311919
+  category: post-processing
+  subcategory: fdm-process
+  authors:
+  - Kenan Muhamedagić
+  - Maida Cohodar
+  - Đerzija Begić-Hajdarević
+  abstract: This study investigates the effects of annealing parameters on the mechanical
+    properties and dimensional deviation of FDM-printed PET-CF composites. A full-factorial
+    experimental design comprising three annealing temperatures (90, 130, and 170
+    °C) and three annealing times (60, 150, and 240 min) was used. Mechanical properties
+    and dimensional deviation were evaluated immediately after annealing and after
+    120 days under ambient conditions. Statistical and optimization methods were applied
+    to identify optimal annealing conditions. The results showed that annealing significantly
+    affected mechanical properties and dimensional deviation. Response surface methodology
+    improved predictive capability compared with linear models, increasing the coefficient
+    of determination from 0.663 to 0.946 for tensile strength, from 0.360 to 0.762
+    for flexural strength, and from 0.592 to 0.872 for dimensional deviation. Multi-criteria
+    optimization identified annealing at 170 °C for 240 min as the optimal condition.
+    For this condition, no statistically significant changes in tensile strength,
+    flexural strength, or dimensional deviation were observed after 120 days under
+    ambient conditions. Compared with as-printed specimens, the optimal annealing
+    condition increased tensile strength by 30.66%, increased flexural strength by
+    23.48%, and reduced dimensional deviation by 48.26%. The proposed approach provides
+    practical guidance for selecting annealing parameters for PET-CF composites.
+  venue: Applied Sciences
+- title: 'МАТЕМАТИЧНІ МОДЕЛІ ПОСТОБРОБЛЕННЯ ДЕТАЛЕЙ, ВИГОТОВЛЕНИХ МЕТОДОМ FDM: ОГЛЯД'
+  date: 2026-12
+  url: https://nv.nung.edu.ua/index.php/nv/article/view/940
+  category: post-processing
+  subcategory: fdm-process
+  authors:
+  - B. V. Demchuk
+  - I. V. Drach
+  abstract: The layered structure of parts fabricated by fused deposition modeling
+    of thermoplastic material causes inhomogeneity of interlayer bonds, the presence
+    of process-induced pores, and a direct dependence of fracture resistance on the
+    loading direction. Post-processing can modify these characteristics; however,
+    the selection of its regimes must be supported by a mathematical description of
+    the relationships among process parameters, structural transformations, and the
+    mechanical response of the part. The aim of this work is to characterize the mathematical
+    models applied to the post-processing of FDM parts with the objective of improving
+    their strength properties and to determine the limits of their applicability for
+    the prediction and optimization of process regimes. A critical review of journal
+    publications was conducted covering models of thermal annealing, annealing under
+    mechanical constraint of deformation and isostatic pressing, chemical smoothing,
+    laser polishing, and the formation of surface films were examined. Physical relationships
+    governing viscous sintering and recovery of interlayer bonds, crystallization
+    kinetics, coupled thermo-mechanical formulations, response-surface regression
+    models, latent-variable models, and physics-constrained machine-learning approaches
+    were analyzed. It was found that direct strength models after post-processing
+    are predominantly of a local empirical nature, whereas physical models elucidate
+    individual mechanisms and require additional linkage to structure and a fracture
+    criterion. It was demonstrated that models of roughness, hardness, or the temperature
+    field alone cannot substantiate an increase in strength. Limitations of models
+    for chemically treated parts were identified, in which the conditions of contact
+    with the solvent remain fixed while only the printing parameters are varied. The
+    necessity of combining a physical description of the processing history with an
+    experimentally identified mechanical response, taking into account the initial
+    state, anisotropy, and permissible geometric changes, was substantiated. The practical
+    significance of the review lies in the establishment of criteria for the selection
+    and verification of models intended for functional polymeric components, for example
+    auxiliary products used in machinery. Further research should be directed toward
+    independent validation of predictions under new regimes, geometries, and service
+    conditions.
+  venue: Scientific Bulletin of Ivano-Frankivsk National Technical University of Oil
+    and Gas
+- title: Enhancing the Mechanical and Tribological Performance of 3D ‐Printed Recycled
+    PET via Salt Remelting Process
+  date: 2026-12
+  url: https://doi.org/10.1002/pen.71058
+  category: post-processing
+  subcategory: fdm-process
+  authors:
+  - Okan Gül
+  - Büşra Eyri
+  - Nevin Gamze Karsli
+  abstract: The increasing amount of PET waste worldwide in recent years, and its
+    use as recycled material through additive manufacturing technologies, holds significant
+    research potential in terms of both economics and environmental sensitivity. However,
+    in parts produced using the Fused Deposition Modeling (FDM) method, one of the
+    additive manufacturing techniques, the desired mechanical performance may not
+    be achieved due to internal voids and thermal degradation resulting from additive
+    manufacturing. In this study, a low‐cost and easy‐to‐implement salt melting process
+    was applied to investigate the effect of FDM method‐produced rPET samples on their
+    mechanical and tribological properties. Tensile, three‐point bending, hardness,
+    wear, surface roughness, and dimensional stability tests, along with thermal analyses
+    (DSC and TGA), were performed on PET, rPET, and salt_rPET (subjected to the salt
+    remelting process) test samples, and the test results obtained were analyzed comparatively.
+    According to the results, the tensile and three‐point bending strengths of rPET
+    samples reached 47.5 and 89.1 MPa, respectively, with the application of the salt
+    remelting process, showing that they approached the mechanical strength performance
+    of PET by approximately 98%. Furthermore, DSC and TGA results corroborated that
+    despite minor thermal degradation and chain scission, the robust annealing effect
+    of the process significantly enhanced polymer chain reorganization and crystallinity.
+    Consequently, after the salt remelting process, the surface hardness of rPET reached
+    a Shore D value of 73.6 due to the reduction in internal voids and increased crystalline
+    domains. This value is even higher than the hardness value of PET material. However,
+    this increase in mechanical performance led to a decrease in ductility and the
+    formation of a brittle structure. According to the tribological test results,
+    the adhesive wear mechanism, which occurs as the hardened surface becomes more
+    brittle, manifests as abrasive wear and leads to an increase in the wear rate.
+    In conclusion, this study shows that the salt remelting process is an effective
+    post‐processing method for using rPET waste as an important engineering material
+    for structural applications where high load‐bearing capacity and rigidity are
+    paramount.
+  venue: Polymer Engineering and Science
