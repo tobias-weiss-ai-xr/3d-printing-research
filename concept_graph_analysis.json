@@ -1,0 +1,506 @@
+{
+  "stats": {
+    "nodes": 29,
+    "edges": 93,
+    "components": 1,
+    "communities": 1,
+    "modularity": -228.6308
+  },
+  "nodes": [
+    {
+      "id": 2,
+      "term": "framework",
+      "kind": "curated",
+      "df": 645,
+      "degree": 18,
+      "weighted_degree": 825,
+      "degree_centrality": 0.6429,
+      "pagerank": 0.20693,
+      "betweenness": 47.5351,
+      "clustering": 0.4118
+    },
+    {
+      "id": 0,
+      "term": "Processes",
+      "kind": "taxonomy",
+      "df": 3017,
+      "degree": 14,
+      "weighted_degree": 643,
+      "degree_centrality": 0.5,
+      "pagerank": 0.164094,
+      "betweenness": 29.5505,
+      "clustering": 0.3516
+    },
+    {
+      "id": 1,
+      "term": "Materials & Filaments",
+      "kind": "taxonomy",
+      "df": 2000,
+      "degree": 15,
+      "weighted_degree": 544,
+      "degree_centrality": 0.5357,
+      "pagerank": 0.143984,
+      "betweenness": 51.5505,
+      "clustering": 0.3048
+    },
+    {
+      "id": 5,
+      "term": "dataset",
+      "kind": "curated",
+      "df": 181,
+      "degree": 15,
+      "weighted_degree": 283,
+      "degree_centrality": 0.5357,
+      "pagerank": 0.073023,
+      "betweenness": 20.3758,
+      "clustering": 0.4952
+    },
+    {
+      "id": 10,
+      "term": "benchmark",
+      "kind": "curated",
+      "df": 106,
+      "degree": 11,
+      "weighted_degree": 174,
+      "degree_centrality": 0.3929,
+      "pagerank": 0.046284,
+      "betweenness": 6.4512,
+      "clustering": 0.6
+    },
+    {
+      "id": 9,
+      "term": "case study",
+      "kind": "curated",
+      "df": 109,
+      "degree": 12,
+      "weighted_degree": 163,
+      "degree_centrality": 0.4286,
+      "pagerank": 0.044689,
+      "betweenness": 10.3231,
+      "clustering": 0.5758
+    },
+    {
+      "id": 11,
+      "term": "quantitative",
+      "kind": "curated",
+      "df": 97,
+      "degree": 12,
+      "weighted_degree": 148,
+      "degree_centrality": 0.4286,
+      "pagerank": 0.040999,
+      "betweenness": 7.9659,
+      "clustering": 0.6061
+    },
+    {
+      "id": 3,
+      "term": "Part Quality & Strength",
+      "kind": "taxonomy",
+      "df": 408,
+      "degree": 10,
+      "weighted_degree": 148,
+      "degree_centrality": 0.3571,
+      "pagerank": 0.039868,
+      "betweenness": 4.0005,
+      "clustering": 0.6222
+    },
+    {
+      "id": 8,
+      "term": "experiment",
+      "kind": "curated",
+      "df": 119,
+      "degree": 10,
+      "weighted_degree": 144,
+      "degree_centrality": 0.3571,
+      "pagerank": 0.038966,
+      "betweenness": 4.5607,
+      "clustering": 0.6222
+    },
+    {
+      "id": 13,
+      "term": "literature review",
+      "kind": "curated",
+      "df": 49,
+      "degree": 9,
+      "weighted_degree": 62,
+      "degree_centrality": 0.3214,
+      "pagerank": 0.026616,
+      "betweenness": 19.0977,
+      "clustering": 0.3889
+    },
+    {
+      "id": 12,
+      "term": "reproducibility",
+      "kind": "curated",
+      "df": 56,
+      "degree": 9,
+      "weighted_degree": 78,
+      "degree_centrality": 0.3214,
+      "pagerank": 0.023575,
+      "betweenness": 1.0079,
+      "clustering": 0.8333
+    },
+    {
+      "id": 16,
+      "term": "qualitative",
+      "kind": "curated",
+      "df": 38,
+      "degree": 8,
+      "weighted_degree": 66,
+      "degree_centrality": 0.2857,
+      "pagerank": 0.021114,
+      "betweenness": 0.754,
+      "clustering": 0.8571
+    },
+    {
+      "id": 15,
+      "term": "systematic review",
+      "kind": "curated",
+      "df": 39,
+      "degree": 7,
+      "weighted_degree": 48,
+      "degree_centrality": 0.25,
+      "pagerank": 0.019119,
+      "betweenness": 9.8726,
+      "clustering": 0.5714
+    },
+    {
+      "id": 7,
+      "term": "Print Farms & Automation",
+      "kind": "taxonomy",
+      "df": 121,
+      "degree": 5,
+      "weighted_degree": 38,
+      "degree_centrality": 0.1786,
+      "pagerank": 0.014824,
+      "betweenness": 0.925,
+      "clustering": 0.7
+    },
+    {
+      "id": 4,
+      "term": "Generative Design",
+      "kind": "taxonomy",
+      "df": 366,
+      "degree": 5,
+      "weighted_degree": 35,
+      "degree_centrality": 0.1786,
+      "pagerank": 0.01405,
+      "betweenness": 0.1111,
+      "clustering": 0.9
+    },
+    {
+      "id": 17,
+      "term": "survey",
+      "kind": "curated",
+      "df": 28,
+      "degree": 5,
+      "weighted_degree": 31,
+      "degree_centrality": 0.1786,
+      "pagerank": 0.013437,
+      "betweenness": 1.3429,
+      "clustering": 0.6
+    },
+    {
+      "id": 6,
+      "term": "Slicing & Toolpath",
+      "kind": "taxonomy",
+      "df": 131,
+      "degree": 6,
+      "weighted_degree": 30,
+      "degree_centrality": 0.2143,
+      "pagerank": 0.013108,
+      "betweenness": 1.1469,
+      "clustering": 0.6
+    },
+    {
+      "id": 19,
+      "term": "Surveys",
+      "kind": "taxonomy",
+      "df": 14,
+      "degree": 2,
+      "weighted_degree": 9,
+      "degree_centrality": 0.0714,
+      "pagerank": 0.009455,
+      "betweenness": 0.0,
+      "clustering": 1.0
+    },
+    {
+      "id": 14,
+      "term": "Printers & Firmware",
+      "kind": "taxonomy",
+      "df": 43,
+      "degree": 2,
+      "weighted_degree": 11,
+      "degree_centrality": 0.0714,
+      "pagerank": 0.008614,
+      "betweenness": 0.0,
+      "clustering": 1.0
+    },
+    {
+      "id": 20,
+      "term": "research gap",
+      "kind": "curated",
+      "df": 6,
+      "degree": 4,
+      "weighted_degree": 10,
+      "degree_centrality": 0.1429,
+      "pagerank": 0.008449,
+      "betweenness": 0.1429,
+      "clustering": 0.8333
+    },
+    {
+      "id": 18,
+      "term": "Applications",
+      "kind": "taxonomy",
+      "df": 23,
+      "degree": 2,
+      "weighted_degree": 5,
+      "degree_centrality": 0.0714,
+      "pagerank": 0.007619,
+      "betweenness": 0.0,
+      "clustering": 1.0
+    },
+    {
+      "id": 21,
+      "term": "triangulation",
+      "kind": "curated",
+      "df": 6,
+      "degree": 2,
+      "weighted_degree": 5,
+      "degree_centrality": 0.0714,
+      "pagerank": 0.007351,
+      "betweenness": 0.1429,
+      "clustering": 0.0
+    },
+    {
+      "id": 23,
+      "term": "peer review",
+      "kind": "curated",
+      "df": 4,
+      "degree": 2,
+      "weighted_degree": 4,
+      "degree_centrality": 0.0714,
+      "pagerank": 0.007134,
+      "betweenness": 0.1429,
+      "clustering": 0.0
+    },
+    {
+      "id": 22,
+      "term": "taxonomy",
+      "kind": "curated",
+      "df": 5,
+      "degree": 1,
+      "weighted_degree": 2,
+      "degree_centrality": 0.0357,
+      "pagerank": 0.0067,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 24,
+      "term": "interview",
+      "kind": "curated",
+      "df": 2,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 25,
+      "term": "open access",
+      "kind": "curated",
+      "df": 2,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 26,
+      "term": "meta analysis",
+      "kind": "curated",
+      "df": 0,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 27,
+      "term": "mixed methods",
+      "kind": "curated",
+      "df": 0,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 28,
+      "term": "grounded theory",
+      "kind": "curated",
+      "df": 0,
+      "degree": 0,
+      "weighted_degree": 0,
+      "degree_centrality": 0.0,
+      "pagerank": 0.0,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    }
+  ],
+  "communities": [
+    {
+      "size": 24,
+      "members": [
+        "Applications",
+        "Generative Design",
+        "Materials & Filaments",
+        "Part Quality & Strength",
+        "Print Farms & Automation",
+        "Printers & Firmware",
+        "Processes",
+        "Slicing & Toolpath",
+        "Surveys",
+        "benchmark",
+        "case study",
+        "dataset",
+        "experiment",
+        "framework",
+        "literature review",
+        "peer review",
+        "qualitative",
+        "quantitative",
+        "reproducibility",
+        "research gap",
+        "survey",
+        "systematic review",
+        "taxonomy",
+        "triangulation"
+      ]
+    }
+  ],
+  "top_hubs": [
+    "framework",
+    "Processes",
+    "Materials & Filaments",
+    "dataset",
+    "benchmark",
+    "case study",
+    "quantitative",
+    "Part Quality & Strength",
+    "experiment",
+    "literature review"
+  ],
+  "bridge_nodes": [
+    "Materials & Filaments",
+    "framework",
+    "Processes",
+    "dataset",
+    "literature review",
+    "case study",
+    "systematic review",
+    "quantitative",
+    "benchmark",
+    "experiment"
+  ],
+  "bridge_edges": [
+    {
+      "source": "Materials & Filaments",
+      "target": "taxonomy",
+      "weight": 2,
+      "edge_betweenness": 23.0
+    },
+    {
+      "source": "framework",
+      "target": "Applications",
+      "weight": 3,
+      "edge_betweenness": 16.125
+    },
+    {
+      "source": "framework",
+      "target": "Printers & Firmware",
+      "weight": 8,
+      "edge_betweenness": 13.5
+    },
+    {
+      "source": "literature review",
+      "target": "Surveys",
+      "weight": 6,
+      "edge_betweenness": 12.9131
+    },
+    {
+      "source": "Materials & Filaments",
+      "target": "peer review",
+      "weight": 2,
+      "edge_betweenness": 12.1429
+    },
+    {
+      "source": "Materials & Filaments",
+      "target": "triangulation",
+      "weight": 2,
+      "edge_betweenness": 12.1429
+    },
+    {
+      "source": "Processes",
+      "target": "triangulation",
+      "weight": 3,
+      "edge_betweenness": 11.1429
+    },
+    {
+      "source": "Processes",
+      "target": "peer review",
+      "weight": 2,
+      "edge_betweenness": 11.1429
+    },
+    {
+      "source": "systematic review",
+      "target": "Surveys",
+      "weight": 3,
+      "edge_betweenness": 10.0869
+    },
+    {
+      "source": "Materials & Filaments",
+      "target": "literature review",
+      "weight": 11,
+      "edge_betweenness": 9.7148
+    },
+    {
+      "source": "dataset",
+      "target": "Printers & Firmware",
+      "weight": 3,
+      "edge_betweenness": 9.5
+    },
+    {
+      "source": "framework",
+      "target": "Print Farms & Automation",
+      "weight": 23,
+      "edge_betweenness": 8.7917
+    },
+    {
+      "source": "framework",
+      "target": "systematic review",
+      "weight": 6,
+      "edge_betweenness": 8.7207
+    },
+    {
+      "source": "Materials & Filaments",
+      "target": "framework",
+      "weight": 257,
+      "edge_betweenness": 8.5679
+    },
+    {
+      "source": "framework",
+      "target": "Generative Design",
+      "weight": 14,
+      "edge_betweenness": 7.7
+    }
+  ]
+}

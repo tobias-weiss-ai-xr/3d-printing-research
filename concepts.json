@@ -1,0 +1,517 @@
+{
+  "count": 29,
+  "concepts": [
+    {
+      "term": "Processes",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 3017,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "processes"
+      },
+      "top_cells": [
+        "processes/fdm-process",
+        "processes/sla-dlp",
+        "processes/post-processing",
+        "processes/polymer-materials"
+      ],
+      "papers": 3017
+    },
+    {
+      "term": "Materials & Filaments",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 2000,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "materials"
+      },
+      "top_cells": [
+        "materials/polymer-materials",
+        "materials/composites",
+        "materials/resin-materials"
+      ],
+      "papers": 2000
+    },
+    {
+      "term": "framework",
+      "kind": "curated",
+      "seed": true,
+      "df": 645,
+      "match": {
+        "type": "text",
+        "forms": [
+          "framework"
+        ]
+      },
+      "papers": 645,
+      "top_cells": [
+        "materials/polymer-materials",
+        "processes/fdm-process",
+        "part-quality/defects",
+        "processes/sla-dlp"
+      ]
+    },
+    {
+      "term": "Part Quality & Strength",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 408,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "part-quality"
+      },
+      "top_cells": [
+        "part-quality/defects",
+        "part-quality/tolerances",
+        "part-quality/strength",
+        "part-quality/fdm-process"
+      ],
+      "papers": 408
+    },
+    {
+      "term": "Generative Design",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 366,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "generative-design"
+      },
+      "top_cells": [
+        "generative-design/topology-optimization",
+        "generative-design/lattice-design",
+        "generative-design/dfam"
+      ],
+      "papers": 366
+    },
+    {
+      "term": "dataset",
+      "kind": "curated",
+      "seed": true,
+      "df": 181,
+      "match": {
+        "type": "text",
+        "forms": [
+          "dataset"
+        ]
+      },
+      "papers": 181,
+      "top_cells": [
+        "processes/fdm-process",
+        "materials/polymer-materials",
+        "part-quality/defects",
+        "part-quality/tolerances"
+      ]
+    },
+    {
+      "term": "Slicing & Toolpath",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 131,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "slicing"
+      },
+      "top_cells": [
+        "slicing/infill",
+        "slicing/supports",
+        "slicing/toolpath"
+      ],
+      "papers": 131
+    },
+    {
+      "term": "Print Farms & Automation",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 121,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "print-farm"
+      },
+      "top_cells": [
+        "print-farm/quality-control",
+        "print-farm/fleet-management",
+        "print-farm/dfam",
+        "print-farm/defects"
+      ],
+      "papers": 121
+    },
+    {
+      "term": "experiment",
+      "kind": "curated",
+      "seed": true,
+      "df": 119,
+      "match": {
+        "type": "text",
+        "forms": [
+          "experiment"
+        ]
+      },
+      "papers": 119,
+      "top_cells": [
+        "processes/fdm-process",
+        "materials/polymer-materials",
+        "part-quality/defects",
+        "part-quality/tolerances"
+      ]
+    },
+    {
+      "term": "case study",
+      "kind": "curated",
+      "seed": true,
+      "df": 109,
+      "match": {
+        "type": "text",
+        "forms": [
+          "case study"
+        ]
+      },
+      "papers": 109,
+      "top_cells": [
+        "materials/polymer-materials",
+        "processes/fdm-process",
+        "processes/post-processing",
+        "part-quality/defects"
+      ]
+    },
+    {
+      "term": "benchmark",
+      "kind": "curated",
+      "seed": true,
+      "df": 106,
+      "match": {
+        "type": "text",
+        "forms": [
+          "benchmark"
+        ]
+      },
+      "papers": 106,
+      "top_cells": [
+        "materials/polymer-materials",
+        "processes/fdm-process",
+        "generative-design/topology-optimization",
+        "part-quality/defects"
+      ]
+    },
+    {
+      "term": "quantitative",
+      "kind": "curated",
+      "seed": true,
+      "df": 97,
+      "match": {
+        "type": "text",
+        "forms": [
+          "quantitative"
+        ]
+      },
+      "papers": 97,
+      "top_cells": [
+        "materials/polymer-materials",
+        "processes/fdm-process",
+        "processes/post-processing",
+        "part-quality/defects"
+      ]
+    },
+    {
+      "term": "reproducibility",
+      "kind": "curated",
+      "seed": true,
+      "df": 56,
+      "match": {
+        "type": "text",
+        "forms": [
+          "reproducibility"
+        ]
+      },
+      "papers": 56,
+      "top_cells": [
+        "processes/fdm-process",
+        "materials/polymer-materials",
+        "processes/sla-dlp",
+        "processes/post-processing"
+      ]
+    },
+    {
+      "term": "literature review",
+      "kind": "curated",
+      "seed": true,
+      "df": 49,
+      "match": {
+        "type": "text",
+        "forms": [
+          "literature review"
+        ]
+      },
+      "papers": 49,
+      "top_cells": [
+        "processes/fdm-process",
+        "materials/polymer-materials",
+        "surveys/survey",
+        "part-quality/defects"
+      ]
+    },
+    {
+      "term": "Printers & Firmware",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 43,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "printers"
+      },
+      "top_cells": [
+        "printers/calibration",
+        "printers/kinematics",
+        "printers/firmware"
+      ],
+      "papers": 43
+    },
+    {
+      "term": "systematic review",
+      "kind": "curated",
+      "seed": true,
+      "df": 39,
+      "match": {
+        "type": "text",
+        "forms": [
+          "systematic review"
+        ]
+      },
+      "papers": 39,
+      "top_cells": [
+        "processes/fdm-process",
+        "materials/polymer-materials",
+        "processes/sla-dlp",
+        "surveys/survey"
+      ]
+    },
+    {
+      "term": "qualitative",
+      "kind": "curated",
+      "seed": true,
+      "df": 38,
+      "match": {
+        "type": "text",
+        "forms": [
+          "qualitative"
+        ]
+      },
+      "papers": 38,
+      "top_cells": [
+        "processes/fdm-process",
+        "materials/polymer-materials",
+        "part-quality/defects",
+        "processes/sla-dlp"
+      ]
+    },
+    {
+      "term": "survey",
+      "kind": "curated",
+      "seed": true,
+      "df": 28,
+      "match": {
+        "type": "text",
+        "forms": [
+          "survey"
+        ]
+      },
+      "papers": 28,
+      "top_cells": [
+        "materials/polymer-materials",
+        "processes/fdm-process",
+        "print-farm/quality-control",
+        "part-quality/defects"
+      ]
+    },
+    {
+      "term": "Applications",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 23,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "applications"
+      },
+      "top_cells": [
+        "applications/maker-application",
+        "applications/medical-application",
+        "applications/fdm-process",
+        "applications/dfam"
+      ],
+      "papers": 23
+    },
+    {
+      "term": "Surveys",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 14,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "surveys"
+      },
+      "top_cells": [
+        "surveys/survey"
+      ],
+      "papers": 14
+    },
+    {
+      "term": "research gap",
+      "kind": "curated",
+      "seed": true,
+      "df": 6,
+      "match": {
+        "type": "text",
+        "forms": [
+          "research gap"
+        ]
+      },
+      "papers": 6,
+      "top_cells": [
+        "materials/polymer-materials",
+        "processes/fdm-process"
+      ]
+    },
+    {
+      "term": "triangulation",
+      "kind": "curated",
+      "seed": true,
+      "df": 6,
+      "match": {
+        "type": "text",
+        "forms": [
+          "triangulation"
+        ]
+      },
+      "papers": 6,
+      "top_cells": [
+        "materials/polymer-materials",
+        "processes/fdm-process",
+        "processes/sla-dlp",
+        "slicing/toolpath"
+      ]
+    },
+    {
+      "term": "taxonomy",
+      "kind": "curated",
+      "seed": true,
+      "df": 5,
+      "match": {
+        "type": "text",
+        "forms": [
+          "taxonomy"
+        ]
+      },
+      "papers": 5,
+      "top_cells": [
+        "materials/polymer-materials",
+        "print-farm/quality-control",
+        "surveys/survey",
+        "processes/fdm-process"
+      ]
+    },
+    {
+      "term": "peer review",
+      "kind": "curated",
+      "seed": true,
+      "df": 4,
+      "match": {
+        "type": "text",
+        "forms": [
+          "peer review"
+        ]
+      },
+      "papers": 4,
+      "top_cells": [
+        "processes/fdm-process",
+        "materials/polymer-materials"
+      ]
+    },
+    {
+      "term": "interview",
+      "kind": "curated",
+      "seed": true,
+      "df": 2,
+      "match": {
+        "type": "text",
+        "forms": [
+          "interview"
+        ]
+      },
+      "papers": 2,
+      "top_cells": [
+        "surveys/survey",
+        "applications/maker-application"
+      ]
+    },
+    {
+      "term": "open access",
+      "kind": "curated",
+      "seed": true,
+      "df": 2,
+      "match": {
+        "type": "text",
+        "forms": [
+          "open access"
+        ]
+      },
+      "papers": 2,
+      "top_cells": [
+        "processes/fdm-process",
+        "part-quality/defects"
+      ]
+    },
+    {
+      "term": "meta analysis",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "meta analysis"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "mixed methods",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "mixed methods"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "grounded theory",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "grounded theory"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    }
+  ]
+}
