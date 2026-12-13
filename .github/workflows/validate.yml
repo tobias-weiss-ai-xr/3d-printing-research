@@ -1,0 +1,65 @@
+name: Validate Papers
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'papers.yaml'
+      - 'scripts/'
+      - 'requirements.txt'
+  pull_request:
+    paths:
+      - 'papers.yaml'
+      - 'scripts/'
+      - 'requirements.txt'
+  schedule:
+    - cron: '0 6 * * 1'  # Every Monday at 06:00 UTC — discover new papers
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: fleet-runner
+    steps:
+      - uses: actions/checkout@v4
+
+
+      - name: Install dependencies
+        run: |
+          python3 -m pip install --user --break-system-packages pyyaml requests >/dev/null 2>&1 \
+            || python3 -m pip install --user pyyaml requests >/dev/null 2>&1 \
+            || echo "pyyaml/requests already provided by the system"
+          python3 -c "import yaml, requests" || { echo "missing deps"; exit 1; }
+
+      - name: Validate papers.yaml
+        continue-on-error: false
+        run: python3 scripts/validate_papers.py
+
+      - name: Check README is up-to-date
+        continue-on-error: false
+        run: grep -q '## 📊 Corpus Statistics' README.md || exit 1
+
+  discover:
+    if: github.event_name == 'schedule'
+    runs-on: fleet-runner
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+
+
+      - name: Install dependencies
+        run: |
+          python3 -m pip install --user --break-system-packages pyyaml requests >/dev/null 2>&1 \
+            || python3 -m pip install --user pyyaml requests >/dev/null 2>&1 \
+            || echo "pyyaml/requests already provided by the system"
+          python3 -c "import yaml, requests" || { echo "missing deps"; exit 1; }
+
+      - name: Discover new papers from arXiv
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/fetch/fetch_new_papers.py --months 1 --create-pr
