@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2026-12-13  
-**Corpus:** 6,123 papers across 9 categories
+**Corpus:** 6,111 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Processes | 3017 |
-| 2 | Materials & Filaments | 2000 |
+| 1 | Processes | 3007 |
+| 2 | Materials & Filaments | 1999 |
 | 3 | Part Quality & Strength | 408 |
-| 4 | Generative Design | 366 |
+| 4 | Generative Design | 365 |
 | 5 | Slicing & Toolpath | 131 |
 | 6 | Print Farms & Automation | 121 |
 | 7 | Printers & Firmware | 43 |
 | 8 | Applications | 23 |
 
 **Time span:** 1968–2026 (median year 2019)
-**Dominant aspects:** FDM/FFF Process (2492), Polymers & Filaments (1762), SLA & DLP (390)
+**Dominant aspects:** FDM/FFF Process (2483), Polymers & Filaments (1761), SLA & DLP (389)
 
 ---
 
@@ -32,10 +32,10 @@
 | Print Farm | 121 | 68 | 29 | +134% | 56% | 5.7 |
 | Printers | 43 | 19 | 10 | +90% | 44% | 1.6 |
 | Slicing | 131 | 48 | 34 | +41% | 37% | 4.0 |
-| Processes | 3017 | 1077 | 922 | +17% | 36% | 89.8 |
-| Materials | 2000 | 637 | 657 | -3% | 32% | 53.1 |
+| Processes | 3007 | 1073 | 918 | +17% | 36% | 89.4 |
+| Materials | 1999 | 637 | 656 | -3% | 32% | 53.1 |
 | Part Quality | 408 | 124 | 152 | -18% | 30% | 10.3 |
-| Generative Design | 366 | 82 | 126 | -35% | 22% | 6.8 |
+| Generative Design | 365 | 81 | 126 | -36% | 22% | 6.8 |
 | Applications | 23 | 4 | 9 | -56% | 17% | 0.3 |
 | Surveys | 14 | 2 | 7 | -71% | 14% | 0.2 |
 
@@ -61,7 +61,7 @@
 
 ### Processes (`processes`)
 
-**Corpus size:** 3017 papers
+**Corpus size:** 3007 papers
 
 **Recent papers:**
 
@@ -73,7 +73,7 @@
 
 ### Materials & Filaments (`materials`)
 
-**Corpus size:** 2000 papers
+**Corpus size:** 1999 papers
 
 **Recent papers:**
 
@@ -97,7 +97,7 @@
 
 ### Generative Design (`generative-design`)
 
-**Corpus size:** 366 papers
+**Corpus size:** 365 papers
 
 **Recent papers:**
 

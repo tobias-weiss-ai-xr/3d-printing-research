@@ -24,45 +24,45 @@
   {
    "id": "generative-design",
    "name": "Generative Design",
-   "count": 366,
+   "count": 365,
    "trajectory": {
     "2023": 39,
     "2024": 136,
     "2025": 113,
-    "2026": 78
+    "2026": 77
    },
    "momentum": {
     "id": "generative-design",
     "name": "Generative Design",
-    "total": 366,
-    "recent": 82,
+    "total": 365,
+    "recent": 81,
     "prior": 126,
-    "growth_pct": -34.9,
-    "recent_share": 0.224,
+    "growth_pct": -35.7,
+    "recent_share": 0.222,
     "papers_per_month": 6.8,
-    "score": -12.5
+    "score": -13.5
    }
   },
   {
    "id": "materials",
    "name": "Materials & Filaments",
-   "count": 2000,
+   "count": 1999,
    "trajectory": {
     "2023": 144,
     "2024": 609,
-    "2025": 660,
+    "2025": 659,
     "2026": 587
    },
    "momentum": {
     "id": "materials",
     "name": "Materials",
-    "total": 2000,
+    "total": 1999,
     "recent": 637,
-    "prior": 657,
-    "growth_pct": -3.0,
+    "prior": 656,
+    "growth_pct": -2.9,
     "recent_share": 0.319,
     "papers_per_month": 53.1,
-    "score": 28.9
+    "score": 29.0
    }
   },
   {
@@ -134,7 +134,7 @@
   {
    "id": "processes",
    "name": "Processes",
-   "count": 3017,
+   "count": 3007,
    "trajectory": {
     "1968": 1,
     "1988": 1,
@@ -143,20 +143,20 @@
     "2018": 2,
     "2019": 1,
     "2023": 224,
-    "2024": 859,
-    "2025": 927,
-    "2026": 1000
+    "2024": 856,
+    "2025": 923,
+    "2026": 997
    },
    "momentum": {
     "id": "processes",
     "name": "Processes",
-    "total": 3017,
-    "recent": 1077,
-    "prior": 922,
-    "growth_pct": 16.8,
+    "total": 3007,
+    "recent": 1073,
+    "prior": 918,
+    "growth_pct": 16.9,
     "recent_share": 0.357,
-    "papers_per_month": 89.8,
-    "score": 52.5
+    "papers_per_month": 89.4,
+    "score": 52.6
    }
   },
   {
@@ -228,7 +228,7 @@
   {
    "id": "fdm-process",
    "name": "FDM/FFF Process",
-   "count": 2492
+   "count": 2483
   },
   {
    "id": "firmware",
@@ -253,7 +253,7 @@
   {
    "id": "lattice-design",
    "name": "Lattice & Cellular",
-   "count": 162
+   "count": 161
   },
   {
    "id": "maker-application",
@@ -268,7 +268,7 @@
   {
    "id": "polymer-materials",
    "name": "Polymers & Filaments",
-   "count": 1762
+   "count": 1761
   },
   {
    "id": "post-processing",
@@ -288,7 +288,7 @@
   {
    "id": "sla-dlp",
    "name": "SLA & DLP",
-   "count": 390
+   "count": 389
   },
   {
    "id": "strength",
@@ -4670,16 +4670,6 @@
   [
    "2024-02",
    "processes",
-   "fdm-process"
-  ],
-  [
-   "2024-02",
-   "processes",
-   "fdm-process"
-  ],
-  [
-   "2024-02",
-   "processes",
    "post-processing"
   ],
   [
@@ -11575,11 +11565,6 @@
   [
    "2024-12",
    "processes",
-   "fdm-process"
-  ],
-  [
-   "2024-12",
-   "processes",
    "post-processing"
   ],
   [
@@ -12355,11 +12340,6 @@
   [
    "2025-01",
    "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-01",
-   "materials",
    "resin-materials"
   ],
   [
@@ -12536,11 +12516,6 @@
    "2025-01",
    "printers",
    "calibration"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "fdm-process"
   ],
   [
    "2025-01",
@@ -18220,11 +18195,6 @@
   [
    "2025-08",
    "processes",
-   "fdm-process"
-  ],
-  [
-   "2025-08",
-   "processes",
    "post-processing"
   ],
   [
@@ -19635,11 +19605,6 @@
   [
    "2025-10",
    "processes",
-   "fdm-process"
-  ],
-  [
-   "2025-10",
-   "processes",
    "post-processing"
   ],
   [
@@ -21285,11 +21250,6 @@
   [
    "2025-12",
    "processes",
-   "fdm-process"
-  ],
-  [
-   "2025-12",
-   "processes",
    "post-processing"
   ],
   [
@@ -21401,11 +21361,6 @@
    "2026-01",
    "applications",
    "dfam"
-  ],
-  [
-   "2026-01",
-   "generative-design",
-   "lattice-design"
   ],
   [
    "2026-01",
@@ -24716,11 +24671,6 @@
    "2026-05",
    "printers",
    "calibration"
-  ],
-  [
-   "2026-05",
-   "processes",
-   "fdm-process"
   ],
   [
    "2026-05",
@@ -27635,11 +27585,6 @@
   [
    "2026-09",
    "processes",
-   "fdm-process"
-  ],
-  [
-   "2026-09",
-   "processes",
    "post-processing"
   ],
   [
@@ -29171,11 +29116,6 @@
    "2026-10",
    "processes",
    "post-processing"
-  ],
-  [
-   "2026-10",
-   "processes",
-   "sla-dlp"
   ],
   [
    "2026-10",
@@ -31006,49 +30946,49 @@
    "recent": 120,
    "total": 245,
    "burst_score": 1.46,
-   "recent_share": 0.0582
+   "recent_share": 0.0584
   },
   {
    "keyword": "layer adhesion",
    "recent": 51,
-   "total": 110,
-   "burst_score": 1.38,
-   "recent_share": 0.0247
+   "total": 109,
+   "burst_score": 1.39,
+   "recent_share": 0.0248
   },
   {
    "keyword": "toolpath",
    "recent": 47,
    "total": 103,
    "burst_score": 1.36,
-   "recent_share": 0.0228
+   "recent_share": 0.0229
   },
   {
    "keyword": "infill",
-   "recent": 261,
-   "total": 771,
-   "burst_score": 1.01,
-   "recent_share": 0.1266
+   "recent": 258,
+   "total": 766,
+   "burst_score": 1.0,
+   "recent_share": 0.1255
   },
   {
    "keyword": "additive manufacturing",
-   "recent": 827,
-   "total": 2829,
+   "recent": 824,
+   "total": 2823,
    "burst_score": 0.87,
-   "recent_share": 0.4013
+   "recent_share": 0.4008
   },
   {
    "keyword": "lattice",
-   "recent": 214,
-   "total": 814,
+   "recent": 213,
+   "total": 813,
    "burst_score": 0.78,
-   "recent_share": 0.1038
+   "recent_share": 0.1036
   },
   {
    "keyword": "topology optimization",
    "recent": 134,
    "total": 523,
    "burst_score": 0.76,
-   "recent_share": 0.065
+   "recent_share": 0.0652
   }
  ]
 }

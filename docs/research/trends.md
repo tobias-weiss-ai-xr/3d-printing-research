@@ -1,18 +1,18 @@
 # Trends (12-Month View)
 
 **Generated:** 2026-12-13  
-**Window:** since 2025-12 — 2061 of 6123 papers
+**Window:** since 2025-12 — 2056 of 6111 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
 | calibration | 120 | 245 | 1.5× |
-| layer adhesion | 51 | 110 | 1.4× |
+| layer adhesion | 51 | 109 | 1.4× |
 | toolpath | 47 | 103 | 1.4× |
-| infill | 261 | 771 | 1.0× |
-| additive manufacturing | 827 | 2829 | 0.9× |
-| lattice | 214 | 814 | 0.8× |
+| infill | 258 | 766 | 1.0× |
+| additive manufacturing | 824 | 2823 | 0.9× |
+| lattice | 213 | 813 | 0.8× |
 | topology optimization | 134 | 523 | 0.8× |
 
 ## 📈 Fastest-Growing Cells

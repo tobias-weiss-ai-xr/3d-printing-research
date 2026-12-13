@@ -12817,39 +12817,6 @@ papers:
     peaks at mid-angles, and then decreases, becoming negligible at 90°.
   venue: Proceedings of the Institution of Mechanical Engineers Part C Journal of
     Mechanical Engineering Science
-- title: 3D-Printed Multicompartment Tablet with Dual Drug Release Based on Fused
-    Deposition Modeling
-  date: 2025-08
-  url: https://doi.org/10.21608/bfsa.2025.394016.2594
-  category: processes
-  subcategory: fdm-process
-  authors:
-  - Kuldeep Vinchurkar
-  - Sheetal Mane
-  - Prachi gupta
-  abstract: Introduction:Three-dimensional (3D) printing is an emerging and rapidly
-    advancing technology in the pharmaceutical field. Among the various 3D printing
-    techniques, Fused Deposition Modeling (FDM) is widely adopted due to its simplicity,
-    cost-effectiveness, and ability to fabricate complex geometries. This versatile
-    manufacturing approach enables the development of personalized drug delivery systems
-    with precise dosing and controlled drug release.Objective:The primary objective
-    of this study was to develop a 3D-printed multicompartment tablet capable of delivering
-    two drugs with distinct release profiles—caffeine for immediate release and paracetamol
-    for sustained release. The research focused on utilizing a polyvinyl alcohol (PVA)-based
-    reservoir system to regulate drug release through design modifications.Materials
-    and Methods:Multicompartment tablets were fabricated using an FDM-based 3D printer
-    with PVA as the polymer matrix. Caffeine and paracetamol were incorporated as
-    active pharmaceutical ingredients (APIs). Tablet designs were created using computer-aided
-    design (CAD) software and processed through Cura Ultimaker 4.4 for slicing and
-    printing.Results:The printed tablets were evaluated for weight variation, hardness,
-    friability, and in vitro drug release. Among the three formulations tested, batch
-    F3 showed optimal performance. It demonstrated complete release of caffeine within
-    60 minutes and sustained release of paracetamol over 240 minutes from the PVA
-    reservoir.Conclusion:This study confirms the potential of 3D printing technology
-    to produce complex, multi-drug delivery systems with customizable release profiles.
-    Such systems offer promising advantages in reducing dosing frequency and improving
-    patient compliance through personalized therapeutic solutions.
-  venue: Bulletin of Pharmaceutical Sciences Assiut
 - title: Optimization of Fused Deposition Modeling (FDM) Process for Small-Scale PEEK
     Medical Devices
   date: 2025-11
@@ -13976,34 +13943,6 @@ papers:
     modeling (FDM), artificial neural network (ANN), tensile strength, elongation,
     Explainable AI (XAI), SHAP, Machine Learning'
   venue: DYNA
-- title: Experimental Investigation of Fused Deposition Modelling 3D Printing Process
-    on Propeller Blade Roughness Using PLA+
-  date: 2024-12
-  url: https://doi.org/10.61132/iconfes.v1i2.21
-  category: processes
-  subcategory: fdm-process
-  authors:
-  - Nurhidayanti Nurhidayanti
-  - Lukmanul Hakim Arma
-  - Rusdi Nur
-  abstract: The manufacturing process now emphasizes producing high-quality products.
-    Additive manufacturing, particularly Fused Deposition Modeling (FDM), fulfills
-    these demands by enabling precise fabrication through filament layer extrusion.
-    This study investigates the effects of process parameters, specifically layer
-    thickness and infill density, on the surface roughness of PLA+ polymer material
-    using FDM. Surface orientation plays a crucial role in determining the quality
-    of printed components, such as propeller blades with complex geometries. Surface
-    roughness was analyzed using the Gaussian Filter method with cutoffs of 800 µm
-    and 25 µm at different surface points, namely top and bottom. The results indicate
-    that layer thickness significantly impacts surface roughness. A layer thickness
-    of 0.1 mm yielded smoother surfaces compared to 0.3 mm, as the smaller layer height
-    reduces the formation of uneven surface lines and roughness. The higher layer
-    thickness (0.3 mm) increased the distance between layers, resulting in a rougher
-    texture. In conclusion, optimizing layer thickness, particularly at 0.1 mm, improves
-    surface quality. These findings highlight the importance of parameter control
-    in achieving high-quality 3D printed components, especially for intricate geometries
-    like propeller blades.
-  venue: Proceeding of the International Conferences on Engineering Sciences
 - title: Analysis on Mechanical Properties and Characterization of Polylactic Acid/Wood
     Infill Composites Manufactured by Fused Deposition Modeling
   date: 2025-09
@@ -18637,35 +18576,6 @@ papers:
     protocols and more sophisticated feature engineering to achieve reliable predictive
     quality in material extrusion (MEX) polymers.
   venue: Preprints.org
-- title: Interactive Packaging with an Egyptian Identity Based on 3D Printing is a
-    Promising Future for the Packaging Industry
-  date: 2025-01
-  url: https://doi.org/10.21608/jdsaa.2024.315434.1427
-  category: materials
-  subcategory: polymer-materials
-  authors:
-  - Hager Fahmy
-  - Saber Ibrahim
-  abstract: Interactive packaging research areas have a great concerned to develop
-    and create attractive packaging item with eco-friendly and health impact. Interactive
-    design science was applied to design attractive packaging mugs with crocodile,
-    ancient Egyptian god, three-dimension body. In addition, different designs were
-    applied on mug forms for various ancient Egyptian dogs with information about
-    them. 3D printing technology was used to produce two mugs from polylactic acid
-    (PLA) and acrylonitrile butadiene styrene (ABS) filaments as biodegradable and
-    eco-friendly polymer. The 3D printed mugs are designed as a prototype for the
-    consumer. PLA and ABS mugs were investigated as acceptable packaging materials
-    with mechanical properties, overall migration. The samples were analyzed for overall
-    migration was measured according to EC 2011/10. PLA and ABS exhibited good physico-mechanical
-    properties with for 42 and 76 MPa tensile strength and 4.6, 3.8 % elongation at
-    break, respectively as hard packaging item. The overall migration was acceptable
-    according to EC 2011/10. 3D printing, interactive design and packaging materials
-    research fields are combined to create sustainable packaging mugs for interested
-    and healthy applications. Overall, interactive design, ancient Egyptian identity
-    and 3D printing with ecofriendly PLA and ABS are shared together to produce interactive
-    design mug with Egyptian vision.
-  venue: 'Journal of Design Sciences and Applied Arts/Journal of Design Sciences and
-    Applied Arts '
 - title: Durability Assessment of Additively Manufactured Multi‐Material Components
     for Potential Applications in Structures Exposed to Marine Environments
   date: 2025-11
@@ -18875,46 +18785,6 @@ papers:
     conductivity values could be engineered that are difficult to achieve with traditional
     interior building materials.
   venue: ''
-- title: Study of the processing speed and temperature influence on 3D printing by
-    extrusion of polymers pellets
-  date: 2024-02
-  url: https://repositorio.ufscar.br/handle/20.500.14289/19916.
-  category: processes
-  subcategory: fdm-process
-  authors:
-  - Gabriel Consoni Zutin
-  abstract: Additive manufacturing is gaining more space in the universe of large-scale
-    production. Invented as an agile and flexible production process, it emerged as
-    a rapid prototyping alternative for small assemblies with complex geometry. Today,
-    the challenges in this new direction towards large-scale manufacturing are numerous.
-    Larger printing platforms, combined with the use of large extruders controlled
-    by robotic arms are examples of new applications of additive manufacturing. The
-    process also needs to adapt to the new requirements. It can be said that the printing
-    quality combined with good properties are among the most desired by the market.
-    In this way, the main objective of this research was to identify the influence
-    of the variables speed and temperature in the printing method by extrusion of
-    granulated material, in the properties of the extruded polymer and printing quality.
-    For this, samples were collected from an extruder customized for vertical orientation
-    of three different polymers (ABS, PLA and PCL), dimensional measurements of filaments
-    were carried out, as well as measurement of extrusion pressure, weight and volume.
-    Thermal characterization was also carried out using DSC (Differential Scanning
-    Calorimetry), to verify the thermal transition temperatures (Tg and Tm) and the
-    degree of crystallinity (Xc). to verify the glass and melt temperatures (Tg and
-    Tm), and the degree of crystallinity (Xc). After compiling all the results, it
-    is possible to conclude that for the three polymers, the rotation speed of 20
-    rpm manages can deliver filaments with good properties, without significantly
-    losing the geometric qualities. ABS proved to be better when extruded at 190°C
-    and it was also possible to conclude that at 180°C the ABS may not have melted
-    correctly, and that at 200°C there are signs of degradation of the material. PLA
-    showed its best performance extruded at 170°C and at lower temperatures, its density
-    was lower, which can be explained by the polymer not having melted correctly.
-    For PCL, better characteristics were observed when extruded at a temperature of
-    70°C, but there was great difficulty in handling, cooling and solidifying the
-    samples due to its low melting temperature, relatively close to room temperature.
-    Finally, it is possible to conclude that PCL is not suitable for large extruders,
-    and for the additive manufacturing process of large-scale parts.
-  venue: LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones
-    Científicas)
 - title: Sunlu 3d Discount Code "AVA" Get 30% Off On All Products!
   date: 2026-01
   url: https://doi.org/10.5281/zenodo.18296973
@@ -35214,35 +35084,6 @@ papers:
     and mechanical properties • The impact of design parameters on the physical and
     mechanical properties of rPET-based materials is investigated
   venue: International Journal of Lightweight Materials and Manufacture
-- title: Impact of infill pattern and line width on tensile strength of PLA FDM 3d
-    printing
-  date: 2025-01
-  url: https://doi.org/10.37373/tekno.v12i1.1221
-  category: processes
-  subcategory: fdm-process
-  authors:
-  - Agus Wahyudi
-  - Dini Cahyandari
-  - Slamet Saefudin
-  abstract: 'Mechanical properties of Fused Deposition Modelling (FDM) 3D-printed
-    products are a top priority in prosthesis manufacturing. Damage to 3D-printed
-    products is often caused by the low mechanical strength when subjected to loading.
-    Many parameters can influence the strength of the printed product during the process,
-    including the infill pattern and line width. The infill pattern and line width
-    serve as benchmarks for product quality, making it important to understand the
-    impact of printing parameters to achieve optimal product strength. This study
-    aims to analyze the mechanical properties of 3D-printed products through tensile
-    testing with variations in infill pattern and line width. The method used to determine
-    the mechanical properties is tensile testing. The tensile test samples were made
-    using a Creality Ender 3 Pro 3D printer. The printing parameters were varied with
-    three patterns: cubic, line, and triangle, as well as two infill line widths:
-    0.4 mm and 0.5 mm. The tensile test results showed significant differences in
-    the variations of infill pattern and line width. The highest tensile strength
-    was obtained with the line pattern and 0.5 mm line width, with an average tensile
-    strength of 28.85 MPa, while the lowest value was observed with the cubic pattern
-    and 0.4 mm line width, with an average of 27.63 MPa. These findings can serve
-    as a valuable reference in the printing of prosthetic products using FDM 3D printing'
-  venue: TEKNOSAINS Jurnal Sains Teknologi dan Informatika
 - title: Static and Dynamic Mechanical Properties of Additively Manufactured Short
     Carbon Fiber-Reinforced Nylon Composites Scross Varying Infill Patterns
   date: 2025-01
@@ -42809,39 +42650,6 @@ papers:
     In addition, the mean void orientation angle showed that the closer it is to 0o,
     the weaker the part.
   venue: Key engineering materials
-- title: Comparative Mechanical Performance of FDM-Printed PETG and ABS at Different
-    Infill Percentages
-  date: 2025-12
-  url: https://doi.org/10.70935/y4n8aq82
-  category: processes
-  subcategory: fdm-process
-  authors:
-  - Saeful Rofi Romadhon
-  - Baharudin Priwintoko
-  - Wahyu Hidayat
-  abstract: The use of Fused Deposition Modeling (FDM) in additive manufacturing requires
-    a material selection strategy that considers not only strength, but also the balance
-    between stiffness, ductility, toughness, and surface resistance. This study evaluates
-    the comparative mechanical performance of Acrylonitrile Butadiene Styrene (ABS)
-    and Polyethylene Terephthalate Glycol (PETG) at 25%, 50%, 75%, and 100% infill
-    using FDM printing and performance-map analysis. Specimens were designed according
-    to ASTM standards and printed using the same printer, hexagonal infill pattern,
-    print speed, and build orientation, while material-specific parameters such as
-    extrusion temperature, heated bed temperature, layer height, first-layer height,
-    enclosure, and cooling fan setting were adjusted according to ABS and PETG processing
-    requirements. Mechanical characterization included tensile, flexural, impact,
-    Shore D hardness, and density tests. The highest tensile strength was obtained
-    by PETG at 100% infill, reaching 40.74 MPa, while ABS at the same infill reached
-    38.72 MPa. PETG also showed the highest elongation at break of 16.16%, flexural
-    strength of 59.51 MPa, and impact strength of 0.053 J/mm². In contrast, ABS produced
-    the highest surface hardness, reaching 84.17 Shore D at 100% infill, compared
-    with 80.42 Shore D for PETG. The density values of both materials increased with
-    infill and became similar at 100% infill, namely 1.00 g/cm³. These findings confirm
-    a clear trade-off between strength, toughness, resilience, and hardness in FDM
-    materials. PETG offers a more balanced mechanical profile for applications that
-    require strength, deformation tolerance, and impact resistance, while ABS remains
-    relevant for applications that prioritize rigidity and surface hardness.
-  venue: Multidisciplinary Innovations and Research in Applied Engineering
 - title: 'Mechanical Behavior of 3D Printed Acrylonitrile Butadiene Styrene and Thermoplastic
     Polyurethane: Effect of Infill Pattern and Layer Height'
   date: 2026-04
@@ -43190,38 +42998,6 @@ papers:
     materials to fabricate mechanically stable and electrochemically active electrodes,
     providing a foundation for future 3D-printed energy storage systems.
   venue: Rapid Prototyping Journal
-- title: The effect of infill structure modification on impact and flexural strength
-    of recycled PET filament in fused deposition modeling
-  date: 2026-05
-  url: https://doi.org/10.37373/jttm.v7i2.2278
-  category: processes
-  subcategory: fdm-process
-  authors:
-  - Yasir Akmal
-  - Rahmat Doni Widodo
-  - Muhammad Irfan Nuryanta
-  abstract: This study investigated the effect of hexagonal, re-entrant, and chiral
-    infill structure modification on the impact and flexural strength of recycled
-    polyethylene terephthalate (PET) filament derived from waste plastic bottles in
-    the fused deposition modeling process. The increasing demand for sustainable materials
-    in additive manufacturing encouraged the reuse of plastic waste as an alternative
-    filament source. An experimental quantitative method was applied by producing
-    recycled polyethylene terephthalate filament and printing test specimens using
-    a three-dimensional printer in accordance with ASTM D256 for impact testing and
-    ASTM D790 for flexural testing. The results showed that the chiral infill pattern
-    produced the highest impact strength value of 0.00982J/mm², indicating superior
-    energy absorption capability under dynamic loading. In contrast, the hexagonal
-    pattern exhibited the lowest impact strength value of 0.00284J/mm². For flexural
-    performance, the unpatterned specimens achieved the highest flexural strength
-    of 14.84MPa, significantly surpassing the patterned specimens due to a larger
-    effective cross-sectional area. In contrast, the hexagonal pattern showed the
-    lowest flexural strength value of 2.16MPa. For the elastic modulus, the unpatterned
-    specimens reached the highest stiffness of 0.27GPa. Conversely, the hexagonal
-    pattern showed the lowest stiffness value of 0.028GPa. These findings affirm the
-    existence of a trade-off between dynamic toughness and static flexural strength
-    depending on the infill design. Therefore, the choice of infill should be adjusted
-    according to the intended mechanical applications of the printed component
-  venue: JTTM Jurnal Terapan Teknik Mesin
 - title: Evaluation of Mechanical Properties and Characterization by SEM of PETG with
     40%, 80%, and 100% Material Infill
   date: 2026-07
@@ -50539,43 +50315,6 @@ papers:
     define a method for the development of cost-effective, high-strength smart materials
     appropriate for sensing applications.
   venue: International Journal of Nanoelectronics and Materials (IJNeaM)
-- title: Advancing Sustainable Manufacturing through Multi-Material Additive Manufacturing
-  date: 2025-10
-  url: https://sure.sunderland.ac.uk/view/creators/Naveed=3ANida=3A=3A.html>
-  category: processes
-  subcategory: fdm-process
-  authors:
-  - Nida Naveed
-  abstract: 'Background: Sustainable engineering focuses on designing and manufacturing
-    products that meet current needs without compromising future generations or the
-    environment, emphasizing waste reduction, resource conservation, and ecological
-    balance. Additive Manufacturing (AM), particularly Multi-Material Additive Manufacturing
-    (MMAM), offers significant potential for sustainability through material efficiency
-    and functional integration. However, MMAM faces challenges including material
-    compatibility, bonding issues, residual stress, and process control complexities.
-    Objective: This study aims to present a novel MMAM strategy combining virgin polylactic
-    acid (vPLA) with recycled polylactic acid (rPLA) in a layered configuration to
-    simultaneously improve mechanical performance and enhance sustainability in 3D
-    printed components. Methods: Components were fabricated using vPLA and rPLA in
-    layered configurations. Mechanical testing (tensile strength, elongation, tensile
-    modulus) was performed. Thermal analysis assessed degradation temperatures and
-    residue. Full-field strain mapping, digital microscopy (DM), and scanning electron
-    microscopy (SEM) were employed to investigate microstructural characteristics,
-    interlayer adhesion, and failure mechanisms. Results: Mechanical testing revealed
-    that vPLA as the exterior material significantly improved tensile strength and
-    elongation (10–25%) over single-material prints, while tensile modulus depended
-    on material distribution. Thermal analysis indicated both vPLA and rPLA degrade
-    around 330∘C, with rPLA showing higher end-of-degradation temperatures (461.7∘C)
-    and increased residue, suggesting improved thermal stability. Strain mapping,
-    DM, and SEM confirmed that vPLA-rich regions exhibited superior interlayer adhesion
-    with fewer defects, whereas rPLA-dominated areas showed higher porosity and brittle
-    failure. Conclusion: These findings underscore that strategic material placement
-    in MMAM can effectively mitigate the inherent deficiencies of recycled polymers,
-    reducing reliance on virgin materials. This work contributes to broader sustainability
-    objectives by enhancing energy efficiency and promoting a circular economy within
-    AM, establishing a robust foundation for industrial implementations and future
-    eco-efficient FDM processes.'
-  venue: Sunderland Repository (University of Sunderland)
 - title: Additive Manufacturing of Waste Electrical and Electronic Equipment (WEEE)
     Produced From Acrylonitrile Butadiene Styrene (ABS)
   date: 2024-09
@@ -124879,31 +124618,6 @@ papers:
     ABS parts, while moderate temperatures are preferable when dimensional accuracy
     must be preserved.
   venue: International Journal of 3D Printing Technologies and Digital Industry
-- title: Pengaruh Pasca-Pemrosesan Annealing Terhadap Sifat Mekanis Polimer Hasil
-    Cetak 3D Fused Deposition Modeling (FDM)
-  date: 2024-02
-  url: https://doi.org/10.70746/jstunsada.v13i2.463
-  category: processes
-  subcategory: fdm-process
-  authors:
-  - Juan Pratama
-  abstract: Nowadays, 3-dimensional (3D) printing technology using the Fused Deposition
-    Modeling (FDM) type for processing polymer materials is widely known and used
-    because of its capability to produce products with complex shapes. Even though
-    they have many advantages, FDM 3D printed products also have several disadvantages,
-    where low mechanical properties are one of the main weaknesses of FDM 3D printed
-    products caused by the non-uniform cooling process in the FDM 3D printed polymer
-    material. In this research, post-processing annealing was carried out to determine
-    the effect of reheating and uniform cooling on the mechanical properties of polylactic
-    acid (PLA) 3D printed FDM results. The specimens were printed by varying the raster
-    angle in the print parameters. Then, 3 variations of annealing temperature were
-    used, i.e., 80, 120, and 150 °C. The research results show that post-processing
-    annealing does not have a significant effect on the tensile strength, elongation,
-    and elastic modulus of 3D FDM printed PLA, regardless of the raster angle used.
-    In the end, this research can confirm one of the previous findings that post-processing
-    annealing is a less effective method for improving the mechanical properties of
-    FDM 3D printed products, especially PLA.
-  venue: Jurnal Sains & Teknologi Fakultas Teknik Universitas Darma Persada.
 - title: Annealing effects on mechanical and electrical properties of FDM-printed
     PLA/CB parts
   date: 2026-02
@@ -138088,35 +137802,6 @@ papers:
     validation procedures, sustainable material selection, and scalable manufacturing
     strategies.
   venue: Frontiers in Mechanical Engineering
-- title: 'Advances and Applications of Heat Pipes: A Review'
-  date: 2026-10
-  url: https://doi.org/10.21608/ejmtc.2026.461931.1387
-  category: processes
-  subcategory: sla-dlp
-  authors:
-  - Ahmed Mohamed Radwan
-  abstract: This review maps the fundamentals, classifications, and recent advances
-    of heat pipes as passive two-phase thermal transport devices across electronics,
-    energy systems, HVAC, cryogenics, and flexible platforms. It outlines working
-    principles and operating limits, then compares conventional and wickless thermosyphons,
-    loop and pulsating configurations, and flat vapor-chamber variants, emphasizing
-    how geometry, wick topology, and working-fluid choice govern thermal resistance,
-    startup behavior, and orientation tolerance. Current progress concentrates on
-    architected porous wicks (biporous/composite) that balance permeability and capillary
-    pressure, ultra-thin and additively manufactured formats for compact hardware,
-    and judicious nanofluid formulations that reduce device thermal resistance when
-    stability and viscosity are controlled. Representative data show higher heat loads
-    and lower resistances with biporous/composite wicks; reliable spreading and sub-K/W
-    resistances in ultra-thin and micro-grooved designs; and strong gains in oscillating
-    heat pipes with graphene-based nanofluids at optimized filling ratios/concentrations.
-    Applications span high-density electronics, waste-heat recovery and solar receivers,
-    building air-handling, cryogenic thermal control, and emerging soft/flexible systems.
-    Key challenges remain avoiding dry-out under transients, ensuring dependable startup
-    across temperatures/orientations, managing long-term materials compatibility (especially
-    with alkali metals), and translating lab enhancements into manufacturable, durable
-    products.
-  venue: Journal of Engineering Science and Military Technologies /Journal of Engineering
-    Science and Military Technologies
 - title: Microstructural evolution and mechanical properties of PBF-LB/M Inconel 718
     lattice structures subjected to different heat treatments
   date: 2026-11
@@ -142260,40 +141945,6 @@ papers:
     step by step. Finally, presents experimental results comparing the recycled filament’s
     properties with commercial alternatives.
   venue: Journal of Neonatal Surgery
-- title: Enhancing Acoustic Absorption Performance Through 3D-Printed Infill Designs
-    and Material Selection in Fused Filament Fabrication
-  date: 2026-09
-  url: https://doi.org/10.21872/annual2025_9065
-  category: processes
-  subcategory: fdm-process
-  authors:
-  - Unaffiliated
-  - Weijun Shen
-  - NA
-  abstract: This study explores the potential of Fused Filament Fabrication (FFF)
-    3D printing to enhance acoustic absorption performance by leveraging innovative
-    infill designs and material selection. Addressing a critical gap in current research,
-    this work examines how geometric configurations and material properties influence
-    sound absorption efficiency. Polylactic acid (PLA), acrylonitrile butadiene styrene
-    (ABS), and polyethylene terephthalate glycol (PETG) are utilized to evaluate the
-    acoustic performance of traditional infill patterns, including aligned rectilinear,
-    honeycomb, triangles, gyroid, and grid, alongside a novel Kresling Origami (KO)
-    structure. The results demonstrate that the KO pattern achieves superior sound
-    absorption compared to conventional patterns, with material properties playing
-    a significant role in performance variations across frequency ranges. PLA and
-    PETG exhibit promising acoustic properties, while ABS demonstrates potential in
-    specific configurations, highlighting the influence of material damping characteristics
-    and density. Design parameters such as infill density, cell size, and wall thickness
-    further influence the absorption performance, demonstrating the importance of
-    integrated design strategies. This research underscores the potential of 3D-printed
-    structures for customizable and sustainable noise management solutions. By enabling
-    precise control over internal geometries and material combinations, 3D printing
-    presents a unique opportunity to optimize acoustic absorption for various applications,
-    including environmental noise mitigation and soundproofing systems. Future work
-    will focus on refining geometric and material parameters and expanding the study
-    to include additional materials and larger frequency ranges, paving the way for
-    advanced, multi-functional acoustic absorbers tailored to specific needs.
-  venue: IISE Annual Conference & Expo
 - title: 'Tailoring mechanical and functional properties of Thermoplastic Polyurethane
     (TPU) filaments for additive manufacturing: A review of blends and additives'
   date: 2026-10
@@ -147009,35 +146660,6 @@ papers:
     subsequent characterization of compressive and thermal properties is presented,
     and the findings are discussed with respect to future applicability.
   venue: elib (German Aerospace Center)
-- title: Mechanical Enhancement of Lattice Structures and Multimaterial Interfaces
-    in Additive Manufacturing
-  date: 2026-01
-  url: https://hdl.handle.net/1854/LU-01M3SB1DWZX0J9E9Z0MNSXN2EB
-  category: generative-design
-  subcategory: lattice-design
-  authors:
-  - Laia Farràs-Tasias
-  abstract: 3D-printen heeft de manier waarop producten worden ontworpen en vervaardigd
-    ingrijpend veranderd. Het maakt mogelijk om complexe, lichte en maatgemaakte onderdelen
-    te produceren voor toepassingen variërend van luchtvaart en gezondheidszorg tot
-    consumentengoederen. Toch berust het vervaardigen van hoogwaardige onderdelen
-    nog op trial-and-error, waardoor het proces inefficiënt en moeilijk voorspelbaar
-    blijft. Bovendien falen onderdelen die uit meerdere materialen bestaan op overgang
-    tussen die materialen, wat toepassing in geavanceerde systemen beperkt. Dit doctoraatsonderzoek
-    pakt beide uitdagingen aan. Ten eerste wordt een systematische methode ontwikkeld
-    om 3D-printinstellingen te optimaliseren door het stromingsgedrag van materialen
-    tijdens het printen te koppelen aan de uiteindelijke mechanische prestaties van
-    geprinte structuren. Hierdoor wordt de noodzaak voor tijdrovende en kostbare experimenten
-    verminderd en kunnen ingenieurs efficiënter beter presterende componenten ontwerpen.
-    De methode werd aangetoond in toepassingen zoals flexibele structuren voor aanpasbare
-    vliegtuigvleugels en gepersonaliseerde schoenzolen. Ten tweede verbetert dit onderzoek
-    de sterkte van multimateriaal 3D-geprinte onderdelen door nieuwe interfaceontwerpen
-    te ontwikkelen die materialen mechanisch met elkaar verankeren op verschillende
-    lengteschalen. Deze ontwerpen verminderen aanzienlijk het risico dat materialen
-    van elkaar loskomen. Door 3D-printen voorspelbaarder, efficiënter en betrouwbaarder
-    te maken, draagt dit onderzoek bij aan de bredere toepassing van geavanceerde
-    productietechnologieën in toekomstige technische en industriële toepassingen.
-  venue: Ghent University Academic Bibliography (Ghent University)
 - title: Development of strategies for wire arc additive manufacturing of lattice
     structures
   date: 2026-01
@@ -154033,7 +153655,7 @@ papers:
   - Ashish Sinha
   - Ghassan Hamarneh
   venue: ''
-  code_url: https://github.com/sinAshish/Hessian_Vessel_Priors
+  code_url: null
   project_url: ''
   abstract: 'Accurately reconstructing a vessel from sparse annotations is an ill-posed
     problem and often fails to model thin, highly-branched anatomies due to discrete

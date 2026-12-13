@@ -6,17 +6,17 @@ Bootstrap in progress.
 
 ## 📊 Corpus Statistics
 
-**6123 papers** across **9 categories**.  
+**6111 papers** across **9 categories**.  
 Sources: **arXiv** 423 (7%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| processes | **3017** | 1077 | ████████████ |
-| materials | **2000** | 637 | ████████░░░░ |
+| processes | **3007** | 1073 | ████████████ |
+| materials | **1999** | 637 | ████████░░░░ |
 | part-quality | **408** | 124 | ██░░░░░░░░░░ |
-| generative-design | **366** | 82 | █░░░░░░░░░░░ |
+| generative-design | **365** | 81 | █░░░░░░░░░░░ |
 | slicing | **131** | 48 | █░░░░░░░░░░░ |
 | print-farm | **121** | 68 | █░░░░░░░░░░░ |
 | printers | **43** | 19 | █░░░░░░░░░░░ |
@@ -34,9 +34,9 @@ Sources: **arXiv** 423 (7%).
 | 2018 | 2 | █░░░░░░░░░░░ |
 | 2019 | 1 | █░░░░░░░░░░░ |
 | 2023 | 449 | ███░░░░░░░░░ |
-| 2024 | 1808 | ███████████░ |
-| 2025 | 1951 | ████████████ |
-| 2026 | 1908 | ████████████ |
+| 2024 | 1805 | ███████████░ |
+| 2025 | 1946 | ████████████ |
+| 2026 | 1904 | ████████████ |
 
 ### Momentum (hottest categories)
 
@@ -45,10 +45,10 @@ Sources: **arXiv** 423 (7%).
 | Print Farm | 121 | 5.7/mo | 56% | 191 |
 | Printers | 43 | 1.6/mo | 44% | 134 |
 | Slicing | 131 | 4.0/mo | 37% | 78 |
-| Processes | 3017 | 89.8/mo | 36% | 52 |
-| Materials | 2000 | 53.1/mo | 32% | 29 |
+| Processes | 3007 | 89.4/mo | 36% | 53 |
+| Materials | 1999 | 53.1/mo | 32% | 29 |
 | Part Quality | 408 | 10.3/mo | 30% | 12 |
-| Generative Design | 366 | 6.8/mo | 22% | -12 |
+| Generative Design | 365 | 6.8/mo | 22% | -14 |
 | Applications | 23 | 0.3/mo | 17% | -38 |
 | Surveys | 14 | 0.2/mo | 14% | -57 |
 
@@ -57,11 +57,11 @@ Sources: **arXiv** 423 (7%).
 | Keyword | Papers | Burst |
 |---------|--------|-------|
 | calibration | 120 | 1.46 |
-| layer adhesion | 51 | 1.38 |
+| layer adhesion | 51 | 1.39 |
 | toolpath | 47 | 1.36 |
-| infill | 261 | 1.01 |
-| additive manufacturing | 827 | 0.87 |
-| lattice | 214 | 0.78 |
+| infill | 258 | 1.0 |
+| additive manufacturing | 824 | 0.87 |
+| lattice | 213 | 0.78 |
 | topology optimization | 134 | 0.76 |
 
 ### Top venues
