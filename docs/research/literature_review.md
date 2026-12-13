@@ -1,6 +1,6 @@
 # Literature Review
 
-**Generated:** 2026-12-08  
+**Generated:** 2026-12-13  
 **Corpus:** 6,123 papers across 20 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
