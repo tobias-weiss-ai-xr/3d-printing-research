@@ -161329,8 +161329,8 @@ papers:
     Parts
   date: 2026-01
   url: https://www.croris.hr/crosbi/publikacija/resolve/croris/982415
-  category: fdm-process
-  subcategory: fdm-process
+  category: part-quality
+  subcategory: strength
   authors:
   - Ivan Goran Kovačić
   - Maja Dundović
@@ -161358,7 +161358,7 @@ papers:
     на 3D-принтерах методом наплавлення
   date: 2026-06
   url: https://doi.org/10.32515/2664-262x.2026.14(45).41-52
-  category: fdm-process
+  category: applications
   subcategory: fdm-process
   authors:
   - П. М. Єрьомін
@@ -161377,8 +161377,8 @@ papers:
     Modeling for Low to Medium Batches
   date: 2024-02
   url: https://doi.org/10.1089/3dp.2022.0044
-  category: fdm-process
-  subcategory: fdm-process
+  category: print-farm
+  subcategory: dfam
   authors:
   - Mario Enrique Hernández Korner
   - María Pilar Lambán
@@ -161405,8 +161405,8 @@ papers:
     Deposition Modeling) for PLA Material
   date: 2024-12
   url: https://doi.org/10.4271/2024-28-0240
-  category: fdm-process
-  subcategory: fdm-process
+  category: part-quality
+  subcategory: dfam
   authors:
   - Thejasree Pasupuleti
   - Manikandan Natarajan
@@ -161438,8 +161438,8 @@ papers:
     Learning
   date: 2024-10
   url: https://doi.org/10.1109/uv63228.2024.11189134
-  category: fdm-process
-  subcategory: fdm-process
+  category: print-farm
+  subcategory: defects
   authors:
   - Wenqiang Ge
   - Longfei Zhou
@@ -161462,8 +161462,8 @@ papers:
 - title: Textile Fibers in 3D Printing
   date: 2024-01
   url: https://doi.org/10.2478/9788367405355-016
-  category: polymer-materials
-  subcategory: fdm-process
+  category: print-farm
+  subcategory: polymer-materials
   authors:
   - Eugen Constantin Ailenei
   - Carmen Tiţă
@@ -161501,8 +161501,8 @@ papers:
     Strength of PLA Structures Filled with Photopolymer Resin
   date: 2026-01
   url: https://www.croris.hr/crosbi/publikacija/resolve/croris/968104
-  category: infill
-  subcategory: fdm-process
+  category: part-quality
+  subcategory: supports
   authors:
   - Luka Brčić
   - Ivan Grgić
@@ -161537,7 +161537,7 @@ papers:
 - title: Material Characterization of FDM-Printed PLA Parts of FDM-Printed PLA Parts
   date: 2026-01
   url: https://www.croris.hr/crosbi/publikacija/resolve/croris/982413
-  category: strength
+  category: part-quality
   subcategory: fdm-process
   authors:
   - Ivan Goran Kovačić
@@ -161562,7 +161562,7 @@ papers:
 - title: Topology optimization for additive manufacturing
   date: 2024-01
   url: https://www.croris.hr/crosbi/publikacija/resolve/croris/867751
-  category: topology-optimization
+  category: generative-design
   subcategory: topology-optimization
   authors:
   - Damir Godec
@@ -161583,8 +161583,8 @@ papers:
     for additive manufacturing
   date: 2026-06
   url: https://resolver.tudelft.nl/f1ed95f1-903a-4b59-82a5-de935a794bcb
-  category: topology-optimization
-  subcategory: defects
+  category: part-quality
+  subcategory: topology-optimization
   authors:
   - M.N.S. DAS
   abstract: Additive manufacturing (AM) has revolutionized part manufacturing, offering
@@ -161615,8 +161615,8 @@ papers:
     manufacturing induced mechanical anisotropy
   date: 2025-06
   url: https://doi.org/10.1088/1742-6596/3043/1/012075
-  category: topology-optimization
-  subcategory: strength
+  category: print-farm
+  subcategory: topology-optimization
   authors:
   - Shuinan Liu
   abstract: Additive Manufacturing (AM) has gained increasing attention in a wide
@@ -161641,8 +161641,8 @@ papers:
     Estimation of Energy Absorption and Dissipation Potentials
   date: 2025-09
   url: https://elib.dlr.de/219080/1/2025_11_15_master_thesis_hugo_pamies.pdf
-  category: lattice-design
-  subcategory: polymer-materials
+  category: print-farm
+  subcategory: lattice-design
   authors:
   - Pamies Moreno, Hugo
   abstract: 'This thesis investigates the potential of additively manufactured auxetic
@@ -161681,8 +161681,8 @@ papers:
     experiments and reproducible ground-truth data generation'
   date: 2026-12
   url: https://doi.org/10.1016/j.forsciint.2026.113226
-  category: calibration
-  subcategory: supports
+  category: print-farm
+  subcategory: dfam
   authors:
   - Virginie Galais
   - Cameron Anderson
@@ -161711,8 +161711,8 @@ papers:
     in wastewater via fractional 3D printing and recycled adsorbents
   date: 2026-12
   url: https://doi.org/10.1016/j.talanta.2026.131063
-  category: quality-control
-  subcategory: polymer-materials
+  category: print-farm
+  subcategory: defects
   authors:
   - Chiara Del Gaudio
   - Ada Raucci
@@ -161745,8 +161745,8 @@ papers:
     Concrete for Environmental Sustainability
   date: 2026-07
   url: https://doi.org/10.1956/jge.v22i3.948
-  category: composites
-  subcategory: fdm-process
+  category: processes
+  subcategory: dfam
   authors:
   - Jyothi kumari Ganta
   abstract: 3D-printed concrete, a transformative technology in the construction field
@@ -161783,8 +161783,8 @@ papers:
 - title: Additive manufacturing for Industry 4.0
   date: 2026-01
   url: https://doi.org/10.1016/b978-0-443-54019-6.00005-4
-  category: fleet-management
-  subcategory: fdm-process
+  category: applications
+  subcategory: dfam
   authors:
   - Abid Haleem
   - Mohd Javaid
@@ -161793,8 +161793,8 @@ papers:
 - title: ADDITIVELY MANUFACTURED FAÇADES From stress fields to AI-assisted toolpaths
   date: 2026-05
   url: https://uwe-repository.worktribe.com/output/16845365
-  category: fleet-management
-  subcategory: polymer-materials
+  category: slicing
+  subcategory: toolpath
   authors:
   - Tavs Jørgensen
   - Nzar Naqeshbandi
@@ -161812,8 +161812,8 @@ papers:
     method
   date: 2025-02
   url: https://journal.hep.com.cn/jseu/EN/10.3969/j.issn.1003-7985.2025.01.014
-  category: fleet-management
-  subcategory: polymer-materials
+  category: print-farm
+  subcategory: topology-optimization
   authors:
   - Yiming GUO
   - Wanyuan ZHANG
@@ -161838,8 +161838,8 @@ papers:
     CTFE) Actuators
   date: 2026-06
   url: https://resolver.tudelft.nl/8348ea1f-289c-4bc5-a031-455cd6efdcec
-  category: fleet-management
-  subcategory: polymer-materials
+  category: print-farm
+  subcategory: dfam
   authors:
   - S.R. IJssel de Schepper
   abstract: Unlike conventional actuators, unimorph bending cantilever actuators rely
@@ -161876,7 +161876,7 @@ papers:
     FDM-printed CF/POSS/PEKK composites
   date: 2026-12
   url: https://doi.org/10.1016/j.compositesa.2026.110501
-  category: post-processing
+  category: print-farm
   subcategory: fdm-process
   authors:
   - Jiaju Hu
@@ -161889,8 +161889,8 @@ papers:
     Evaluation of Mechanical Properties and Dimensional Stability'
   date: 2026-12
   url: https://doi.org/10.3390/app162311919
-  category: post-processing
-  subcategory: fdm-process
+  category: print-farm
+  subcategory: dfam
   authors:
   - Kenan Muhamedagić
   - Maida Cohodar
@@ -161917,7 +161917,7 @@ papers:
 - title: 'МАТЕМАТИЧНІ МОДЕЛІ ПОСТОБРОБЛЕННЯ ДЕТАЛЕЙ, ВИГОТОВЛЕНИХ МЕТОДОМ FDM: ОГЛЯД'
   date: 2026-12
   url: https://nv.nung.edu.ua/index.php/nv/article/view/940
-  category: post-processing
+  category: part-quality
   subcategory: fdm-process
   authors:
   - B. V. Demchuk
@@ -161959,7 +161959,7 @@ papers:
     PET via Salt Remelting Process
   date: 2026-12
   url: https://doi.org/10.1002/pen.71058
-  category: post-processing
+  category: print-farm
   subcategory: fdm-process
   authors:
   - Okan Gül

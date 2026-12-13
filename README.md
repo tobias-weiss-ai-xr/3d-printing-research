@@ -6,33 +6,22 @@ Bootstrap in progress.
 
 ## 📊 Corpus Statistics
 
-**6123 papers** across **20 categories**.  
+**6123 papers** across **9 categories**.  
 Sources: **arXiv** 423 (7%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| processes | **3016** | 1076 | ████████████ |
+| processes | **3017** | 1077 | ████████████ |
 | materials | **2000** | 637 | ████████░░░░ |
-| part-quality | **402** | 119 | ██░░░░░░░░░░ |
-| generative-design | **365** | 82 | █░░░░░░░░░░░ |
-| slicing | **130** | 47 | █░░░░░░░░░░░ |
-| print-farm | **109** | 62 | █░░░░░░░░░░░ |
+| part-quality | **408** | 124 | ██░░░░░░░░░░ |
+| generative-design | **366** | 82 | █░░░░░░░░░░░ |
+| slicing | **131** | 48 | █░░░░░░░░░░░ |
+| print-farm | **121** | 68 | █░░░░░░░░░░░ |
 | printers | **43** | 19 | █░░░░░░░░░░░ |
-| applications | **21** | 2 | █░░░░░░░░░░░ |
+| applications | **23** | 4 | █░░░░░░░░░░░ |
 | surveys | **14** | 2 | █░░░░░░░░░░░ |
-| fdm-process | **5** | 2 | █░░░░░░░░░░░ |
-| fleet-management | **4** | 3 | █░░░░░░░░░░░ |
-| post-processing | **4** | 4 | █░░░░░░░░░░░ |
-| topology-optimization | **3** | 1 | █░░░░░░░░░░░ |
-| calibration | **1** | 1 | █░░░░░░░░░░░ |
-| composites | **1** | 1 | █░░░░░░░░░░░ |
-| infill | **1** | 1 | █░░░░░░░░░░░ |
-| lattice-design | **1** | 0 | █░░░░░░░░░░░ |
-| polymer-materials | **1** | 0 | █░░░░░░░░░░░ |
-| quality-control | **1** | 1 | █░░░░░░░░░░░ |
-| strength | **1** | 1 | █░░░░░░░░░░░ |
 
 ### By year
 
@@ -53,26 +42,15 @@ Sources: **arXiv** 423 (7%).
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Fleet Management | 4 | 0.2/mo | 75% | 275 |
-| Print Farm | 109 | 5.2/mo | 57% | 195 |
-| Fdm Process | 5 | 0.2/mo | 40% | 140 |
+| Print Farm | 121 | 5.7/mo | 56% | 191 |
 | Printers | 43 | 1.6/mo | 44% | 134 |
-| Calibration | 1 | 0.1/mo | 100% | 100 |
-| Composites | 1 | 0.1/mo | 100% | 100 |
-| Infill | 1 | 0.1/mo | 100% | 100 |
-| Post Processing | 4 | 0.3/mo | 100% | 100 |
-| Quality Control | 1 | 0.1/mo | 100% | 100 |
-| Strength | 1 | 0.1/mo | 100% | 100 |
-| Slicing | 130 | 3.9/mo | 36% | 74 |
-| Processes | 3016 | 89.7/mo | 36% | 52 |
-| Topology Optimization | 3 | 0.1/mo | 33% | 33 |
+| Slicing | 131 | 4.0/mo | 37% | 78 |
+| Processes | 3017 | 89.8/mo | 36% | 52 |
 | Materials | 2000 | 53.1/mo | 32% | 29 |
-| Part Quality | 402 | 9.9/mo | 30% | 8 |
-| Polymer Materials | 1 | 0.0/mo | 0% | 0 |
-| Generative Design | 365 | 6.8/mo | 22% | -12 |
+| Part Quality | 408 | 10.3/mo | 30% | 12 |
+| Generative Design | 366 | 6.8/mo | 22% | -12 |
+| Applications | 23 | 0.3/mo | 17% | -38 |
 | Surveys | 14 | 0.2/mo | 14% | -57 |
-| Applications | 21 | 0.2/mo | 10% | -68 |
-| Lattice Design | 1 | 0.0/mo | 0% | -100 |
 
 ### Trending keywords
 
@@ -105,11 +83,11 @@ Sources: **arXiv** 423 (7%).
 
 | Cell | Papers |
 |------|--------|
-| `polymer-materials/fdm-process` | 1 |
-| `infill/fdm-process` | 1 |
-| `strength/fdm-process` | 1 |
-| `topology-optimization/topology-optimization` | 1 |
-| `topology-optimization/defects` | 1 |
+| `applications/fdm-process` | 1 |
+| `part-quality/dfam` | 1 |
+| `print-farm/polymer-materials` | 1 |
+| `part-quality/supports` | 1 |
+| `part-quality/topology-optimization` | 1 |
 
 *Generated 2026-12 by `scripts/standard_stats.py`.*
 

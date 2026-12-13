@@ -19,19 +19,19 @@
 
 | Cell | Recent | Total | Recent Share |
 |------|--------|-------|--------------|
-| `infill/fdm-process` | 1 | 1 | 100% |
-| `strength/fdm-process` | 1 | 1 | 100% |
-| `topology-optimization/defects` | 1 | 1 | 100% |
-| `calibration/supports` | 1 | 1 | 100% |
-| `quality-control/polymer-materials` | 1 | 1 | 100% |
-| `composites/fdm-process` | 1 | 1 | 100% |
-| `fleet-management/fdm-process` | 1 | 1 | 100% |
-| `post-processing/fdm-process` | 4 | 4 | 100% |
+| `applications/fdm-process` | 1 | 1 | 100% |
+| `part-quality/supports` | 1 | 1 | 100% |
+| `part-quality/fdm-process` | 2 | 2 | 100% |
+| `part-quality/topology-optimization` | 1 | 1 | 100% |
+| `processes/dfam` | 1 | 1 | 100% |
+| `applications/dfam` | 1 | 1 | 100% |
+| `print-farm/fdm-process` | 2 | 2 | 100% |
 | `print-farm/fleet-management` | 28 | 30 | 93% |
-| `fleet-management/polymer-materials` | 2 | 3 | 67% |
-| `slicing/toolpath` | 15 | 29 | 52% |
+| `print-farm/dfam` | 3 | 4 | 75% |
+| `slicing/toolpath` | 16 | 30 | 53% |
 | `printers/calibration` | 12 | 23 | 52% |
 | `printers/firmware` | 3 | 6 | 50% |
+| `print-farm/defects` | 1 | 2 | 50% |
 | `slicing/supports` | 20 | 43 | 47% |
 | `print-farm/quality-control` | 34 | 79 | 43% |
 
