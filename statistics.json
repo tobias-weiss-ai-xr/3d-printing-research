@@ -1,0 +1,552 @@
+{
+  "metadata": {
+    "total_papers": 6111,
+    "generated_date": "2026-12",
+    "taxonomy": {
+      "categories": 9,
+      "subcategories": 23,
+      "total_cells": 207,
+      "filled_cells": 37,
+      "saturation": 17.9,
+      "empty_cells": 170
+    },
+    "analysis_window": {
+      "last_12m_start": "2025-12"
+    }
+  },
+  "by_category": {
+    "applications": 23,
+    "generative-design": 365,
+    "materials": 1999,
+    "part-quality": 408,
+    "print-farm": 121,
+    "printers": 43,
+    "processes": 3007,
+    "slicing": 131,
+    "surveys": 14
+  },
+  "by_subcategory": {
+    "calibration": 23,
+    "composites": 224,
+    "defects": 284,
+    "dfam": 10,
+    "fdm-process": 2483,
+    "firmware": 6,
+    "fleet-management": 30,
+    "infill": 58,
+    "kinematics": 14,
+    "lattice-design": 161,
+    "maker-application": 13,
+    "medical-application": 8,
+    "polymer-materials": 1761,
+    "post-processing": 137,
+    "quality-control": 79,
+    "resin-materials": 17,
+    "sla-dlp": 389,
+    "strength": 32,
+    "supports": 44,
+    "survey": 14,
+    "tolerances": 89,
+    "toolpath": 30,
+    "topology-optimization": 205
+  },
+  "by_year": {
+    "1968": 1,
+    "1988": 1,
+    "2006": 1,
+    "2011": 1,
+    "2018": 2,
+    "2019": 1,
+    "2023": 449,
+    "2024": 1805,
+    "2025": 1946,
+    "2026": 1904
+  },
+  "by_cell": {
+    "processes/fdm-process": 2478,
+    "materials/polymer-materials": 1758,
+    "processes/sla-dlp": 389,
+    "part-quality/defects": 282,
+    "materials/composites": 224,
+    "generative-design/topology-optimization": 202,
+    "generative-design/lattice-design": 160,
+    "processes/post-processing": 137,
+    "part-quality/tolerances": 89,
+    "print-farm/quality-control": 79,
+    "slicing/infill": 58,
+    "slicing/supports": 43,
+    "part-quality/strength": 32,
+    "slicing/toolpath": 30,
+    "print-farm/fleet-management": 30,
+    "printers/calibration": 23,
+    "materials/resin-materials": 17,
+    "printers/kinematics": 14,
+    "surveys/survey": 14,
+    "applications/maker-application": 13,
+    "applications/medical-application": 8,
+    "printers/firmware": 6,
+    "print-farm/dfam": 4,
+    "generative-design/dfam": 3,
+    "processes/polymer-materials": 2,
+    "print-farm/defects": 2,
+    "part-quality/fdm-process": 2,
+    "print-farm/topology-optimization": 2,
+    "print-farm/fdm-process": 2,
+    "applications/fdm-process": 1,
+    "part-quality/dfam": 1,
+    "print-farm/polymer-materials": 1,
+    "part-quality/supports": 1,
+    "part-quality/topology-optimization": 1,
+    "print-farm/lattice-design": 1,
+    "processes/dfam": 1,
+    "applications/dfam": 1
+  },
+  "emerging_themes_12m": [
+    {
+      "keyword": "calibration",
+      "papers": 120
+    },
+    {
+      "keyword": "layer adhesion",
+      "papers": 51
+    },
+    {
+      "keyword": "toolpath",
+      "papers": 47
+    },
+    {
+      "keyword": "infill",
+      "papers": 258
+    },
+    {
+      "keyword": "additive manufacturing",
+      "papers": 824
+    },
+    {
+      "keyword": "lattice",
+      "papers": 213
+    },
+    {
+      "keyword": "topology optimization",
+      "papers": 134
+    }
+  ],
+  "momentum": [
+    {
+      "id": "print-farm",
+      "name": "Print Farm",
+      "total": 121,
+      "recent": 68,
+      "prior": 29,
+      "growth_pct": 134.5,
+      "recent_share": 0.562,
+      "papers_per_month": 5.7,
+      "score": 190.7
+    },
+    {
+      "id": "printers",
+      "name": "Printers",
+      "total": 43,
+      "recent": 19,
+      "prior": 10,
+      "growth_pct": 90.0,
+      "recent_share": 0.442,
+      "papers_per_month": 1.6,
+      "score": 134.2
+    },
+    {
+      "id": "slicing",
+      "name": "Slicing",
+      "total": 131,
+      "recent": 48,
+      "prior": 34,
+      "growth_pct": 41.2,
+      "recent_share": 0.366,
+      "papers_per_month": 4.0,
+      "score": 77.8
+    },
+    {
+      "id": "processes",
+      "name": "Processes",
+      "total": 3007,
+      "recent": 1073,
+      "prior": 918,
+      "growth_pct": 16.9,
+      "recent_share": 0.357,
+      "papers_per_month": 89.4,
+      "score": 52.6
+    },
+    {
+      "id": "materials",
+      "name": "Materials",
+      "total": 1999,
+      "recent": 637,
+      "prior": 656,
+      "growth_pct": -2.9,
+      "recent_share": 0.319,
+      "papers_per_month": 53.1,
+      "score": 29.0
+    },
+    {
+      "id": "part-quality",
+      "name": "Part Quality",
+      "total": 408,
+      "recent": 124,
+      "prior": 152,
+      "growth_pct": -18.4,
+      "recent_share": 0.304,
+      "papers_per_month": 10.3,
+      "score": 12.0
+    },
+    {
+      "id": "generative-design",
+      "name": "Generative Design",
+      "total": 365,
+      "recent": 81,
+      "prior": 126,
+      "growth_pct": -35.7,
+      "recent_share": 0.222,
+      "papers_per_month": 6.8,
+      "score": -13.5
+    },
+    {
+      "id": "applications",
+      "name": "Applications",
+      "total": 23,
+      "recent": 4,
+      "prior": 9,
+      "growth_pct": -55.6,
+      "recent_share": 0.174,
+      "papers_per_month": 0.3,
+      "score": -38.2
+    },
+    {
+      "id": "surveys",
+      "name": "Surveys",
+      "total": 14,
+      "recent": 2,
+      "prior": 7,
+      "growth_pct": -71.4,
+      "recent_share": 0.143,
+      "papers_per_month": 0.2,
+      "score": -57.1
+    }
+  ],
+  "category_trajectory": {
+    "applications": {
+      "2024": 12,
+      "2025": 7,
+      "2026": 4
+    },
+    "generative-design": {
+      "2023": 39,
+      "2024": 136,
+      "2025": 113,
+      "2026": 77
+    },
+    "materials": {
+      "2023": 144,
+      "2024": 609,
+      "2025": 659,
+      "2026": 587
+    },
+    "part-quality": {
+      "2023": 21,
+      "2024": 118,
+      "2025": 161,
+      "2026": 108
+    },
+    "print-farm": {
+      "2023": 2,
+      "2024": 22,
+      "2025": 30,
+      "2026": 67
+    },
+    "printers": {
+      "2023": 5,
+      "2024": 10,
+      "2025": 9,
+      "2026": 19
+    },
+    "processes": {
+      "1968": 1,
+      "1988": 1,
+      "2006": 1,
+      "2011": 1,
+      "2018": 2,
+      "2019": 1,
+      "2023": 224,
+      "2024": 856,
+      "2025": 923,
+      "2026": 997
+    },
+    "slicing": {
+      "2023": 12,
+      "2024": 39,
+      "2025": 36,
+      "2026": 44
+    },
+    "surveys": {
+      "2023": 2,
+      "2024": 3,
+      "2025": 8,
+      "2026": 1
+    }
+  },
+  "keyword_bursts": [
+    {
+      "keyword": "calibration",
+      "recent": 120,
+      "total": 245,
+      "burst_score": 1.46,
+      "recent_share": 0.0584
+    },
+    {
+      "keyword": "layer adhesion",
+      "recent": 51,
+      "total": 109,
+      "burst_score": 1.39,
+      "recent_share": 0.0248
+    },
+    {
+      "keyword": "toolpath",
+      "recent": 47,
+      "total": 103,
+      "burst_score": 1.36,
+      "recent_share": 0.0229
+    },
+    {
+      "keyword": "infill",
+      "recent": 258,
+      "total": 766,
+      "burst_score": 1.0,
+      "recent_share": 0.1255
+    },
+    {
+      "keyword": "additive manufacturing",
+      "recent": 824,
+      "total": 2823,
+      "burst_score": 0.87,
+      "recent_share": 0.4008
+    },
+    {
+      "keyword": "lattice",
+      "recent": 213,
+      "total": 813,
+      "burst_score": 0.78,
+      "recent_share": 0.1036
+    },
+    {
+      "keyword": "topology optimization",
+      "recent": 134,
+      "total": 523,
+      "burst_score": 0.76,
+      "recent_share": 0.0652
+    }
+  ],
+  "source_breakdown": {
+    "arxiv": 423,
+    "doi": 5462,
+    "other": 226
+  },
+  "venues": [
+    {
+      "name": "The International Journal of Advanced Manufacturing Technology",
+      "papers": 150
+    },
+    {
+      "name": "Polymers",
+      "papers": 121
+    },
+    {
+      "name": "Progress in Additive Manufacturing",
+      "papers": 103
+    },
+    {
+      "name": "Zenodo (CERN European Organization for Nuclear Research)",
+      "papers": 93
+    },
+    {
+      "name": "Polymer Composites",
+      "papers": 86
+    },
+    {
+      "name": "Materials",
+      "papers": 85
+    },
+    {
+      "name": "Journal of Materials Engineering and Performance",
+      "papers": 78
+    },
+    {
+      "name": "Journal of Manufacturing Processes",
+      "papers": 73
+    },
+    {
+      "name": "Lecture notes in mechanical engineering",
+      "papers": 69
+    },
+    {
+      "name": "SSRN Electronic Journal",
+      "papers": 61
+    },
+    {
+      "name": "Rapid Prototyping Journal",
+      "papers": 60
+    },
+    {
+      "name": "Additive manufacturing",
+      "papers": 60
+    },
+    {
+      "name": "Applied Sciences",
+      "papers": 56
+    },
+    {
+      "name": "Materials & Design",
+      "papers": 51
+    },
+    {
+      "name": "Journal of Materials Research and Technology",
+      "papers": 50
+    }
+  ],
+  "gaps": {
+    "thinnest_cells": [
+      {
+        "cell": "applications/fdm-process",
+        "papers": 1
+      },
+      {
+        "cell": "part-quality/dfam",
+        "papers": 1
+      },
+      {
+        "cell": "print-farm/polymer-materials",
+        "papers": 1
+      },
+      {
+        "cell": "part-quality/supports",
+        "papers": 1
+      },
+      {
+        "cell": "part-quality/topology-optimization",
+        "papers": 1
+      },
+      {
+        "cell": "print-farm/lattice-design",
+        "papers": 1
+      },
+      {
+        "cell": "processes/dfam",
+        "papers": 1
+      },
+      {
+        "cell": "applications/dfam",
+        "papers": 1
+      },
+      {
+        "cell": "processes/polymer-materials",
+        "papers": 2
+      },
+      {
+        "cell": "print-farm/defects",
+        "papers": 2
+      }
+    ],
+    "white_space": [
+      {
+        "cell": "print-farm/dfam",
+        "total": 4,
+        "recent": 3,
+        "recent_share": 0.75
+      },
+      {
+        "cell": "printers/calibration",
+        "total": 23,
+        "recent": 12,
+        "recent_share": 0.52
+      },
+      {
+        "cell": "printers/firmware",
+        "total": 6,
+        "recent": 3,
+        "recent_share": 0.5
+      },
+      {
+        "cell": "materials/resin-materials",
+        "total": 17,
+        "recent": 5,
+        "recent_share": 0.29
+      },
+      {
+        "cell": "printers/kinematics",
+        "total": 14,
+        "recent": 4,
+        "recent_share": 0.29
+      }
+    ]
+  },
+  "top_authors": [
+    {
+      "name": "Osman Ülkir",
+      "papers": 14
+    },
+    {
+      "name": "Vivek V. Bhandarkar",
+      "papers": 11
+    },
+    {
+      "name": "Giulio Mattera",
+      "papers": 11
+    },
+    {
+      "name": "Deepak Kumar",
+      "papers": 10
+    },
+    {
+      "name": "Meltem Eryıldız",
+      "papers": 10
+    },
+    {
+      "name": "Prashant Anerao",
+      "papers": 9
+    },
+    {
+      "name": "Rupinder Singh",
+      "papers": 9
+    },
+    {
+      "name": "Dhinakaran Veeman",
+      "papers": 9
+    },
+    {
+      "name": "Xiaoyong Tian",
+      "papers": 8
+    },
+    {
+      "name": "Xin Meng",
+      "papers": 8
+    },
+    {
+      "name": "Vishal Gupta",
+      "papers": 7
+    },
+    {
+      "name": "Deepa Mudgal",
+      "papers": 7
+    },
+    {
+      "name": "Zhaogui Wang",
+      "papers": 7
+    },
+    {
+      "name": "Imran Khan",
+      "papers": 7
+    },
+    {
+      "name": "Puneet Tandon",
+      "papers": 7
+    }
+  ]
+}
