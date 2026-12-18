@@ -1,19 +1,19 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-13  
-**Window:** since 2025-12 — 2056 of 6111 papers
+**Generated:** 2026-12-18  
+**Window:** since 2025-12 — 2104 of 6174 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
-| calibration | 120 | 245 | 1.5× |
-| layer adhesion | 51 | 109 | 1.4× |
-| toolpath | 47 | 103 | 1.4× |
-| infill | 258 | 766 | 1.0× |
-| additive manufacturing | 824 | 2823 | 0.9× |
-| lattice | 213 | 813 | 0.8× |
-| topology optimization | 134 | 523 | 0.8× |
+| calibration | 125 | 250 | 1.5× |
+| layer adhesion | 53 | 112 | 1.4× |
+| toolpath | 51 | 107 | 1.4× |
+| infill | 267 | 777 | 1.0× |
+| additive manufacturing | 854 | 2857 | 0.9× |
+| lattice | 218 | 821 | 0.8× |
+| topology optimization | 142 | 531 | 0.8× |
 
 ## 📈 Fastest-Growing Cells
 
@@ -26,13 +26,13 @@
 | `processes/dfam` | 1 | 1 | 100% |
 | `applications/dfam` | 1 | 1 | 100% |
 | `print-farm/fdm-process` | 2 | 2 | 100% |
-| `print-farm/fleet-management` | 28 | 30 | 93% |
-| `print-farm/dfam` | 3 | 4 | 75% |
-| `slicing/toolpath` | 16 | 30 | 53% |
-| `printers/calibration` | 12 | 23 | 52% |
-| `printers/firmware` | 3 | 6 | 50% |
-| `print-farm/defects` | 1 | 2 | 50% |
-| `slicing/supports` | 20 | 43 | 47% |
-| `print-farm/quality-control` | 34 | 79 | 43% |
+| `defects/tolerances` | 2 | 2 | 100% |
+| `defects/polymer-materials` | 1 | 1 | 100% |
+| `infill/polymer-materials` | 1 | 1 | 100% |
+| `toolpath/fdm-process` | 2 | 2 | 100% |
+| `toolpath/polymer-materials` | 1 | 1 | 100% |
+| `topology-optimization/topology-optimization` | 4 | 4 | 100% |
+| `topology-optimization/polymer-materials` | 3 | 3 | 100% |
+| `topology-optimization/composites` | 1 | 1 | 100% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.

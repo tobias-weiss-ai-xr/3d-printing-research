@@ -322,6 +322,226 @@
   "venue": "Polymer Engineering and Science"
  },
  {
+  "title": "Standardization and preliminary technological validation of recycled PLA, ABS and HDPE filaments for fused deposition modeling",
+  "date": "2026-12",
+  "url": "https://doi.org/10.35429/jtip.2025.10.20.4.1.6",
+  "category": "polymer-materials",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Yara Eleani Cotardo-Velázquez",
+   "Mariela Carrasco-Mondragón",
+   "Rodrigo Elías Salazar Lazo"
+  ],
+  "abstract": "This study standardized and preliminarily validated a mechanical recycling route for producing 1.75 mm fused deposition modeling filaments from post-consumer and post-industrial polylactic acid (PLA), acrylonitrile butadiene styrene (ABS), and high-density polyethylene (HDPE). The workflow included polymer identification, washing, controlled drying, grinding, single-screw extrusion, water cooling, pulling, winding, dimensional inspection, and FDM printing tests. Process adjustments focused on moisture reduction, temperature profiles, screw and pulling speeds, cooling, and traceability. The first project stage achieved material recovery above 90%, a nominal filament diameter of 1.75 mm with a ±0.05 mm acceptance tolerance, and successful fabrication of calibration and functional pieces. FTIR, DSC, TGA, melt flow, density, and mechanical testing were incorporated into the validation plan. The results establish a reproducible technological baseline for comparative mechanical testing and the subsequent incorporation of reinforcing nanomaterials without overstating properties not yet reported numerically.",
+  "venue": "Revista de Tecnologías en procesos Industriales"
+ },
+ {
+  "title": "Printed PLA, ABS and PET-G CF Samples Under Mechanical Tests After Climatic and Thermal Ageing",
+  "date": "2026-12",
+  "url": "https://doi.org/10.3390/ma19245281",
+  "category": "polymer-materials",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Mirosława Prochoń",
+   "Leszek Czechowski"
+  ],
+  "abstract": "This study investigated the effects of climatic and thermooxidative ageing on the mechanical and physicochemical properties of fused deposition modelling (FDM)-printed polylactic acid (PLA), acrylonitrile butadiene styrene (ABS), and carbon-fibre-reinforced glycol-modified polyethylene terephthalate (PET-G CF). Specimens manufactured from commercial filaments underwent tensile, compression, flexural, and Charpy impact tests, supplemented by Shore D hardness measurements, gravimetric monitoring, and Fourier-transform infrared (FTIR) spectroscopy. Climatic ageing involved exposure to a humid soil/compost environment at 30 °C and 80% relative humidity for five weeks, whereas thermooxidative ageing was conducted in circulating air at 70 °C for 168 h. Mechanical responses depended on the polymer and ageing treatment. For PLA, mean absorbed Charpy impact energy increased from 0.061 to 0.112 J after thermooxidative ageing. Climatic exposure produced small positive apparent-mass changes (0.405–0.693%), with no net mass loss. Shore D hardness showed no systematic decrease. Characteristic polymer absorption bands remained detectable in the FTIR spectra, although changes in carbonyl-related band-height ratios suggested possible chemical modifications, particularly in ABS following thermooxidative ageing. These findings indicate material-dependent changes over the investigated exposure periods without establishing specific degradation mechanisms or long-term durability.",
+  "venue": "Materials"
+ },
+ {
+  "title": "Enhancing tensile performance with discrete bead width and height woven toolpaths in material extrusion",
+  "date": "2026-12",
+  "url": "https://doi.org/10.15353/hi-am.v2i1.7646",
+  "category": "toolpath",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Dora Strelkova",
+   "Sandy El Moghazi",
+   "Jill Urbanic"
+  ],
+  "abstract": "As Material Extrusion (ME) matures from a prototyping technology to a manufacturing technology, realizing its full potential requires moving beyond default slicing parameters to application-specific toolpath optimization. Traditional, planar slicing, employs uniform bead dimensions in a \"one-size-fits-all\" approach, yet complex part geometries introduce toolpath voids that become crack initiation sites and failure points under load, particularly along planar deposition paths. This presents an opportunity for toolpath optimization to improve inter-layer bonding and part strength. To address this, a novel 2D weave toolpath incorporating two discrete bead widths/heights is explored, implementing algorithmic bead size patterns within and between layers to increase inter-layer/inter-pass contact areas and redistribute internal voids. In this work, the tensile strength of traditionally sliced ME parts is compared to samples printed with the 2D weave pattern. APLUS in Mastercam is used for the toolpath design and automation of the 2D weave samples, while Orca Slicer is used for slicing the traditional samples. ASTM D638 tensile specimens were fabricated on a Bambu Lab X1C using eSUN PLA. Tensile testing was performed using an MTS Criterion Model 43 50kN system with a contact extensometer and 2.5 mm/min crosshead velocity. Results are presented to validate this approach for controlling anisotropy and tuning tensile properties in ME parts. This positions toolpath generation as a Design for AM (DfAM) consideration for end-use parts, rather than just a pre-processing step. Through strategic experimentation, this study highlights both the limitations of standard planar-layer configurations and the potential of 2D weave strategies to maximize part strength within traditional ME machine constraints.",
+  "venue": "Proceedings of the Holistic Innovation in Additive Manufacturing (HI-AM) Conference"
+ },
+ {
+  "title": "Multi-Source Geodesic Surface Contours and Toolpaths for Curved-Layer FDM: A Computational Study",
+  "date": "2026-12",
+  "url": "https://doi.org/10.3390/a19121099",
+  "category": "toolpath",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Jun Wang",
+   "Shipeng Li",
+   "Long Li"
+  ],
+  "abstract": "Curved-layer fused deposition modelling (FDM) requires separate evaluation of field accuracy, path topology and layer geometry. We combine multi-source Fast Marching Method (FMM) fields, surface offsets and tetrahedral harmonic-field slabs with an adjacent-scalar-band graph connector that starts independent subpaths when no legal connection exists. Same-ring ablations on Bunny and three pre-specified Fandisk layers isolate these constraints; a continuous contour-following ring-chain provides an additional Fandisk baseline. The unified workflow and matched external-slicer comparison are restricted to Fandisk. One field generates 400 watertight slabs and mid-surfaces. All 400 layers receive geometric paths, and all 427 components are processed: 32,910 rings include ten contour-only fallbacks. The output contains 13,917 connectors and 18,993 independent subpaths. CurviSlicer and S3-Slicer use the same input and 400-layer target. CurviSlicer gives the lowest root mean square (RMS) mid-layer distance-proxy value (0.330 mm, versus 0.385 mm here and 0.451 mm for S3); our construction has the largest predecessor-normal-angle tail (95th percentile 5.880°), so no advantage is claimed. In the analytic-interior test, Sibson reconstruction gives a root-mean-square error (RMSE) of 1.101 mm and a maximum error of 2.864 mm, precluding sub-layer accuracy claims for projection. This is a reproducible computational workflow and failure analysis; physical deposition, collisions and manufacturing optimization remain unvalidated.",
+  "venue": "Algorithms"
+ },
+ {
+  "title": "Radial Interlocking Infill Strategies for Large-Scale 3D Printed Cylindrical Scaffolds",
+  "date": "2026-12",
+  "url": "https://doi.org/10.15353/hi-am.v2i1.7672",
+  "category": "toolpath",
+  "subcategory": "polymer-materials",
+  "authors": [
+   "Muhammad Tariq Mubashir",
+   "Minahil Tauqir",
+   "Pierre Mertiny"
+  ],
+  "abstract": "Large-scale additive manufacturing of cylindrical scaffold structures faces difficulties in ensuring even material deposition, continuous structure, and dependable load transfer throughout the printed part. Traditional infill patterns such as rectilinear or concentric are largely optimized for flat, and planar shapes, and when used in cylindrical parts they can produce inconsistent density, poor interlayer adhesion, and localized stress concentrations. Furthermore, conventional slicing approaches operate within a 2.5D framework, generating layer-by-layer toolpaths with limited consideration for three-dimensional load transfer. To address these limitations, this work proposes a radial interlocking infill strategy specifically designed for large-scale cylindrical structures. A custom slicing algorithm was developed to generate alternating concentric wall layers and outward radial infill layers. The radial structure consists of primary radial members extending from the inner wall to the outer wall, combined with an adaptive branching mechanism that introduces secondary radial paths when spacing exceeds a prescribed threshold. This recursive approach ensures consistent material distribution throughout the cylindrical volume while maintaining a controlled infill density. Cylindrical scaffold specimens were generated and evaluated with respect to geometric accuracy, deposition continuity, and internal architectural uniformity. The proposed infill strategy demonstrated improved coverage and reduced void formation compared with conventional infill approaches. The developed methodology establishes a scalable toolpath generation framework for large-scale cylindrical additive manufacturing applications requiring enhanced structural integrity and controlled internal architectures.",
+  "venue": "Proceedings of the Holistic Innovation in Additive Manufacturing (HI-AM) Conference"
+ },
+ {
+  "title": "Influence of Biomass-Derived Carbon Loading in Poly (Butylene Succinate) Composites for Fused Deposition Modelling 3D Printing Filament",
+  "date": "2026-12",
+  "url": "https://journal.uthm.edu.my/index.php/ijie/article/view/27707",
+  "category": "strength",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Mingxiao Yang",
+   "Asswin Veerapatran",
+   "Chin Hua Chia"
+  ],
+  "abstract": "To date, the majority of filaments for fused deposition modeling (FDM) are produced from petroleum-based polymers. As a biodegradable polyester, poly (butylene succinate) (PBS) is an attractive alternative; however, the low modulus, fast crystallization and poor melt strength of PBS restrict the production of 3D printing filaments as well as the adhesion between deposited layers. Although biomass-derived carbon (BC) from oil palm trunks can be added to impart renewable stiffness, the filler also promotes faster crystallization, which impairs interlayer bonding. Therefore, this study examined how BC loading affects the entire route, starting from the extrusion of 1.75 mm filaments up to the 3D-printed parts. It was found that BC functioned as an effective nucleating agent, raising the crystallization temperature of PBS from 71.8 to 83.6 °C. With the addition of BC, the modulus of the filaments increased more than twofold (306 to 674 MPa), and the highest tensile strength of 32.5 MPa was obtained at 8 wt.%, whereas the strain at break was reduced from 87.6 to 7.3%. On the other hand, the strength of the printed parts was only preserved up to 4 wt.% BC and declined by 32.7% at 16 wt.%, owing to the increasing void formation and less ligament drawing. These findings suggest that the optimization of bio-filler loading must consider the performance of the final printed parts, not only the filament properties.",
+  "venue": "International Journal of Integrated Engineering"
+ },
+ {
+  "title": "Neural-network-based topology optimization with morphological manufacturability constraints for additive manufacturing",
+  "date": "2026-12",
+  "url": "https://doi.org/10.1016/j.cma.2026.119639",
+  "category": "topology-optimization",
+  "subcategory": "topology-optimization",
+  "authors": [
+   "Shuya Onodera",
+   "Takayuki Yamada"
+  ],
+  "abstract": "This paper presents a neural-network-based topology optimization method incorporating morphological manufacturability constraints for additive manufacturing. Additive manufacturing processes impose geometric requirements, including overhang-angle limitations, exclusion of enclosed cavities, and minimum-thickness constraints. Incorporating such constraints into topology optimization often requires additional constraint formulations and corresponding sensitivity analyses. In the proposed method, the material density distribution is parameterized by a coordinate-based neural network, and differentiable manufacturability constraints are constructed using morphological image-processing operations. These constraints are directly integrated into the neural-network-based topology optimization, enabling different geometric manufacturability constraints to be handled within a unified framework without deriving constraint-specific sensitivity expressions. The proposed method is applied to two- and three-dimensional structural optimization problems, and its effectiveness is demonstrated by numerical examples showing that the resulting structures exhibit substantially reduced manufacturability violations while maintaining structural performance.",
+  "venue": "Computer Methods in Applied Mechanics and Engineering"
+ },
+ {
+  "title": "STRESS-CONSTRAINED TOPOLOGY OPTIMIZATION AND FUNCTIONAL INFILLS FOR ADDITIVE MANUFACTURING",
+  "date": "2026-12",
+  "url": "https://doi.org/10.20998/2078-7405.2026.105.01",
+  "category": "topology-optimization",
+  "subcategory": "polymer-materials",
+  "authors": [
+   "Bálint Varga"
+  ],
+  "abstract": "The integration of topology optimization and additive manufacturing technologies has fundamentally transformed structural design processes. Although the majority of commercial software is still based on the minimization of global structural compliance (stiffness maximization), practical failures are almost exclusively caused by local stress concentrations. This article provides a literature review on the mathematical and mechanical background of stress-constrained topology optimization, highlighting functionally graded cellular infills designed for additive manufacturing. The primary objective of the study is to analyse and categorize different stress relaxation and numerical aggregation techniques from the perspectives of numerical convergence and manufacturing feasibility. Based on a targeted literature review of key publications from the Scopus and Web of Science databases covering the period between 2000 and 2026, complemented by foundational historical literature from the 1990s, a qualitative comparison of the methods is summarized in a table, presenting their parameters, advantages, and limitations. It presents the limitations of conventional stiffness-based models, which is followed by the mathematical description of local material distribution. The study systematizes the singularity problem occurring during the discretization of the design domain and the relaxation methods managing this phenomenon (represented by ε-relaxation and the qp-approach). These procedures are essential for ensuring numerical convergence and restoring the continuity of the design domain. Furthermore, it introduces numerical aggregation techniques (P-norm, Kreisselmeier–Steinhauser function) condensing millions of local stress constraints, alongside the generation of porous structures tracking the directions of principal stresses. During the comparison of different aggregation methods, the importance of mesh density and numerical robustness is highlighted. Finally, after reviewing multi-scale models based on asymptotic homogenization, the article addresses anisotropy occurring during 3D printing, residual stresses, and overhang constraints, showcasing industrial applications of the technology. The integration of manufacturing constraints ensures that the theoretical optima obtained through numerical methods are physically realizable. When defining future research directions, the role of physics-informed neural networks and the necessity of modelling non-linear material behaviours, such as plastic deformation, are presented.",
+  "venue": "Cutting & Tools in Technological System"
+ },
+ {
+  "title": "Electric machine cooling— A review of topology optimization and additive manufacturing",
+  "date": "2026-12",
+  "url": "https://doi.org/10.1016/j.applthermaleng.2026.134409",
+  "category": "topology-optimization",
+  "subcategory": "topology-optimization",
+  "authors": [
+   "Yang Zhang",
+   "Ants Kallaste",
+   "Martin Sarap"
+  ],
+  "abstract": "",
+  "venue": "Applied Thermal Engineering"
+ },
+ {
+  "title": "Porous and lattice structures using additive manufacturing",
+  "date": "2026-12",
+  "url": "https://doi.org/10.1016/b978-0-443-34288-2.00001-x",
+  "category": "lattice-design",
+  "subcategory": "lattice-design",
+  "authors": [
+   "Mehrshad Mehrpouya",
+   "Tom Vaneker",
+   "Ian Gibson"
+  ],
+  "abstract": "",
+  "venue": "Elsevier eBooks"
+ },
+ {
+  "title": "Manual operacional para calibração de resinas e fatiamento na impressão 3D de coroas odontológicas",
+  "date": "2026-12",
+  "url": "https://doi.org/10.69849/cd04m181",
+  "category": "calibration",
+  "subcategory": "sla-dlp",
+  "authors": [
+   "Pedro Paulo Rodrigues Pinheiro Filho",
+   "Edson Matheus Araújo Marques da Silva",
+   "Fábio Alves Silva"
+  ],
+  "abstract": "Additive manufacturing via masked stereolithography has transformed the fabrication of prosthetic restorations; however, the dimensional accuracy of the parts critically depends on the proper parameterization of the slicing software and local material calibration. The aim of this study is to present and scientifically substantiate a comprehensive operational guide for slicing, parameterizing, and calibrating resins applied to the threedimensional printing of dental crowns using a high-resolution consumer printer. Characterized as a descriptive-qualitative study grounded in a scientific literature review, the protocol was structured into five sequential stages within the CHITUBOX slicer: configuring the native equipment profile, calibrating the ultraviolet exposure time using a calibration test specimen, spatially positioning the crowns with a conservative angulation between zero and fifteen degrees for anterior teeth and zero degrees for posterior teeth, implementing a manual support placement strategy restricted to cusp tips and the first slicing layer, and exporting in the equipment’s proprietary format. The consulted literature indicates that systematic calibration in response to thermal, environmental, or batch variations prevents distortions caused by light bleed or incomplete polymerization, while horizontalized positioning and manual support placement protect the interproximal regions and cervical finish line against mechanical damage. It is concluded that methodological rigor in digital preparation and exposure calibration favors dimensional predictability, process reproducibility, and anatomical fidelity in laboratory and clinical routines.",
+  "venue": "Revista fisio&terapia"
+ },
+ {
+  "title": "Experimental evaluation of 3D-printed materials suitable for remote-controlled aircraft applications",
+  "date": "2026-12",
+  "url": "https://doi.org/10.1108/rpj-06-2026-0344",
+  "category": "calibration",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Abbas Radaidah",
+   "Bara’ah Fraihat",
+   "Sultan Alhammadi"
+  ],
+  "abstract": "Purpose This study aims to evaluate the suitability of fused deposition modeling (FDM) materials for radio-controlled (RC) aircraft and small unmanned aerial vehicle (UAV) applications by comparing the mechanical performance of standard and lightweight foaming filaments. Emphasis is placed on assessing the relatively unexplored lightweight acrylonitrile styrene acrylate (LW-ASA) material and quantifying the influence of infill percentage and infill pattern on structural performance. Design/methodology/approach An experimental analysis was conducted using four commercially available filaments: polylactic acid (PLA), acrylonitrile styrene acrylate (ASA), lightweight PLA-HT (LW-PLA-HT) and LW-ASA. Specimens were manufactured using a Creality K1 Max FDM printer following material-specific calibration procedures. Tensile, compression and three-point bending tests were performed in accordance with American society for testing and materials (ASTM) D638, ASTM D695 and ASTM D790, respectively. Five specimens were tested for every material-infill-pattern condition. Compression modulus was further analyzed using a fixed-effects three-way analysis of variance (ANOVA) with material, infill percentage and infill pattern as factors; partial eta-squared quantified effect magnitude and Holm-adjusted simple effects were used to interpret significant interactions. Computed tomography (CT) scanning was additionally used to verify the presence of foaming-induced microvoids and dimensional accuracy. Findings Infill percentage strongly increased absolute mechanical performance, but its influence depended on material and loading mode. At 50% infill, ASA and PLA achieved tensile yield strengths of 24.5 and 22.7 MPa, respectively, whereas LW-ASA and LW-PLA-HT reached only 5.4 and 4.4 MPa. Pattern had limited influence in tension and flexure but a pronounced influence in compression. The three-way ANOVA for compressive modulus identified significant effects of material, infill percentage and pattern (all p < 0.001), together with significant interactions. Hexagonal infill increased mean compressive modulus within every material, but the absolute gain was substantially larger for ASA and PLA than for the lightweight foaming grades. CT scans were consistent with microvoid formation in the foamed filaments, while density-normalized results showed that their mass reduction did not compensate for the associated loss of coupon-scale stiffness and strength. Research limitations/implications The investigation was limited to four thermoplastic materials, two infill patterns and room-temperature testing conditions. Future studies should examine environmental durability, fatigue performance and UAV structural components. Originality/value To the best of authors’ knowledge, this work presents one of the first systematic experimental assessments of LW-ASA for RC aircraft and UAV applications. This study establishes calibrated processing parameters and provides a comprehensive comparison of standard and lightweight filaments under tensile, compressive and flexural loading, offering practical insights into strength-to-weight optimization for additively manufactured aerospace structures.",
+  "venue": "Rapid Prototyping Journal"
+ },
+ {
+  "title": "3D-printed liquid metal flexible electronic leaf for in-situ monitoring of leaf surface humidity and CO2",
+  "date": "2026-12",
+  "url": "https://doi.org/10.1016/j.isci.2026.118456",
+  "category": "quality-control",
+  "subcategory": "polymer-materials",
+  "authors": [
+   "Shuting Liang",
+   "Fengjiao Li",
+   "Mengjun Huang"
+  ],
+  "abstract": "As plants are central to Earth's ecosystems, real-time in-situ monitoring of plant physiological signals is key to precision agriculture. Existing implantable plant sensors are rigid, bulky, and can damage leaf tissue. Here, a highly conductive, 3D-printable liquid metal-polyaniline-sodium alginate (LM-PANI-SA) ternary composite ink was developed for non-destructive plant health monitoring. Printed directly onto leaves, the resulting ultra-thin sensors (392 μm line width, 250 μm thickness) adhere well to the leaf surface. By optimizing ink formulation and printing parameters, and exploiting the liquid metal's excellent conductivity, the sensor responds to changes in surface humidity and CO 2 concentration. Since polyaniline is sensitive to both H 2 O and CO 2 , the sensor monitors photosynthesis- and transpiration-related signals. However, its humidity response is much stronger than its CO 2 response, requiring dehumidification or signal compensation for reliable CO 2 detection. This non-invasive, highly adaptable, plant-compatible platform offers new opportunities for leaf research and agricultural monitoring.",
+  "venue": "iScience"
+ },
+ {
+  "title": "3D-printed Pt/LTCC co-sintered resistance temperature detector with in situ embedded sensing layers for stable high-temperature operation",
+  "date": "2026-12",
+  "url": "https://doi.org/10.1016/j.jmapro.2026.11.089",
+  "category": "quality-control",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Daosen Song",
+   "Guangming Zhang",
+   "Jie Huang"
+  ],
+  "abstract": "",
+  "venue": "Journal of Manufacturing Processes"
+ },
+ {
+  "title": "Fiber reinforcement in 3D printing technology: A comprehensive review",
+  "date": "2026-12",
+  "url": "https://doi.org/10.1051/e3sconf/202676613002",
+  "category": "composites",
+  "subcategory": "polymer-materials",
+  "authors": [
+   "Suraj Maruti Shet",
+   "Suman Kundapura",
+   "Swapna S A"
+  ],
+  "abstract": "By making it possible to fabricate intricate geometries with less material waste, quicker production cycles, and greater design freedom, additive manufacturing (AM), also referred to as three- dimensional (3D) printing, has revolutionised modern manufacturing Despite these benefits, inadequate interlayer adhesion, anisotropic characteristics, and internal porosity sometimes result in restricted mechanical performance in polymer-based printed components. Fibre reinforcing has become a successful tactic for enhancing the structural performance of additively built components in order to get around these restrictions. Tensile strength, stiffness, fatigue resistance, impact performance, and thermal stability are all greatly enhanced by reinforcing fibres like carbon, glass, Kevlar, basalt, and natural fibres. Lightweight structural composites appropriate for aerospace, automotive, medicinal, and construction applications may now be produced thanks to advancements in continuous fibre additive manufacturing. The principles of fiber-reinforced additive manufacturing, fibre materials, reinforcement techniques, key printing technologies, mechanical behaviour, industrial applications, present difficulties, and next research directions are all outlined in this overview. The study offers a thorough summary of advancements and points out ways to move fiber-reinforced 3D printing closer to high-performance engineering uses.",
+  "venue": "E3S Web of Conferences"
+ },
+ {
+  "title": "An AI-Driven Interactive Framework for Enhancing Additive Manufacturing in Construction",
+  "date": "2026-12",
+  "url": "https://doi.org/10.21872/annual2026_16342",
+  "category": "fleet-management",
+  "subcategory": "toolpath",
+  "authors": [
+   "Abhinav Dhakal",
+   "Yue Zhao",
+   "Jun Wang"
+  ],
+  "abstract": "Driven by advances in digital technologies, the construction industry has adopted innovative approaches to improve productivity, precision, and sustainability. Among these innovations, additive manufacturing (AM) has brought automation and customization to the construction industry. However, modifying three-dimensional models for existing 3D printing systems often require advanced modeling or programming skills, creating barriers for the construction workforce with limited technical expertise in AM technologies. This study develops an AI-driven interactive framework that automates AM for construction users with limited experience. The overarching goal is to investigate the framework’s feasibility and efficiency and to examine how it can improve interaction and automation in AM for construction. This framework includes an interactive module that allows users to issue voice and text commands to perform model modifications, adjusting design dimensions, resizing, removing, or adding openings, followed by the automated generation of Slicer files and G-code. OpenAI was integrated into the framework to evaluate backend performance, with an evaluation module assessing system feasibility through command recognition accuracy, model modification precision, and system process latency. A preliminary test of this framework was conducted, collecting a total of 116 commands from 7 participants. Results demonstrated that this framework enabled non-expert users to modify BIM models in AM workflows through natural language interaction, achieving a 78.7% first-pass accuracy, an 88.9% adjusted success rate, and an average system latency of 12.1 seconds. This study contributes an interactive framework to improve accessibility, intelligence, and user-friendliness for the construction workforce, supporting broader adoption of AM and workforce development in construction.",
+  "venue": "IISE Annual Conference & Expo"
+ },
+ {
   "title": "Segmenting Geometric Textures of 3D Meshes",
   "date": "2026-11",
   "url": "https://arxiv.org/abs/2611.08897",
@@ -4503,6 +4723,47 @@
   ],
   "abstract": "The rapid growth of AI and analytical workloads has increased the need for fast, interactive analytical data processing. This, in turn, has led to a surge of interest in designing accelerated analytical database engines that can exploit modern GPUs to scale computation. While GPUs provide the massive data-parallelism required by modern analytics, the software landscape remains dominated by closed-source, vendor-locked programming models, like CUDA, limiting portability across multi-vendor GPUs. In this work, we present SYCLDB, an end-to-end analytical database engine built upon the SYCL open standard, designed to enable efficient, hardware-agnostic execution across a wide range of accelerators using a single codebase. By implementing core relational operators as modular SYCL kernels, integrating them with a SQL frontend based on Apache Calcite and Apache Thrift, and supporting Apache Arrow for efficient columnar ingestion, SYCLDB reduces dependence on vendor-specific GPU programming stacks by enabling a single SYCL codebase to execute analytical query pipelines across Intel, AMD, and NVIDIA GPUs.",
   "venue": ""
+ },
+ {
+  "title": "DESIGN FOR ADDITIVE MANUFACTURING (DFAM): TOPOLOGY OPTIMIZATION AND LIGHTWEIGHT STRUCTURAL DESIGN",
+  "date": "2026-11",
+  "url": "https://doi.org/10.58532/nbennuretas2b2p1c2",
+  "category": "topology-optimization",
+  "subcategory": "polymer-materials",
+  "authors": [
+   "Manjunath G. Avalappa",
+   "Nikhil Rangaswamy",
+   "Shriranganath P. Avadhani"
+  ],
+  "abstract": "Additive manufacturing (AM) takes away many of the geometric constraints that have been the driving force for mechanical design, but using AM responsibly demands a new design approach: Design for Additive Manufacturing (DfAM). The present chapter gives a detailed critically reviewed overview of DfAM, particularly topology optimization and lightweight structural design. It begins with an introduction to DfAM as compared to traditional design and Design for Manufacturing (DFM) and Design for Assembly (DfA) and then offers design guidelines, limitations and build orientation that can be applied to help distinguish AM-aware design from traditional design. Then, the mathematical backbone of topology optimization is presented, including the compliance minimization formulation, Solid Isotropic Material with Penalization (SIMP) method, level set and evolutionary approaches, and the latest development of machine learning to improve and extend topology optimization methods. Lattice structures, triply periodic minimal surfaces, functionally graded structures and sandwich structures are discussed in terms of their stiffness, energy absorbing capabilities, manufacturability and the material systems that can be used to implement these lightweight structures (metals, polymers, composites and ceramics). The chapter also covers an overview of the AM process families and commercial software tools available to assist in this workflow; industrial application in the aerospace, automotive, biomedical, defence, tooling, construction, energy and consumer products sectors; and the computational, manufacturing, certification and sustainability challenges that continue to hamper mass adoption. The chapter concludes with suggested research directions for AI-assisted and generative DfAM, multi-material and functionally graded printing, and circular design and sustainability. The chapter will be a strict reference for the researchers, designers and manufacturing engineers seeking for a timely and critical overview of this rapidly evolving field.",
+  "venue": "Iterative International Publishers eBooks"
+ },
+ {
+  "title": "Multi-Stage Surface Engineering of Additively Manufactured Ti6Al4V Lattice Structures for Biomedical Applications",
+  "date": "2026-11",
+  "url": "https://doi.org/10.3390/ma19234973",
+  "category": "lattice-design",
+  "subcategory": "post-processing",
+  "authors": [
+   "Jacek Grabarczyk",
+   "Dorota Bociąga",
+   "Krzysztof Jastrzębski"
+  ],
+  "abstract": "Additively manufactured Ti6Al4V lattice structures are promising for biomedical applications, but partially melted powder particles and surface defects from Direct Metal Laser Sintering may adversely affect their properties. This study evaluated a three-stage post-processing strategy comprising wet chemical etching (in aqueous acid solution), plasma etching and diamond-like carbon (DLC) coating deposition. Hydrofluoric acid (HF) concentration and etching time were evaluated for powder removal, mass loss and mechanical properties, followed by assessment of surface and biological properties. The most favorable HF treatment was 1.4% HF for 7 min, effectively removing powder particles but causing 14.53% mass loss and a 14.69% reduction in load-bearing capacity at 0.2% strain. Plasma etching resulted in less than 0.2% mass loss and, when applied after chemical etching, removed surface defects and reduced roughness without changes in lattice geometry. DLC coatings exhibited an amorphous carbon structure with an ID/IG ratio of 1.18 ± 0.01. The highest open-circuit potential was obtained for DLC-coated samples (56 ± 34 mV), exceeding that of unmodified samples (22 ± 63 mV). All variants were non-cytotoxic according to ISO10993-5, while the highest surface colonization by Saos-2 cells was observed after deposition of a DLC coating through a comparative analysis of their growth on the solid region of 3D-printed samples. Overall, the sequential treatment enabled the functional properties of Ti6Al4V lattice structures to be tailored beyond the scope of conventional surface cleaning.",
+  "venue": "Materials"
+ },
+ {
+  "title": "Impact Response of Ti-6Al-4V Lattice Structures: An Additive Manufacturing Study",
+  "date": "2026-11",
+  "url": "https://doi.org/10.1201/9781042041961",
+  "category": "lattice-design",
+  "subcategory": "lattice-design",
+  "authors": [
+   "Mallaiah Manjaiah",
+   "Clodualdo Aranas Jr."
+  ],
+  "abstract": "",
+  "venue": "CRC Press eBooks"
  },
  {
   "title": "Toolpath Overhang Optimization for the Large-Format 3D Printing of Bespoke Shapes",
@@ -8934,6 +9195,33 @@
   "venue": ""
  },
  {
+  "title": "Defect Characterisation in Additive Manufacturing of Pure Tungsten - In Process and Post Process Monitoring",
+  "date": "2026-10",
+  "url": "https://livrepository.liverpool.ac.uk/3204379/",
+  "category": "defects",
+  "subcategory": "tolerances",
+  "authors": [
+   "Alfred Sidambe",
+   "Kate Black"
+  ],
+  "abstract": "In additive manufacturing, in-process monitoring enables real-time defect detection and corrective actions during the build, improving yield and process understanding. However, it remains costly and complex due to hardware requirements. Post-process monitoring, by contrast, offers highly accurate inspection using established non-destructive evaluation techniques, making it vital for certification, but it is slow, also expensive and cannot prevent waste if defects are discovered later. This study presents a comparative analysis of defect characterisation in pure tungsten fabricated via laser powder bed fusion (LPBF) and electron beam powder bed fusion (EB-PBF). LPBF samples were examined using neutron tomography to characterise bulk porosity, cracking, and internal structures after processing. Neutron tomography was selected instead of conventional X-ray computed tomography (XCT) because tungsten has a high density which attenuates X-rays, rendering XCT ineffective for internal defect characterisation. Neutron tomography showed limitations in resolving finer defects and the potential to activate tungsten but was effective for features such as internal threads. The results indicate the need for improved resolution. EB-PBF samples were analysed during processing using backscattered electron imaging, revealing volumetric porosity and surface morphology. In characterising surface morphology and dimensional accuracy, both techniques were effective, but neutron tomography did not resolve any porosity or cracks due to camera resolution limits. The integration of neutron tomography with electron imaging provides a complementary framework for evaluating tungsten, offering insights critical for advancing high-performance applications in sectors such as fusion energy. In practice, industries need a hybrid approach combining in-process monitoring for defect prevention with post-process techniques for final validation.",
+  "venue": "University of Liverpool"
+ },
+ {
+  "title": "The effect of infill structure modification on impact and flexural strength of recycled PET filament in fused deposition modeling",
+  "date": "2026-10",
+  "url": "https://doi.org/10.37373/jttm.v7i2.2278",
+  "category": "infill",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Yasir Akmal",
+   "Rahmat Doni Widodo",
+   "Muhammad Irfan Nuryanta"
+  ],
+  "abstract": "This study investigated the effect of hexagonal, re-entrant, and chiral infill structure modification on the impact and flexural strength of recycled polyethylene terephthalate (PET) filament derived from waste plastic bottles in the fused deposition modeling process. The increasing demand for sustainable materials in additive manufacturing encouraged the reuse of plastic waste as an alternative filament source. An experimental quantitative method was applied by producing recycled polyethylene terephthalate filament and printing test specimens using a three-dimensional printer in accordance with ASTM D256 for impact testing and ASTM D790 for flexural testing. The results showed that the chiral infill pattern produced the highest impact strength value of 0.00982J/mm², indicating superior energy absorption capability under dynamic loading. In contrast, the hexagonal pattern exhibited the lowest impact strength value of 0.00284J/mm². For flexural performance, the unpatterned specimens achieved the highest flexural strength of 14.84MPa, significantly surpassing the patterned specimens due to a larger effective cross-sectional area. In contrast, the hexagonal pattern showed the lowest flexural strength value of 2.16MPa. For the elastic modulus, the unpatterned specimens reached the highest stiffness of 0.27GPa. Conversely, the hexagonal pattern showed the lowest stiffness value of 0.028GPa. These findings affirm the existence of a trade-off between dynamic toughness and static flexural strength depending on the infill design. Therefore, the choice of infill should be adjusted according to the intended mechanical applications of the printed component",
+  "venue": "JTTM: Jurnal Terapan Teknik Mesin"
+ },
+ {
   "title": "Effects of infill pattern, infill ratio and print orientation on the mechanical and vibration response of PLA structures",
   "date": "2026-09",
   "url": "https://doi.org/10.1007/s40430-026-06646-6",
@@ -10450,6 +10738,117 @@
   "venue": ""
  },
  {
+  "title": "Geometry-aware multi-output learning for interpretable fused deposition modeling configuration",
+  "date": "2026-09",
+  "url": "https://doi.org/10.1007/s40964-026-01961-9",
+  "category": "fdm-process",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Hoa-Cuc. Nguyen",
+   "Ngoc-Duong. Nguyen",
+   "Viet-Hung. Pham"
+  ],
+  "abstract": "Fused deposition modeling often relies on operator experience because printing outcomes are governed by a nonlinear interaction between mesh geometry and process parameters. This study presents an interpretable multi-output learning framework that predicts print time and filament consumption from integrated geometric and printer-setting descriptors, with the aim of improving configuration efficiency in fused deposition modeling. A dataset of 1,500 simulated printing instances was constructed from 150 meshes using 17 input variables, including 7 geometry features and 10 process settings. After categorical encoding, normalization, and outlier removal with Isolation Forest, Random Forest, Extreme Gradient Boosting, and a stacking-based ensemble were trained and evaluated. The proposed framework achieved strong predictive performance, with the stacking model reaching an overall mean squared error of 0.0001929, a root mean squared error of 0.01361, and an \\(\\:{R}^{2}\\)of 0.9619. For individual targets, the \\(\\:{R}^{2}\\)values reached 0.9645 for print time and 0.9449 for filament length. Interpretability analysis showed that mesh geometry dominated both outputs, with area and volume emerging as the most influential predictors, while speed, skirt outlines, layer height, and extrusion width were the most relevant controllable settings. These results demonstrate that accurate and interpretable prediction of operational printing outcomes can support reduced-complexity printer configuration and provide a practical foundation for intelligent decision-support tools in additive manufacturing.",
+  "venue": "Progress in Additive Manufacturing"
+ },
+ {
+  "title": "Enhancing Acoustic Absorption Performance Through 3D-Printed Infill Designs and Material Selection in Fused Filament Fabrication",
+  "date": "2026-09",
+  "url": "https://doi.org/10.21872/annual2025_9065",
+  "category": "polymer-materials",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Unaffiliated",
+   "Weijun Shen",
+   "NA"
+  ],
+  "abstract": "This study explores the potential of Fused Filament Fabrication (FFF) 3D printing to enhance acoustic absorption performance by leveraging innovative infill designs and material selection. Addressing a critical gap in current research, this work examines how geometric configurations and material properties influence sound absorption efficiency. Polylactic acid (PLA), acrylonitrile butadiene styrene (ABS), and polyethylene terephthalate glycol (PETG) are utilized to evaluate the acoustic performance of traditional infill patterns, including aligned rectilinear, honeycomb, triangles, gyroid, and grid, alongside a novel Kresling Origami (KO) structure. The results demonstrate that the KO pattern achieves superior sound absorption compared to conventional patterns, with material properties playing a significant role in performance variations across frequency ranges. PLA and PETG exhibit promising acoustic properties, while ABS demonstrates potential in specific configurations, highlighting the influence of material damping characteristics and density. Design parameters such as infill density, cell size, and wall thickness further influence the absorption performance, demonstrating the importance of integrated design strategies. This research underscores the potential of 3D-printed structures for customizable and sustainable noise management solutions. By enabling precise control over internal geometries and material combinations, 3D printing presents a unique opportunity to optimize acoustic absorption for various applications, including environmental noise mitigation and soundproofing systems. Future work will focus on refining geometric and material parameters and expanding the study to include additional materials and larger frequency ranges, paving the way for advanced, multi-functional acoustic absorbers tailored to specific needs.",
+  "venue": "IISE Annual Conference & Expo"
+ },
+ {
+  "title": "Full-Scale Deep Learning-Based Additive Manufacturing Defect Detection Framework",
+  "date": "2026-09",
+  "url": "https://doi.org/10.1115/qnde2026-191421",
+  "category": "defects",
+  "subcategory": "tolerances",
+  "authors": [
+   "Jinman Zhang",
+   "Martha Asare",
+   "Jingting Jiang"
+  ],
+  "abstract": "Additive Manufacturing (AM) is widely employed nowadays because it enables the production of complex geometries and customized components that are difficult to fabricate with traditional methods. However, defects may occur during the manufacturing process, which is a critical issue in AM that has a significant effect on the structural integrity of AM productions and reduce AM process reliability. Therefore, reliable nondestructive evaluation (NDE) is essential for AM quality assurance. However, accurate defect detection in AM remains challenging, particularly under practical, full-scale production conditions. In this paper, we develop a full-scale deep learning-based defect detection framework for automated non-destructive inspection in AM. The framework is built based on a high-capacity object detection model trained and evaluated on a dataset containing five representative defect categories commonly observed in AM. Performance is evaluated using Precision, Recall, and mean Average Precision at an IoU threshold of 0.5 (mAP@50), supplemented by class-level analysis. Experimental results show that the proposed framework achieves a mAP@50 of 0.611. Further analysis indicates that defects with stronger and more distinctive visual characteristics are detected more reliably, but subtle defects with weak visual contrast remain difficult to identify. These results demonstrate the potential of a deep learning-based framework for automated quality assessment in practical AM environments.",
+  "venue": "Annual Review of Progress in Quantitative Nondestructive Evaluation (QNDE)"
+ },
+ {
+  "title": "Standardizing the Frontier: A Comprehensive Benchmark Dataset for Reliable AI-Based Defect Detection in Additive Manufacturing",
+  "date": "2026-09",
+  "url": "https://doi.org/10.1115/qnde2026-191411",
+  "category": "defects",
+  "subcategory": "defects",
+  "authors": [
+   "Jingting Jiang",
+   "Martha Asare",
+   "Jinman Zhang"
+  ],
+  "abstract": "Rapid development in Artificial Intelligence (AI) have significantly transformed quality assessment in Additive Manufacturing (AM). State-of-the-art vision models have demonstrated strong potential in identifying complex AM defects; however, the lack of a standardized benchmark has limited the fair and reliable evaluation of AI-enabled defect detection systems. Existing research is often conducted on disparate datasets with inconsistent annotation quality, varying imaging conditions, limited public accessibility, and small sample sizes, resulting in performance claims that are difficult to compare and may not generalize to real industrial applications. In some cases, reported high-accuracy results may be functionally unreliable due to data selection bias or specialized acquisition conditions. To address this gap, this paper introduces a standardized and comprehensive benchmark dataset, designated as the Power Bed Fusion Defect Detection (PBF-DD) dataset. The proposed PBF-DD benchmark incorporates different defect morphologies, unified annotation formats, systematic preprocessing, and standardized evaluation metrics to support transparent, reproducible, and fair comparison across models. To establish benchmark baselines, YOLOv8, YOLO11, and YOLO26 were evaluated under consistent training and testing settings. Experimental results show that the proposed benchmark effectively reveals cross-model performance differences and dataset-dependent generalization behavior. The benchmark provides a robust foundation for developing reliable, generalizable, and high-trust AI systems for next-generation autonomous industrial AM.",
+  "venue": "Annual Review of Progress in Quantitative Nondestructive Evaluation (QNDE)"
+ },
+ {
+  "title": "Hybrid Gyroid–Honeycomb Infill Architectures for Fused Deposition Modeling-Printed Polylactic Acid: Taguchi Optimization and Mechanical Response",
+  "date": "2026-09",
+  "url": "https://doi.org/10.1007/s11665-026-15102-4",
+  "category": "infill",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Fatih Alibeyoğlu",
+   "Arif Balcı",
+   "Semih Duran"
+  ],
+  "abstract": "",
+  "venue": "Journal of Materials Engineering and Performance"
+ },
+ {
+  "title": "Axial compression response built‐up cold form sections infilled with rubberised concrete",
+  "date": "2026-09",
+  "url": "https://doi.org/10.1002/cepa.70578",
+  "category": "infill",
+  "subcategory": "polymer-materials",
+  "authors": [
+   "Mohamed Sifan",
+   "Natividad García-Troncoso",
+   "Parsa Dafchahi"
+  ],
+  "abstract": "This study investigates the performance of rubberised concrete (RuC) infilled built‐up cold‐formed steel (BCFS) sections under axial compression. A total of 30 specimens were tested, including concrete cubes, cylinders, and BCFS members infilled with three concrete mixes containing 0%, 20%, and 40% rubber particles by volume. The rubber, sourced from recycled car and bicycle tyres, replaced part of the natural aggregates to enhance ductility and energy absorption. The experimental programme employed displacement‐controlled loading in combination with digital image correlation (DIC) to capture full‐field strain and deformation patterns. Results from concrete materials tests showed significant reductions in mechanical properties. For BCFS columns, the presence of RuC infill substantially improved load‐carrying capacity compared to bare steel sections, with maximum strength increases of up to fivefold. Additional nonlinear numerical validation studies are undertaken to obtain a detailed insight into the internal force distributions and steel‐concrete interface response. These findings highlight the potential of RuC‐infilled BCFS members in applications where comparatively higher deformation capability is needed.",
+  "venue": "ce/papers"
+ },
+ {
+  "title": "Design and Development of a Three-Axis Fused Deposition System for Clay-Based Additive Manufacturing",
+  "date": "2026-09",
+  "url": "https://doi.org/10.1115/imece-india2026-187716",
+  "category": "calibration",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Sunny Sarraf",
+   "Kenrrick Wilson",
+   "Yusuf Kalsekar"
+  ],
+  "abstract": "This paper presents the design, development, and implementation of a custom ceramic 3D printer aimed at enabling scalable production of complex ceramic structures. The study integrates mechanical design, electronics, firmware, and material selection to address challenges in extrusion, dimensional accuracy, and post-processing of ceramic components. The system employs an Arduino Mega 2560 running Marlin firmware, with A4988 stepper drivers and a hybrid transmission system (GT2 belt for X-axis, M8 lead screws for Y/Z axes). Empirical calibration of steps/mm yielded dimensional accuracy within ±0.1 mm. The extrusion system employs an injection-based deposition mechanism optimized for Kaolin clay, selected for its balance of printability, strength, and thermal stability. Computational and experimental analyses were performed to evaluate flow rate, extrusion pressure, and scanning speeds. A prototype printer was fabricated, tested, and refined, demonstrating reliable performance in extrusion and motion accuracy. The findings highlight the potential of low-cost, open-source architectures to advance ceramic additive manufacturing for applications in aerospace, biomedical, and architectural industries",
+  "venue": ""
+ },
+ {
+  "title": "Automating Post-Print Operations in Additive Manufacturing Using a Robotic Manipulator",
+  "date": "2026-09",
+  "url": "https://doi.org/10.1115/imece-india2026-189144",
+  "category": "fleet-management",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Harshavadhan E.",
+   "Rishi Kumar Kumar"
+  ],
+  "abstract": "Additive manufacturing (AM) technologies have transformed the fabrication of geometrically complex components across aerospace, automotive, and biomedical domains. Despite widespread automation of the printing phase, the post-print phase — encompassing part removal, support structure detachment, surface finishing, and dimensional inspection — remains predominantly manual, constituting a critical bottleneck in throughput, repeatability, and scalability. This paper proposes a conceptual robotic automation framework for post-print AM operations and evaluates it through Python-based simulation. The framework centers on a 6-degree-of-freedom (DOF) articulated manipulator equipped with interchangeable end-effectors: a vacuum suction gripper for smooth-surfaced Vat Photopolymerization (SLA) parts and a parallel jaw gripper for Material Extrusion (FDM) and texturally complex components. The proposed architecture is classified per the ASTM/ISO 52900 AM taxonomy and explicitly addresses the size and mass constraints governing its applicability. A vision-based localization strategy employing iterative closest point (ICP) registration is specified to guide the manipulator for precise pick-and-place operations, while force-torque sensing is proposed to govern compliant support removal. The automation cell is designed as a Cyber-Physical Production System (CPPS), enabling real-time sensor data integration, cloud-based process analytics, and closed-loop feedback between the digital and physical domains [16, 17]. Simulation-based analysis of the proposed workflow demonstrates projected cycle time reductions and identifies the key technical parameters governing gripper selection, localization accuracy, and CPPS data integration, establishing a structured foundation for future physical implementation.",
+  "venue": ""
+ },
+ {
   "title": "Experimental Investigation of Mechanical Properties of 3D-Printed Components Fabricated from Waste Plastic Extruded Filaments",
   "date": "2026-08",
   "url": "https://doi.org/10.5281/zenodo.21996877",
@@ -11879,6 +12278,20 @@
   ],
   "abstract": "Modern Approximate Nearest Neighbour Search (ANNS) applications operate over continuously evolving vector collections and require graph indexes that sustain high-throughput searches while incorporating insertions and deletions with high recall. However, most GPU graph indexes are static or provide limited update support. Updates require neighbour discovery, reverse-edge creation, pruning, and deletion-induced graph repair; executing these operations concurrently introduces redundant distance computations and conflicting accesses to shared adjacency lists. Background-rebuild-based deletion further incurs substantial computation, additional memory consumption, and interference with foreground queries. We present GrAND (GPU-based Dynamic Graph Indexes for Approximate Nearest Neighbour Search), a GPU-native collection of dynamic-update algorithms for two popular graph indexes, Vamana and CAGRA. GrAND consolidates graph repair across a batch, eliminating redundant pruning computations, and employs a lock-free find-and-replace strategy for parallel adjacency-list updates. For reliable in-place deletion, GrAND constructs an on-demand reverse graph on the GPU, accurately identifying incoming edges without permanently duplicating the index. We evaluate GrAND on seven real-world datasets across five streaming workloads, comparing it against SVFusion and FreshDiskANN-GPU (our GPU adaptation of FreshDiskANN). GrAND improves overall workload throughput by 2.2x-8.7x and 6.5x-25.4x, respectively, while maintaining high search throughput and recall over sustained updates.",
   "venue": ""
+ },
+ {
+  "title": "DEVELOPMENT OF A SOFTWARE PACKAGE FOR OPTIMIZATION OF EQUIPMENT SELECTION AND LOGISTICS IN ADDITIVE MANUFACTURING OF NANOPARTICLES",
+  "date": "2026-08",
+  "url": "https://doi.org/10.31044/1684-5781-2026-0-8-34-40",
+  "category": "fleet-management",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Yu. M. Averina",
+   "E.M. PRIOROVA",
+   "G.G. POTAPOV"
+  ],
+  "abstract": "A software package intended for automation of the process of searching, selecting, and optimizing the parameters of additive manufacturing is proposed. The output parameters of the system are a list of suitable installation models with specifications and draft contracts, as well as a complete set of accompanying documentation containing optimized logistics procurement routes, a list of necessary auxiliary equipment (sieves, coolers), proposals for waste disposal, and a register of potential personnel sources.",
+  "venue": "Electrical Metallurgy"
  },
  {
   "title": "Mechanical Response Under Compression of Dual-Material PLA/ABS Structures in Additive Manufacturing",
@@ -13852,6 +14265,30 @@
   ],
   "abstract": "3D-printed concrete, a transformative technology in the construction field offering design, flexibility, labor efficiency, allows complex shapes and is more sustainable as it reduces material waste, minimizes formwork, architectural freedom, and energy consumption compared to conventional concrete. Conventional concrete is strong and reliable but completely depends on formwork which requires more labor and results in material waste and carbon emissions. It posses higher compressive strength but lower tensile strength which will be overcome by introducing fibers and the product will emerge as Fiber Reinforced Concrete (FRC). Several reviews were conducted on 3D Fiber Reinforced Concrete (3DFRC) and among those extrusion-based printing technique, binder jetting and spray-based techniques were employed. However, extrusion-based printing technique was significant. Several researchers continued their studies using wide range of fibers like steel, carbon etc., which can provide significant gains in strength and ductility and their impacts on printability, mechanical and durability properties. But basalt fibers offer superior durability in marine environments. The use of supplementary cementitious materials (SCMs) such as recycled aggregates, waste materials like fly-ash, GGBS, Rice husk ash can cause environmental sustainability by reducing higher quantity of cement for minimizing carbon emissions. Some studies related to Life cycle assessments (LCAs) for potential environmental benefits were also carried out.. Absence of conventional reinforcement in printed elements pose structural challenges in tensile and flexural capacities. To mitigate limitations and to enhance characteristics viz., ductility, crack control, and post-crack toughness the technique of fiber reinforcement has become a remarkable strategy. In the present scenario, fibers from synthetic to high-performance materials like basalt and Carbon, plant-based and recycled fibers are being used as fillers in 3D concretes. The present review clearly explains the advancements made in (3DFRC) and the interplay between printing methods, fiber types, and environmental sustainability. Fiber-matrix interfaces, development of multi-scale reinforcement strategies, and establishment of design guidelines for structural 3DFRC elements need to be prioritized for future directions in this field.",
   "venue": "Journal of Global Economy"
+ },
+ {
+  "title": "A Comprehensive Review of 3D-Printed Shape Memory Polymers: Influence of Infill Design, Printing Parameters, and Applications",
+  "date": "2026-07",
+  "url": "https://doi.org/10.61268/5ytdpf27",
+  "category": "infill",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Oudah"
+  ],
+  "abstract": "Smart materials with shape memory, known as shape memory polymers (SMPs), are able to return to a permanent shape after being deformed, when an external stimulus, such as heat, is applied. Fused deposition modeling (FDM/FFF) is now the primary additive manufacturing process to produce SMP-based complex architectural structures such as those needed for biomedical applications. While a critical and largely unexplored processing parameter for governing porosity, mechanical stiffness, energy absorption, shape fixity ratio (Rf) and shape recovery ratio (Rr), the infill design (pattern geometry/porosity/scaffold design) critically affects all of these factors. This critical review provides an overview of 198 references on: (1) fundamentals and classification of SMPs; (2) FDM processing parameters and its effect on microstructure and thermal stability; (3) quantitative relationships between infill design and mechanical/ shape memory properties; (4) TGA/DSC-based thermal characterization; (5) biomedical and 4D printing applications and (6) challenges and future prospects. Our conclusions show that the highest compressive strength is achieved at 0.1 mm layer thickness, 230°C printing temperature and 20 mm/s printing speed, while 0.2 mm/220°C/30 mm/s yields the best combination of mechanical properties (modulus and strength), energy absorption and cyclic shape memory. With respect to the scaffold design, OK shows the highest Rf (97.92%) while the WV shows the highest Rr (98.11%). Gyroid and honeycomb infill patterns are deemed the best for biomedical applications for their continuous porosity and isotropy.",
+  "venue": "Al Rafidain Journal of Engineering Sciences"
+ },
+ {
+  "title": "Evaluating and improving thermal and energy performance of 3D-printed and conventional residential buildings in Saudi Arabia",
+  "date": "2026-07",
+  "url": "https://repository.nottingham.ac.uk/handle/123456789/78272",
+  "category": "quality-control",
+  "subcategory": "quality-control",
+  "authors": [
+   "Khalid Abdulrauof A Mirza"
+  ],
+  "abstract": "Saudi Arabia is one of the world’s largest energy producers, with high rates of energy consumption and carbon emissions. The domestic demand for energy is on the rise despite governmental efforts to promote sustainability and improve energy efficiency. Among all sectors, the building and construction industry contributes significantly to this high demand, with approximately half of the KSA’s electricity being consumed by residential buildings. Statistics suggest that about 65% of existing houses lack thermal insulation, leading to poor thermal performance and heavy reliance on active cooling systems, which account for 70% of total energy use. Given the severe local climate conditions, coupled with a fast-growing population (at an annual rate of 2.5%) and a corresponding surge in housing demand, improving the thermal performance of modern residential buildings is becoming increasingly urgent. This is particularly critical as modern construction technologies and materials, including large-scale 3-dimensional concrete construction techniques, are being adopted without evaluating their thermal performance and suitability for the local climate. To foster sustainable development in KSA’s residential sector, this study explores the thermal performance of contemporary dwellings. The study selected two distinct houses as case studies, each constructed with a different construction method: 3D concrete printing and conventional construction techniques. The investigation of these two cases helped determine the current performance of modern Saudi dwellings (both conventional and 3D printed) and identify parameters that require further improvements. Additionally, the study goes on to explore various solutions learned from vernacular architecture and modern sustainable building technology and to assess their effectiveness through simulations. To assess the indoor thermal environment of the selected cases, two primary methods were used in this study: field monitoring and computer energy simulation. Field monitoring was conducted with specific scientific instruments used to monitor environmental parameters during the summer. For computer energy modelling and simulations, Integrated Environmental Solutions Virtual Environment computer simulation software was utilized. Findings from both methods were compared and analysed. The thermal performance of the simulated models was validated by comparing the predicted indoor temperatures against actual in-situ measurements for each house over the same period and under identical conditions, at hourly intervals. Dynamic thermal simulations revealed that external heat gain through the building envelope was the most influential factor affecting the indoor thermal environment and cooling requirements. Upon identifying key areas of the building envelope for potential improvements, various improvement measures were proposed and simulated to enhance the buildings’ thermal performance and reduce energy consumption and associated carbon emissions. From these simulations, a combination of the proposed measures was suggested to construct the improved model for each house. The findings indicated that applying the proposed measures could reduce cooling load by up to 68.5% for the 3D-printed house and 57.7% for the conventionally constructed house. Furthermore, an additional 10% saving in cooling load is possible by allowing natural ventilation, resulting in a total savings of 77.5% and 67.4%, respectively. Consequently, this achieved a total reduction in electricity consumption and associated carbon emissions of 45.5% in the 3D-printed house and 34.1% in the conventionally constructed house, with annual electricity consumptions of 104.47 kWh/m2 and 81.49 kWh/m2, respectively. The study demonstrates that adopting simple design strategies can offer significant benefits to improve energy efficiency and thermal performance of KSA’s residential buildings. The study concludes that while the 3D-printed house demonstrated superior thermal behaviour in terms of inner surface temperatures and indoor thermal comfort hours, the conventional house achieved lower energy consumption per square meter. The research findings are based on two case studies in Riyadh that differ in design, construction methods, and urban context. Additionally, the simulations relied on simplified modelling of the 3D-printed walls, historical weather data, and typical occupancy and load profiles derived from older datasets, which may not fully reflect actual behaviour, operational patterns, or recent climate trends.",
+  "venue": "Nottingham ePrints (University of Nottingham)"
  },
  {
   "title": "Orientation and bending/breakage of short fibers in fused deposition modeling additive manufacturing: formation mechanism and control principle",
@@ -16174,6 +16611,46 @@
   "venue": "Research Repository (Delft University of Technology)"
  },
  {
+  "title": "Identification of Crack Defect in Additively Manufactured Steel Plates Using Modal Analysis",
+  "date": "2026-06",
+  "url": "https://doi.org/10.22034/jtae.2026.10.2.1",
+  "category": "defects",
+  "subcategory": "polymer-materials",
+  "authors": [
+   "علیرضا میر محمدخانی",
+   "رضا آذرافزا",
+   "رضا شاع رضوی"
+  ],
+  "abstract": "Evaluation of defects in parts made by additive manufacturing methods such as selective laser melting is always one of the important issues for manufacturers of these types of parts. Along with the development of their manufacturing methods, the defect inspection methods in such parts are also being developed and completed. Previously, researchers have shown the effectiveness of modal tests, which are vibration-based methods, to identify defects in parts and structures made of metal, plastic, composite, and concrete. But for additive manufacturing parts, the development of modal methods with the application of defect detection is in the early stages of research. The first research in this field has been done with an additively manufactured part in the shape of a beam. The smallness of additive manufacturing parts and structures, due to the limitation of the build chamber of the printing machine, brings the challenge of high frequency excitation of the part in the modal test. In this article, in a step forward, by modal analysis and comparing the modal properties of healthy and defective steel plates made by selective laser melting, defect identification from one-dimensional space to two-dimensional space has been done, up to the level of defect locating and severity assessment. The defect in the defective plate is intentionally created in the form of a crack on the surface of the plate, and methods based on frequency change and mode shape change including mode shape curvature and modal strain energy have been used to identify and locate the defect",
+  "venue": "Technology in Aerospace Engineering"
+ },
+ {
+  "title": "Topology optimization methods and applications in metal additive manufacturing: a comprehensive review and prospective advances",
+  "date": "2026-06",
+  "url": "https://doi.org/10.1007/s00170-026-18547-y",
+  "category": "topology-optimization",
+  "subcategory": "topology-optimization",
+  "authors": [
+   "Bin Ji",
+   "Hua Yan",
+   "Guoshuo Sui"
+  ],
+  "abstract": "",
+  "venue": "The International Journal of Advanced Manufacturing Technology"
+ },
+ {
+  "title": "Exploration of the electrical properties and sensing mechanism of new energy materials under sensor operation",
+  "date": "2026-06",
+  "url": "https://doi.org/10.36410/jcpr.2026.27.3.585",
+  "category": "calibration",
+  "subcategory": "polymer-materials",
+  "authors": [
+   "Xi Miao"
+  ],
+  "abstract": "In response to the national strategies of “Made in China 2025” and “Green Development,” and to meet the demand for lowcostand high-sensitivity new energy sensors, this paper designs and investigates a novel K-type thin-film thermocouple. Usingflexible polyimide as the substrate, the sensor is fabricated through magnetron sputtering technology to deposit NiCr/NiSithermocouple layers, an Al3O2 transition layer and a SiO2 protective layer. A static calibration experimental platform wasestablished to measure its thermoelectric properties within the temperature range of 25 °C to 200 °C. The Seebeck coefficientof the K-type thin-film thermocouple was determined to be 39.98 μV/°C, while that of the wire-type thermocouple was 39.96μV/°C confirming the consistency in performance between the thin-film and wire thermocouples and revealing insights intothe electrical properties and sensing mechanism of the thermocouple. In a 3D printer nozzle temperature measurementexperiment, the K-type thin-film thermocouple demonstrated higher sensitivity and measurement accuracy between 25°Cand 200 °C enabling high-precision real-time temperature acquisition suitable for industrial manufacturing applications.",
+  "venue": "Journal of Ceramic Processing Research"
+ },
+ {
   "title": "Quality by Design Approach for Hot-Melt Extrusion Coupled Fused Deposition Modeling (HME-FDM) 3D Printing: A Systematic Review",
   "date": "2026-05",
   "url": "https://doi.org/10.3390/pharmaceutics18050569",
@@ -17792,6 +18269,32 @@
   ],
   "abstract": "Large-format additive manufacturing (LFAM) enables customised façade components, but printable infill must satisfy structural, material, and fabrication constraints. This research presents a digital workflow for additive-manufactured (AM) façade panels, see Fig.1., by linking structural simulation, stress-informed infill optimisation, and LFAM fabrication constraints. The workflow explores how AI-assisted platforms, such as AiBuild OS and AiBuild CAM, can support robotic additive manufacturing through toolpath generation, printability checking, process planning, and fabrication automation.",
   "venue": "UWE Research Repository (UWE Bristol)"
+ },
+ {
+  "title": "Research progress on 3D printed continuous carbon fiber reinforced thermoplastic polymers",
+  "date": "2026-05",
+  "url": "https://doaj.org/article/2aa9ad864ba94311b18bbc2819c1b67a",
+  "category": "composites",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Zhiran Zheng",
+   "HOU Jiaxin",
+   "Baoyan Zhang"
+  ],
+  "abstract": "Fused filament fabrication （FFF） technology boasts significant advantages， including high design flexibility， mold-free operation， and the capacity to rapidly construct complex structures， making it a key method for 3D printing of continuous carbon fiber reinforced thermoplastic polymer （CCFRTP）. However， during the actual printing， CCFRTP often experiences a decline in mechanical properties due to insufficient interfacial bonding between the thermoplastic matrix and the continuous carbon fiber reinforcement， as well as a high internal porosity. To address this issue， this paper analyzes two major factors influencing the performance—the resin matrix and the carbon fiber reinforcement. Based on this， it reviews the recent advances in FFF technology， examines the effects of various printing parameters on mechanical properties， along with optimization strategies. Finally， future development directions and application prospects are discussed.",
+  "venue": "Cailiao gongcheng"
+ },
+ {
+  "title": "Artificial Intelligence Capabilities in Additive Manufacturing: A Review of Integration Across the 3D Printing Process",
+  "date": "2026-05",
+  "url": "https://doi.org/10.2991/978-94-6239-687-6_22",
+  "category": "fleet-management",
+  "subcategory": "post-processing",
+  "authors": [
+   "Yarabisa Yanuar"
+  ],
+  "abstract": "Artificial Intelligence (AI) has emerged as a powerful enabler for enhancing 3D Printing processes, contributing to increased accuracy, efficiency, and automation. This paper presents a structured review of AI capabilities developed for 3D Printing based solely on qualitative document analysis conducted between 2021 and 2025. The review categorises AI applications into three functional stages: pre-printing (e.g., image segmentation, CAD optimisation), in-process (e.g., real-time monitoring, defect detection, closed-loop control), and post-processing (e.g., quality evaluation, parameter refinement). By analysing scholarly and industry sources, the paper identifies prevailing technologies—such as convolutional neural networks (CNNs), machine learning models, and vision-based feedback systems—that are actively shaping additive manufacturing. It also highlights trends in AI deployment tailored to specific sectors such as healthcare and aerospace. While these developments demonstrate strong technical promise, the review also notes that most research is confined to controlled environments and lacks strategic alignment with broader adoption frameworks. The paper concludes by discussing how AI capabilities—if generalised and scaled—can address key barriers to adoption and help transition 3D Printing from early adopters to early majority users.",
+  "venue": "Atlantis Highlights in Engineering"
  },
  {
   "title": "Machine Learning-Driven Prediction of Manufacturing Parameters and Analysis of Mechanical Properties of PC-ABS Specimens Produced by the Fused Deposition Modeling Additive Manufacturing Method",
@@ -19443,6 +19946,47 @@
   ],
   "abstract": "The objective of this thesis was to analyze the formation, distribution, and relaxation of residual stresses in polymers processed by FDM additive manufacturing, evaluating the influence of printing parameters and annealing heat treatment in materials with distinct morphological natures (semi-crystalline PLA and amorphous ABS). The adopted methodology was based on an integrated approach, combining instrumented indentation (ISO 14577), the blind-hole technique with ESPI (ASTM E837), and numerical modeling by finite element analysis (FEA), enabling a multiscale analysis of mechanical and stress behavior. The results showed that increasing the printing temperature promotes improved interlayer coalescence, a crucial process for structural integrity and mechanical strength, in addition to reducing residual stresses, accompanied by an increase in the storage modulus of PLA from approximately 3.8 to 4.2 GPa. Thermal annealing exhibited an even more pronounced effect, with a reduction in creep of about 52.6% in PLA and 10.5% in ABS, indicating greater structural relaxation in the semi-crystalline material. ESPI analyses revealed higher stress concentrations in surface regions (up to 0.2 mm), associated with the first deposited layers, while FEA confirmed that transient thermal gradients and mechanical constraints are the main factors responsible for generating these stresses. It is concluded that residual stresses in FDM polymers are governed by the interaction between thermal processing conditions, molecular mobility, and layered architecture, and can be significantly reduced through the combination of higher printing temperatures and thermal annealing, contributing to increased mechanical stability and structural reliability of components produced by additive manufacturing",
   "venue": "riUfes (Universidade Federal do Espírito Santo)"
+ },
+ {
+  "title": "A Multimaterial Topology Optimization Approach for Large-Scale Additive Manufacturing of Spinodal Material Architectures",
+  "date": "2026-04",
+  "url": "https://doi.org/10.1007/978-3-032-17231-0_111",
+  "category": "topology-optimization",
+  "subcategory": "topology-optimization",
+  "authors": [
+   "Andrea Chiozzi",
+   "Andrea Nale",
+   "Fernando Vasconcelos da Senhora"
+  ],
+  "abstract": "",
+  "venue": "Lecture notes in mechanical engineering"
+ },
+ {
+  "title": "Robust topology optimization accounting for uncertain micro-structural changes in metallic additive manufacturing",
+  "date": "2026-04",
+  "url": "https://doi.org/10.1007/s00158-026-04279-w",
+  "category": "topology-optimization",
+  "subcategory": "polymer-materials",
+  "authors": [
+   "H. A. Masson",
+   "Enora Denimal",
+   "Michaël Peigney"
+  ],
+  "abstract": "Additive Manufacturing (AM) can introduce defects in the material or variations in its properties, which can alter the mechanical performance of 3D-printed parts and lead to discrepancies between predicted and observed behavior. To mitigate this effect, it is essential to incorporate these variabilities into the design process to ensure optimal structural performance. Topology Optimization (TO) methods determine the optimal distribution of material within a design domain and often result in complex parts. AM is particularly relevant for manufacturing such parts. To reach robust designs, it is essential to consider material variability arising from AM in TO. Rather than relying on computationally expensive simulations to characterize these material variations, this study presents a new, practical, simplified, parametrized stochastic model that accounts for these variations in the AM process. This stochastic modeling directly optimizes performance in terms of average and variability. The work specifically focuses on variations in material properties along the build direction. More specifically, it addresses the transition from columnar grains (which have anisotropic properties) to equiaxed grains (which have isotropic properties) in metallic AM. This transforms the topology optimization problem into a robust topology optimization problem, yielding an optimal shape that reduces variability related to the AM process. TO is performed using the SIMP method. Gaussian quadrature is employed to reduce the computational cost of the statistical moments of the objective function. The influence of individual and combined transition stochastic model parameters is analyzed. The results demonstrate that the robust geometry systematically outperforms the deterministic ones, showing the effectiveness of the method in reducing performance variability. More specifically, for similar average properties, variability is substantially reduced. These findings support the integration of robust design strategies with AM.",
+  "venue": "Structural and Multidisciplinary Optimization"
+ },
+ {
+  "title": "Multi-Objective Topology Optimization for Cost and Time Minimization in Fiber Reinforced Additive Manufacturing",
+  "date": "2026-04",
+  "url": "https://doi.org/10.4271/2026-01-0257",
+  "category": "topology-optimization",
+  "subcategory": "composites",
+  "authors": [
+   "Erik Wotten",
+   "Il Yong Kim"
+  ],
+  "abstract": "Fiber Reinforced Additive Manufacturing (FRAM) combines the geometric freedom of additive manufacturing with the high stiffness-to-weight advantages of composite materials, making it a promising approach for lightweight automotive components. The mechanical performance of fiber-reinforced composites is strongly influenced by fiber orientation, which highlights the importance of optimization methods that can effectively exploit anisotropic behavior. Existing FRAM optimization research has focused primarily on structural performance and has given limited attention to manufacturability challenges. This gap is significant, as overhangs and the resulting need for support structures can substantially increase print time, material consumption, and production cost, restricting broader industrial uptake. This research introduces a multi-objective topology optimization framework that incorporates Design for Additive Manufacturing (DfAM) principles by minimizing both structural compliance and support material requirements. The key contribution is a differentiable formulation of support generation that enables support-related penalties to be embedded within a gradient-based optimization process. The results demonstrate that substantial reductions in support usage and overall production effort can be achieved with only minimal impact on structural performance. The integrated framework advances FRAM design practice by uniting performance and manufacturing efficiency, strengthening its potential for next-generation automotive applications where weight, stiffness, and production cost must all be optimized simultaneously.",
+  "venue": "SAE Technical Paper Series"
  },
  {
   "title": "Evaluation of Reproducibility in 3D-Printed Strain Sensors Manufactured by Fused Deposition Modeling",
@@ -22463,6 +23007,19 @@
   ],
   "abstract": "Linear low-density polyethylene (LLDPE) is a packaging material with superior properties compared to conventional low-density polyethylene. However, due to its low thermal stability, it cannot yet be used in high-performance applications. Due to its use as single-use packaging and low natural degradation in nature, the continued use of this material may delay the achievement of the UN's sustainable development goals. Therefore, sisal fibers can be used in LLDPE, reducing the carbon footprint of this material and utilizing agro- industrial residue. However, the use of these fibers reduces the processing temperature to approximately 200 °C due to their degradation and therefore brings even more challenges to the application of this material in 3D printing. This polymer exhibits significant thermal shrinkage due to crystallization, which hinders its application in 3D printing. To this end, this work aims to develop new techniques for printing a novel LLDPE/ sisal fiber composite. Printing temperatures between 175 and 190 °C were tested, and it was observed that temperatures below 190 °C caused problems due to the low polymer fluidity in the 3D printer's small extruder nozzle. However, this temperature was enough to guarantee the completion of the printing. Three substrate materials were analyzed: polyethylene terephthalate glycol (PETG), high-impact polystyrene (HIPS), and polylactic acid (PLA), at a printing bed temperature of 80 to 123 °C. The experiments enabled the printing of good-quality test specimens using HIPS and PETG as substrates, but only at a bed temperature of 123 °C. The test specimens produced enabled the feasibility of future mechanical characterization of the material, and the methods developed will enable the development of LLDPE in the literature. As future research, the generation of a customized g-code will be studied that will allow the use of the same substrate to manufacture multiple test specimens, thus reducing process waste.",
   "venue": "Journal of Bioengineering, Technologies and Health"
+ },
+ {
+  "title": "High-Speed Visual Monitoring and ResNet-50 Anomaly Warning for Melt Pool Spatter in SLM",
+  "date": "2026-02",
+  "url": "https://ijdsis.com/index.php/IJDSS/article/view/26",
+  "category": "quality-control",
+  "subcategory": "defects",
+  "authors": [
+   "Lena Hoffmann",
+   "Hina Nakamura"
+  ],
+  "abstract": "Selective Laser Melting (SLM) has emerged as a critical technology in modern additive manufacturing, offering the capability to fabricate complex geometries with high mechanical performance. However, the stability of the SLM process is frequently compromised by stochastic defects, among which melt pool spatter is a primary indicator of process instability and potential part failure. This paper presents a comprehensive study on the development and implementation of a high-speed visual monitoring system integrated with a Deep Residual Network (ResNet-50) for the real-time detection and anomaly warning of spatter events. By utilizing an off-axis high-speed camera setup, we capture dynamic melt pool behaviors and spatter ejection trajectories at high temporal resolutions. A specialized image preprocessing pipeline is established to isolate the region of interest and enhance feature visibility. Subsequently, a transfer learning approach utilizing the ResNet-50 architecture is employed to classify spatter severity and identify anomalous operational regimes. The experimental results demonstrate that the proposed system achieves high classification accuracy, effectively distinguishing between stable melting and varying degrees of spatter intensity. This research contributes significantly to the field of intelligent manufacturing by providing a robust framework for in-situ quality assurance, paving the way for closed-loop control systems in metal 3D printing.",
+  "venue": "International Journal of Data Sciences and Intelligent Systems"
  },
  {
   "title": "Optimizing Mechanical Performance of Carbon Fiber-PLA Composites Developed by Fused Deposition Modeling",
@@ -26310,6 +26867,82 @@
   "venue": "Elsevier eBooks"
  },
  {
+  "title": "Сравнительная оценка механических характеристик полимерных композитов с непрерывным углеродным и базальтовым армированием, изготовленных методом FDM-CFC",
+  "date": "2026-01",
+  "url": "https://cyberleninka.ru/article/n/sravnitelnaya-otsenka-mehanicheskih-harakteristik-polimernyh-kompozitov-s-nepreryvnym-uglerodnym-i-bazaltovym-armirovaniem",
+  "category": "strength",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Абдрахманова Анна Эдуардовна",
+   "Сотов Антон Владимирович",
+   "Зайцев Александр Ильич"
+  ],
+  "abstract": "Continuous reinforcement is one of the most effective ways to improve the mechanical characteristics of polymer composites made by FDM-based 3D printing with co-extrusion of continuous fibers (FDM-CFC). At the same time, the use of continuous basalt fibers as a reinforcing component has been studied significantly less than carbon fibers, despite their lower cost and high operational potential. The aim of this work is to compare the mechanical characteristics of composites reinforced with continuous carbon and basalt fibers produced by FDM-CFC printing with the same fiber volume content. At the first stage of the study, the feed rates of the adhesive polymer responsible for adhesion at the fiber-matrix interface were determined. Tensile tests with continuous reinforcement were carried out with continuous filling of the layer. It has been established that carbon fiber reinforced composites have higher mechanical characteristics (tensile strength 176 MPa, modulus of elasticity 24 GPa) compared with basalt (152 MPa and 11 GPa, respectively). At the same time, basalt fibers also provide a significant increase in the mechanical properties of thermoplastic polymers and are of practical interest as a more economical alternative to carbon fibers. The results obtained can be used in the selection of a reinforcing material for the technology of manufacturing continuously fiber reinforced polymer composites by the FDM-CFC.",
+  "venue": "Материаловедение. Энергетика"
+ },
+ {
+  "title": "POLYMERIC AND RESIN-BASED MATERIALS USED IN 3D-PRINTED ORTHODONTIC APPLIANCES",
+  "date": "2026-01",
+  "url": "https://doi.org/10.5336/978-625-5439-24-6_p99",
+  "category": "sla-dlp",
+  "subcategory": "sla-dlp",
+  "authors": [
+   "PERİHAN DALGALI"
+  ],
+  "abstract": "In orthodontic applications, additive manufacturing primarily depends on polymer-based materials, with photopolymer resins and thermoplastic polymers being the most prominent. Among these, methacrylate-based photopolymer systems—particularly those derived from Bis-GMA, UDMA, and TEGDMA—are widely used for their favorable printability, high dimensional precision, and suitable mechanical performance. Such materials are widely employed in the production of orthodontic models, indirect bonding trays, retainers, and occlusal splints. Recent advancements in additive manufacturing technologies have significantly transformed the field of orthodontics by enabling the fabrication of highly customized, precise, and efficient orthodontic appliances. Among the various material classes used in dental 3D printing, polymer-based systems particularly methacrylate-derived photopolymer resins have emerged as the most extensively utilized materials because of their favorable mechanical properties, dimensional stability, and printability. This chapter presents a comprehensive and systematic evaluation of materials utilized in additive manufacturing for orthodontic appliances, with particular emphasis on polymer-based systems. In this context, methacrylate-based photopolymer resins derived from Bis-GMA, UDMA, and TEGDMA are highlighted as prominent materials due to their superior printability, high dimensional accuracy, and favorable mechanical performance. Furthermore, the historical evolution of dental materials is examined within a chronological framework, ranging from early metal-based restorative approaches to the development of modern composite systems and the integration of computer-aided design and manufacturing (CAD/CAM) technologies and three-dimensional (3D) printing into clinical practice. The chapter further explores commonly employed polymers in dental 3D printing, including polycaprolactone (PCL), polymethyl methacrylate (PMMA), and polylactic acid (PLA), with particular attention to their physicochemical properties, biocompatibility, and clinical applications. In addition, materials developed for the direct fabrication of clear aligners, such as Dental LT® and Tera Harz TC-85, are discussed in terms of their mechanical properties, optical transparency, and shape-memory behavior, based on current literature. The principles of photopolymerization and the chemical composition of photopolymer resins are also addressed, with a comparative discussion of free-radical and cationic polymerization mechanisms. Moreover, major 3D printing techniques—including stereolithography (SLA), digital light processing (DLP), liquid crystal display (LCD), and material jetting—are evaluated in terms of their operating principles, advantages, and limitations. Additionally, high-performance polymers such as polyether ether ketone (PEEK) and polyetherketoneketone (PEKK) are examined, with emphasis on their superior mechanical strength, chemical stability, and biocompatibility, as well as their potential to serve as alternatives to conventional metallic materials in orthodontic applications.",
+  "venue": "Turkiye Klinikleri eBooks"
+ },
+ {
+  "title": "DENTAL BIOMATERIALS FOR 3D PRINTING IN ORTHODONTICS: PROPERTIES, BIOCOMPATIBILITY AND CLINICAL CONSIDERATIONS",
+  "date": "2026-01",
+  "url": "https://doi.org/10.5336/978-625-5439-24-6_p85",
+  "category": "sla-dlp",
+  "subcategory": "sla-dlp",
+  "authors": [
+   "Şule Gökmen"
+  ],
+  "abstract": "Three-dimensional (3D) printing has emerged as one of the most significant technological advances in contemporary orthodontics, enabling the production of highly customized appliances through the integration of digital imaging, computer-aided design, and additive manufacturing technologies. Compared with conventional manufacturing methods, 3D printing provides improved dimensional accuracy, greater design flexibility, reduced material waste, shorter production times, and enhanced treatment efficiency. As a result, additive manufacturing has become an integral component of digital orthodontic workflows. Nevertheless, the clinical success of 3D-printed orthodontic devices depends not only on the printing technology itself but also on the mechanical, physical, biological, and chemical properties of the biomaterials used during fabrication. Therefore, selecting appropriate biomaterials is essential for ensuring the safety, durability, and long-term clinical performance of orthodontic appliances. This chapter presents a comprehensive review of the principal biomaterials currently employed in orthodontic 3D printing, including polymeric materials, ceramic-based biomaterials, hydrogels, composite biomaterials, and metal alloys. Their composition, processing characteristics, printability, mechanical properties, degradation behavior, biocompatibility, and clinical advantages and limitations are critically evaluated based on current evidence. Particular attention is given to photopolymer resins, which remain the predominant materials for stereolithography- and digital light processing-based orthodontic applications, as well as hydroxyapatite and tricalcium phosphate, which demonstrate considerable potential for bone regeneration and tissue engineering. Recent developments in composite biomaterials and advanced metallic systems are also discussed because of their increasing importance in patient-specific orthodontic treatment. Furthermore, the chapter summarizes the current clinical applications of 3D printing technologies in orthodontics, including diagnostic models, clear aligner fabrication, indirect bonding trays, surgical guides, retainers, customized orthodontic appliances, and regenerative scaffolds. Existing challenges related to material performance, long-term mechanical stability, biocompatibility, post-processing procedures, sterilization, and regulatory considerations are also examined. Finally, emerging innovations such as smart biomaterials, multi-material printing technologies, bioactive surface modifications, and artificial intelligence-assisted digital workflows are highlighted as promising approaches for improving treatment precision and clinical outcomes. Continued advances in biomaterial science and additive manufacturing are expected to expand the clinical applications of 3D printing and facilitate safer, more predictable, and increasingly personalized orthodontic care.",
+  "venue": "Turkiye Klinikleri eBooks"
+ },
+ {
+  "title": "Development and investigation of a caffeine sensitive molecular imprints in a photopolymer matrix.",
+  "date": "2026-01",
+  "url": "https://repository.vu.lt/VU:ELABAETD308155835&prefLang=en_US",
+  "category": "sla-dlp",
+  "subcategory": "polymer-materials",
+  "authors": [
+   "Matas Daunys"
+  ],
+  "abstract": "In this thesis, a caffeine sensitive molecularly imprinted polymer (MIP) sensor was developed and characterised, with the recognition layer formed from a commercial 405 nm UV-curable urethane-acrylate photopolymer resin deposited on a 5 MHz AT cut gold coated quartz crystal microbalance (QCM) electrode. Previously reported caffeine MIP QCM sensors have relied either on the classical MAA/EDMA acrylate system or on electropolymerised polypyrrole; the novelty of this work lies in being the first to demonstrate that a commercial 3D printing photopolymer resin can serve as a functional MIP matrix for gravimetric caffeine detection. The solubility of the resin and caffeine was evaluated in several organic solvent systems, and the optimal composition was identified as acetone/ethanol (3:7 v/v) with 50 µL of resin and 8 mg of caffeine. MIP film formation and subsequent template removal by a deionised water flow (0,5 mL/min) were monitored in real time by QCM. It was established that films cured in air for 10 hours behaved viscoelastically and could not be interpreted by the Sauerbrey equation, whereas a 30 h curing period produced a sufficiently rigid film yielding a reproducible Sauerbrey compatible negative frequency shift (Δf = –7,5±0,5 Hz upon exposure to 4 mmol/L caffeine). An additional 10 % methanol wash did not produce a statistically significant increase in sensitivity and posed a risk of structural damage to the film. Comparison of the MIP sensor with a non-imprinted polymer (NIP) of identical composition yielded an imprinting factor of IF ≈ 4,0. The MIP frequency response was linearly dependent on caffeine concentration in the range of 1–4 mmol/L (Δf = –1,5·c – 1,84; R² = 0,98), with a sensitivity approximately twice that of the NIP. Kinetic and thermodynamic parameters derived from the association and dissociation curves (kₐ = 0,298 M⁻¹s⁻¹, kd = 7,21·10⁻³ s⁻¹, KD = 2,42·10⁻² M, ΔG = –9.06 kJ/mol) indicate a thermodynamically favourable, spontaneous complex formation, consistent with a recognition mechanism dominated by hydrogen bonding and electrostatic interactions. A four-day stability study revealed a gradual decrease in signal (~19 % over the first 24 h, ~32 % over the full period), attributable to swelling of the polymer matrix in aqueous medium; nevertheless, the sensor remained functional throughout the observation period. The work confirms that readily available commercial UV curable urethane-acrylate resins can be used as a functional MIP matrix in gravimetric sensors for small molecules. Selectivity towards structural caffeine analogues was not assessed in this work and remains a subject for further studies.",
+  "venue": "Vilnius University Institutional Repository"
+ },
+ {
+  "title": "Mechanical Enhancement of Lattice Structures and Multimaterial Interfaces in Additive Manufacturing",
+  "date": "2026-01",
+  "url": "https://hdl.handle.net/1854/LU-01M3SB1DWZX0J9E9Z0MNSXN2EB",
+  "category": "lattice-design",
+  "subcategory": "lattice-design",
+  "authors": [
+   "Laia Farràs-Tasias"
+  ],
+  "abstract": "3D-printen heeft de manier waarop producten worden ontworpen en vervaardigd ingrijpend veranderd. Het maakt mogelijk om complexe, lichte en maatgemaakte onderdelen te produceren voor toepassingen variërend van luchtvaart en gezondheidszorg tot consumentengoederen. Toch berust het vervaardigen van hoogwaardige onderdelen nog op trial-and-error, waardoor het proces inefficiënt en moeilijk voorspelbaar blijft. Bovendien falen onderdelen die uit meerdere materialen bestaan op overgang tussen die materialen, wat toepassing in geavanceerde systemen beperkt. Dit doctoraatsonderzoek pakt beide uitdagingen aan. Ten eerste wordt een systematische methode ontwikkeld om 3D-printinstellingen te optimaliseren door het stromingsgedrag van materialen tijdens het printen te koppelen aan de uiteindelijke mechanische prestaties van geprinte structuren. Hierdoor wordt de noodzaak voor tijdrovende en kostbare experimenten verminderd en kunnen ingenieurs efficiënter beter presterende componenten ontwerpen. De methode werd aangetoond in toepassingen zoals flexibele structuren voor aanpasbare vliegtuigvleugels en gepersonaliseerde schoenzolen. Ten tweede verbetert dit onderzoek de sterkte van multimateriaal 3D-geprinte onderdelen door nieuwe interfaceontwerpen te ontwikkelen die materialen mechanisch met elkaar verankeren op verschillende lengteschalen. Deze ontwerpen verminderen aanzienlijk het risico dat materialen van elkaar loskomen. Door 3D-printen voorspelbaarder, efficiënter en betrouwbaarder te maken, draagt dit onderzoek bij aan de bredere toepassing van geavanceerde productietechnologieën in toekomstige technische en industriële toepassingen.",
+  "venue": "Ghent University Academic Bibliography (Ghent University)"
+ },
+ {
+  "title": "Зависимость механических характеристик изделий из PEEK и PEEK CF при испытаниях на трехточечный изгиб от параметров 3D-печати",
+  "date": "2026-01",
+  "url": "https://cyberleninka.ru/article/n/zavisimost-mehanicheskih-harakteristik-izdeliy-iz-peek-i-peek-cf-pri-ispytaniyah-na-trehtochechnyy-izgib-ot-parametrov-3d-pechati",
+  "category": "post-processing",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Колотий Александр Игоревич",
+   "Нечаев Даниил Валерьевич",
+   "Ермаков Сергей Борисович"
+  ],
+  "abstract": "This study investigates the influence of 3D printing toolpath and post-print annealing on the flexural strength of polyether ether ketone (PEEK) and PEEK CF composite specimens under three-point bending. The specimens were manufactured using fused deposition modeling (FDM) with concentric, rectilinear, and transverse deposition patterns. Mechanical testing was performed in accordance with GOST 4648–2014 (ISO 178:2010). The results demonstrate that the printing toolpath has a significant effect on both flexural strength and failure mechanisms. The highest strength values were achieved with the concentric deposition pattern, whereas the transverse orientation resulted in reduced strength and more brittle fracture behavior. The effect of carbon fiber reinforcement was found to depend on the printing toolpath: an increase in strength was observed for concentrically printed specimens, while a decrease in mechanical performance occurred for specimens printed with the transverse pattern. The influence of post-print annealing was also toolpath-dependent. Concentric specimens exhibited a consistent improvement in flexural strength after annealing, whereas the effect was less pronounced or even detrimental for rectilinear and transverse specimens. The obtained results highlight the necessity of considering printing toolpath, material composition, and heat-treatment conditions simultaneously when designing PEEK and PEEK CF components manufactured by additive technologies.",
+  "venue": "Материаловедение. Энергетика"
+ },
+ {
   "title": "Sustainable advancements in fused filament fabrication/fused deposition modelling additive manufacturing for electroanalysis",
   "date": "2025-12",
   "url": "https://doi.org/10.1039/d5gc04746c",
@@ -28379,6 +29012,20 @@
   ],
   "abstract": "Fused Deposition Modelling (FDM) has emerged as an effective additive manufacturing technique for fabricating polymer and polymer-matrix composites reinforced with various materials. In this study, chopped short carbon fibers were incorporated into polylactic acid pro (PLA PRO) to enhance its mechanical performance, targeting a 30% improvement in overall strength. The composite specimens were fabricated using FDM and evaluated for their tensile strength, flexural strength, and Izod impact strength. Taguchi’s optimization method was employed to determine the optimal combination of printing parameters that maximize these mechanical properties. The influence of key process parameters layer height, printing orientation, extrusion temperature, air gap, and nozzle material was systematically investigated. Results revealed that the careful optimization of these parameters led to substantial improvements in performance. The addition of short carbon fibers (8μm in length and 300μm in diameter) significantly enhanced the tensile strength (61 MPa), flexural strength (70 MPa), and Izod impact strength (480 J/m) of the composite, corresponding to an approximate 30-40% increase compared with pure PLA. Among the investigated parameters, layer height and nozzle material were identified as the most influential factors affecting the mechanical behavior of carbon fiber-reinforced PLA composites",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+ },
+ {
+  "title": "Comparative Mechanical Performance of FDM-Printed PETG and ABS at Different Infill Percentages",
+  "date": "2025-12",
+  "url": "https://doi.org/10.70935/y4n8aq82",
+  "category": "infill",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Saeful Rofi Romadhon",
+   "Baharudin Priwintoko",
+   "Wahyu Hidayat"
+  ],
+  "abstract": "The use of Fused Deposition Modeling (FDM) in additive manufacturing requires a material selection strategy that considers not only strength, but also the balance between stiffness, ductility, toughness, and surface resistance. This study evaluates the comparative mechanical performance of Acrylonitrile Butadiene Styrene (ABS) and Polyethylene Terephthalate Glycol (PETG) at 25%, 50%, 75%, and 100% infill using FDM printing and performance-map analysis. Specimens were designed according to ASTM standards and printed using the same printer, hexagonal infill pattern, print speed, and build orientation, while material-specific parameters such as extrusion temperature, heated bed temperature, layer height, first-layer height, enclosure, and cooling fan setting were adjusted according to ABS and PETG processing requirements. Mechanical characterization included tensile, flexural, impact, Shore D hardness, and density tests. The highest tensile strength was obtained by PETG at 100% infill, reaching 40.74 MPa, while ABS at the same infill reached 38.72 MPa. PETG also showed the highest elongation at break of 16.16%, flexural strength of 59.51 MPa, and impact strength of 0.053 J/mm². In contrast, ABS produced the highest surface hardness, reaching 84.17 Shore D at 100% infill, compared with 80.42 Shore D for PETG. The density values of both materials increased with infill and became similar at 100% infill, namely 1.00 g/cm³. These findings confirm a clear trade-off between strength, toughness, resilience, and hardness in FDM materials. PETG offers a more balanced mechanical profile for applications that require strength, deformation tolerance, and impact resistance, while ABS remains relevant for applications that prioritize rigidity and surface hardness.",
+  "venue": "Multidisciplinary Innovations and Research in Applied Engineering"
  },
  {
   "title": "Fused deposition modeling component quality enhancement by experimental investigation and ANN prediction",
@@ -30821,6 +31468,34 @@
   "venue": "Dokuz Eylül University - AVESIS"
  },
  {
+  "title": "Influence of Fused Deposition Modeling Parameters on the Process Intensification of Functional Products Manufacturing",
+  "date": "2025-11",
+  "url": "https://doi.org/10.1007/978-3-031-91953-4_45",
+  "category": "fdm-process",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Larysa Tumarchenko",
+   "Yevhen Vyshnepolskyi",
+   "Dmytro V. Pavlenko"
+  ],
+  "abstract": "",
+  "venue": "Springer eBooks"
+ },
+ {
+  "title": "Additive-Manufactured Hierarchical Fractal Menger Sponge Lattice Structures with Enhanced Strength",
+  "date": "2025-11",
+  "url": "https://doi.org/10.1007/s11665-025-12849-0",
+  "category": "lattice-design",
+  "subcategory": "lattice-design",
+  "authors": [
+   "Honghui Li",
+   "Qinghai Zhao",
+   "Chao Zhang"
+  ],
+  "abstract": "",
+  "venue": "Journal of Materials Engineering and Performance"
+ },
+ {
   "title": "Mechanical, thermal and physical properties of natural fiber reinforced composites for 3D printer - fused deposition modeling: A review",
   "date": "2025-10",
   "url": "https://doi.org/10.1016/j.jmrt.2025.10.104",
@@ -32890,6 +33565,18 @@
   ],
   "abstract": "Additively manufactured lattice structures present several advantages to engineering applications through their lightweight properties and efficient load transfer pathways. Structural damage during fatigue loading to components with integrated lattices, however, can result in strut discontinuities that impede their mechanical properties. In-situ identification of discontinuities in lattice structures is necessary to ensure the robustness of structural performance. The assessment of such discontinuities can be difficult, whereby methods of optical analysis present a viable technique to evaluate structural behaviour. This work utilises thermoelastic stress analysis (TSA) as a method to rapidly identify strut discontinuities in lattice structures and assess the resultant alteration in load transfer pathways. TSA scans were performed on lattice tensile specimens under cyclic loading and calibrated using strain gauge rosettes, which were compared to numerical models obtained using the finite element (FE) method. Several lattice topologies were investigated with various tensile loading magnitudes to assess the applicability of the TSA method for several stress ranges and load transfer pathways. TSA was found to be an effective method for both qualitative and quantitative analyses of discontinuities in the lattice specimens, which agreed with the FE models. Furthermore, the TSA scans showed the change in load transfer pathways through stress redistribution, highlighting the evolution of critical lattice members and identifying potential failure sites. This approach of rapid stress assessment can be applied to the design and in situ failure analysis of lightweight aerospace and spacecraft structures under dynamic loading conditions.",
   "venue": "NDT & E International"
+ },
+ {
+  "title": "Advancing Sustainable Manufacturing through Multi-Material Additive Manufacturing",
+  "date": "2025-10",
+  "url": "https://sure.sunderland.ac.uk/id/eprint/19843/",
+  "category": "strength",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Nida Naveed"
+  ],
+  "abstract": "Background: Sustainable engineering focuses on designing and manufacturing products that meet current needs without compromising future generations or the environment, emphasizing waste reduction, resource conservation, and ecological balance. Additive Manufacturing (AM), particularly Multi-Material Additive Manufacturing (MMAM), offers significant potential for sustainability through material efficiency and functional integration. However, MMAM faces challenges including material compatibility, bonding issues, residual stress, and process control complexities. Objective: This study aims to present a novel MMAM strategy combining virgin polylactic acid (vPLA) with recycled polylactic acid (rPLA) in a layered configuration to simultaneously improve mechanical performance and enhance sustainability in 3D printed components. Methods: Components were fabricated using vPLA and rPLA in layered configurations. Mechanical testing (tensile strength, elongation, tensile modulus) was performed. Thermal analysis assessed degradation temperatures and residue. Full-field strain mapping, digital microscopy (DM), and scanning electron microscopy (SEM) were employed to investigate microstructural characteristics, interlayer adhesion, and failure mechanisms. Results: Mechanical testing revealed that vPLA as the exterior material significantly improved tensile strength and elongation (10–25%) over single-material prints, while tensile modulus depended on material distribution. Thermal analysis indicated both vPLA and rPLA degrade around 330∘C, with rPLA showing higher end-of-degradation temperatures (461.7∘C) and increased residue, suggesting improved thermal stability. Strain mapping, DM, and SEM confirmed that vPLA-rich regions exhibited superior interlayer adhesion with fewer defects, whereas rPLA-dominated areas showed higher porosity and brittle failure. Conclusion: These findings underscore that strategic material placement in MMAM can effectively mitigate the inherent deficiencies of recycled polymers, reducing reliance on virgin materials. This work contributes to broader sustainability objectives by enhancing energy efficiency and promoting a circular economy within AM, establishing a robust foundation for industrial implementations and future eco-efficient FDM processes.",
+  "venue": "Sunderland Repository (University of Sunderland)"
  },
  {
   "title": "3D Printing of Highly Porous Polypropylene Separators for Lithium‐Ion Batteries Using Fused Deposition Modeling and Thermally Induced Phase Separation",
@@ -38503,6 +39190,18 @@
   ],
   "abstract": "Introduction The utilization of 3D-printed bone models has the potential to address the ethical and practical challenges associated with the collection of human bone samples. These models could serve as a valuable tool in predicting the risk of bone fractures associated with specific pathologies and contribute to the development of novel medical devices and biomaterials. To develop such models, it is proposed to use a single 3D-printed material with heterogeneous architecture, with the aim of reproducing mechanical properties of bone. Triply Periodic Minimal Surfaces (TPMS) represent a state-of-the-art approach to create structures with tunable parameters such as relative porosity, pore size, and pore shape, all of which influence the mechanical properties of the structure. By building a structure with graded TPMS mechanical properties, we can ensure that it adopts a mechanical behavior similar to bone. Methods Four cylindrical cancellous bone samples (h = 20 mm, d = 18 mm) were extracted from bovine humeri epiphyses and CT-scanned at 40 μm voxel size. A calibration phantom is used to obtain the bone mineral density for each pixel, as well as the equivalent Young's modulus value [1]. For each bone specimen, two identical Mechanical Twins (MT) are 3D-printed using a low-cost LCD 3D-printer (Elegoo Saturn S) and a commercial light-cured resin with 30% ceramic loading (Jamg He CR-30). Architectures of the 3D-printed Mechanical Twins are constructed with TPMS of variable relative densities [2] that allows us to reproduce the averaged Young's modulus in 2x2x2 mm3 cells. Each cell’s Young’s Modulus correspond to a TPMS relative density following a Gibson-Ashby’s law that has been experimentally established. All bone samples and MT were then tested in axial compression until failure. Results The findings derived from the uniaxial compression of bone samples and mechanical twins are illustrated in Figure 1 and in Table 1.B1 B2 B3 B4E_Bone (MPa)575301368863E_MT_1 (MPa)564377431665E_MT_2 (MPa)568422468651Table 1: Experimental Young’s Moduli of bone specimens and their respective Mechanical Twins (MT). Figure 1: Stress-Strain curve of bovine bone specimen in black B1(left) and B2 (right) and their respective 3D-printed mechanical twins (orange)DiscussionDespite the similarity observed in the Young's moduli of the Mechanical Twins and the bone samples, the remaining disparities can be attributed to the utilization of laws that are established based on the behavior of human bone. The present study will be extended to new bone samples with the aim of investigating the mechanical variability of Mechanical Twins and attempts will be made to reproduce the ultimate load, ultimate stress and ultimate deformation of a bone specimen rather than Young's modulus. This TPMS-based architecture has the capacity to be modified to incorporate the micro-architectural parameters of the bone, such as degree of anisotropy or trabecular thickness, thereby achieving a greater degree of similarity between the mechanical model and the original bone. The use of a ceramic loaded resin allows the parameterization of the size and density of the ceramic particles to better manipulate the mechanical properties of the Mechanical Twin. The failure mode of the Mechanical Twins can also be selected according to the type of TPMS cell used. The development of this architecture represents an exciting step towards the design of 3D printed mechanical bone models, offering a compelling alternative to the use of human cadaveric specimens. The use of 3D printed bone models has the significant advantage of allowing mechanical tests to be performed with different loading conditions on the same specimen, a limitation inherent in the use of bone specimens. References1. Kopperdahl et al, J. Ortho. Res., 20022. Al-Ketan et al, J. Mech. Behav. Biomed. Mater., 2020",
   "venue": "HAL"
+ },
+ {
+  "title": "DESIGN AND MODELLING OF ADDITIVELY MANUFACTURED NATURE-INSPIRED LATTICE STRUCTURES FOR BONE APPLICATIONS",
+  "date": "2025-07",
+  "url": "https://scholarbank.nus.edu.sg/handle/10635/317026",
+  "category": "lattice-design",
+  "subcategory": "lattice-design",
+  "authors": [
+   "TAN SENG LEONG ADRIAN"
+  ],
+  "abstract": "",
+  "venue": "National University of Singapore"
  },
  {
   "title": "Phase-field modeling of fiber-based thermal diffusion and phase transitions in the fused deposition modeling process",
@@ -48296,6 +48995,20 @@
   "venue": "Journal of Southeast University (English Edition)"
  },
  {
+  "title": "3D프린팅 금형을 이용한 알루미늄 판재 성형 공정과 마찰 변형 연구",
+  "date": "2025-02",
+  "url": "https://doi.org/10.9725/kts.2025.41.1.38",
+  "category": "polymer-materials",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Kyoungtae Kim",
+   "Sunghoon Park",
+   "DeaGyu Kim"
+  ],
+  "abstract": "This study investigated the feasibility of using 3D-printed dies for metal-sheet forming processes, focusing on the performance of dies produced using fused filament fabrication. A punch and die set for the 90° V-bending of a 2-mm-thick Al6061 sheet were fabricated using PLA, ABS, and PA6-CF filaments. The mechanical performance and dimensional accuracy of the formed aluminum parts were evaluated, particularly in terms of bending angle and radius. Results revealed that both the mechanical properties of the 3D-printed materials and design parameters, such as the build direction and infill density of the printed dies, significantly influenced the final bending characteristics. High contact pressure developed at the dies' shoulder during V-bending induced localized frictional deformation. Compared to PLA and ABS, PA6-CF exhibited the highest resistance to deformation, which is attributed to its enhanced mechanical strength. Furthermore, the direction of bead deposition during printing affected the frictional behavior and wear performance of the dies. The friction coefficient ranged from 0.06 to 0.16 depending on the material and orientation. However, no strong correlation between friction coefficient and frictional deformation was identified. These findings suggest that 3D-printed polymer-composite dies show considerable promise for light-duty metal forming applications. Nevertheless, further research is needed to enhance their durability and optimize material properties for broader industrial use.",
+  "venue": "윤활학회지"
+ },
+ {
   "title": "Enhancing Polylactic Acid (PLA) Performance: A Review of Additives in Fused Deposition Modelling (FDM) Filaments",
   "date": "2025-01",
   "url": "https://doi.org/10.3390/polym17020191",
@@ -52941,6 +53654,69 @@
   "venue": "The Korean Society of Science & Art"
  },
  {
+  "title": "Interactive Packaging with an Egyptian Identity Based on 3D Printing is a Promising Future for the Packaging Industry",
+  "date": "2025-01",
+  "url": "https://doi.org/10.21608/jdsaa.2024.315434.1427",
+  "category": "polymer-materials",
+  "subcategory": "polymer-materials",
+  "authors": [
+   "Hager Fahmy",
+   "Saber Ibrahim"
+  ],
+  "abstract": "Interactive packaging research areas have a great concerned to develop and create attractive packaging item with eco-friendly and health impact. Interactive design science was applied to design attractive packaging mugs with crocodile, ancient Egyptian god, three-dimension body. In addition, different designs were applied on mug forms for various ancient Egyptian dogs with information about them. 3D printing technology was used to produce two mugs from polylactic acid (PLA) and acrylonitrile butadiene styrene (ABS) filaments as biodegradable and eco-friendly polymer. The 3D printed mugs are designed as a prototype for the consumer. PLA and ABS mugs were investigated as acceptable packaging materials with mechanical properties, overall migration. The samples were analyzed for overall migration was measured according to EC 2011/10. PLA and ABS exhibited good physico-mechanical properties with for 42 and 76 MPa tensile strength and 4.6, 3.8 % elongation at break, respectively as hard packaging item. The overall migration was acceptable according to EC 2011/10. 3D printing, interactive design and packaging materials research fields are combined to create sustainable packaging mugs for interested and healthy applications. Overall, interactive design, ancient Egyptian identity and 3D printing with ecofriendly PLA and ABS are shared together to produce interactive design mug with Egyptian vision.",
+  "venue": "Journal of Design Sciences and Applied Arts"
+ },
+ {
+  "title": "Impact of infill pattern and line width on tensile strength of PLA FDM 3d printing",
+  "date": "2025-01",
+  "url": "https://doi.org/10.37373/tekno.v12i1.1221",
+  "category": "infill",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Agus Hari Wahyudi",
+   "Dini Cahyandari",
+   "Slamet Saefudin"
+  ],
+  "abstract": "Mechanical properties of Fused Deposition Modelling (FDM) 3D-printed products are a top priority in prosthesis manufacturing. Damage to 3D-printed products is often caused by the low mechanical strength when subjected to loading. Many parameters can influence the strength of the printed product during the process, including the infill pattern and line width. The infill pattern and line width serve as benchmarks for product quality, making it important to understand the impact of printing parameters to achieve optimal product strength. This study aims to analyze the mechanical properties of 3D-printed products through tensile testing with variations in infill pattern and line width. The method used to determine the mechanical properties is tensile testing. The tensile test samples were made using a Creality Ender 3 Pro 3D printer. The printing parameters were varied with three patterns: cubic, line, and triangle, as well as two infill line widths: 0.4 mm and 0.5 mm. The tensile test results showed significant differences in the variations of infill pattern and line width. The highest tensile strength was obtained with the line pattern and 0.5 mm line width, with an average tensile strength of 28.85 MPa, while the lowest value was observed with the cubic pattern and 0.4 mm line width, with an average of 27.63 MPa. These findings can serve as a valuable reference in the printing of prosthetic products using FDM 3D printing",
+  "venue": "TEKNOSAINS: Jurnal Sains, Teknologi dan Informatika"
+ },
+ {
+  "title": "Photopolymer-Based Technologies for 3D Printing and Frontal Polymerization",
+  "date": "2025-01",
+  "url": "https://hdl.handle.net/11381/3061440",
+  "category": "sla-dlp",
+  "subcategory": "sla-dlp",
+  "authors": [
+   "Alex Bonacini"
+  ],
+  "abstract": "Photopolymerization has become a widely utilized technique, extensively applied across various fields such as 3D printing, surface coatings, dental composites, and numerous other applications. The first three chapters of this work are dedicated to the development of innovative photoresin formulations aimed at conferring specific properties to the photocured materials or influencing their behavior during the photopolymerization process. The first chapter focuses on the incorporation of dynamic crosslinkers based on boronate ester functionalities into photoresins for vat photopolymerization (VP) 3D printing. These crosslinkers are evaluated as potential candidates to reduce mechanical anisotropy in the resulting 3D-printed structures. The investigation begins with an analysis of the viscoelastic properties of the materials during and after photocuring, followed by 3D printing experiments and a comparative evaluation of the mechanical isotropy of the printed materials against control samples. The results indicate an enhancement in the isotropy of the 3D-printed materials. The second chapter investigates isosorbide-based interpenetrating polymer networks (IPNs) synthesized via photopolymerization. The precursor photoresins for these materials were evaluated for their potential application in vat photopolymerization (VP) 3D printing. Leveraging their ability to fracture in water, isosorbide-based materials were identified as promising candidates for the production of disposable molds in complex-shape carbon fiber manufacturing and injection molding processes. The research focused on testing various formulations composed of two isosorbide derivatives, which were photocured using two principal protocols. A preliminary mechanical characterization of the photocured materials was performed, and prompt disintegration in water was confirmed. Finally, 3D printing trials demonstrated encouraging results but also revealed significant critical challenges. The third chapter focuses on the development of a formulation for fully cationic photoinduced frontal polymerization. This advanced manufacturing technique initiates a curing front by exposing localized regions of the resin to light. Once initiated, the curing front self-propagates, facilitating the polymerization of the entire resin. Typically, this process is achieved by combining cationic photoinitiators with thermal radical initiators, enabling the so-called radical-induced cationic frontal polymerization. In this study, a novel formulation was created by blending two primary epoxy crosslinkers with both a cationic photoinitiator and a thermal cationic initiator. This formulation demonstrated the ability to support both fully cationic thermally induced frontal polymerization and fully cationic photoinduced frontal polymerization. Finally, the last chapter presents a stand-alone topic, focusing on the study of quinoxaline cavitands as potential candidates for the sequestration of poly- and perfluoroalkyl substances (PFAS) from polluted water. PFAS represent an emerging class of persistent micropollutants characterized by hydrophobic, fluorinated tails of varying lengths. Given that quinoxaline cavitands have previously demonstrated the ability to reversibly complex a range of hydrophobic molecules, they emerge as promising candidates for the decontamination of wastewater from PFAS. The study aims to investigate the host-guest complexation of PFAS with well-known quinoxaline-based cavitands, and to design and synthesize new ad hoc receptors. The effective complexation of PFAS with quinoxaline-based cavitands was suggested by 1H and 19F NMR titrations although the precipitation of a salt worsen the quality of the outcomes. Also, the ability of these cavitands to absorb the micropollutants in water was investigated, the results suggest a higher efficiency in removing longer-chain PFAS compared to shorter ones. Research then switched on the development of a new receptor capable of efficiently hosting both long and short-chain PFAS by combining hydrophobic interactions with an ionic bond promoted by the presence of permanent ammonium function on one quinoxaline wall. Preliminary results on to absorption of PFAS in water was investigated leading to promising results for both long and short-chain species.",
+  "venue": "AIR - University of Parma"
+ },
+ {
+  "title": "Testing of 3d printing plastics for biosensor technology: electrochemical and microgravimetric approaches.",
+  "date": "2025-01",
+  "url": "https://repository.vu.lt/VU:ELABAETD239013157&prefLang=en_US",
+  "category": "sla-dlp",
+  "subcategory": "polymer-materials",
+  "authors": [
+   "Evelina Vaicekauskaite"
+  ],
+  "abstract": "This work studied eight plastics used for 3D printing: four thermoplastics (PLA, PETG, PP, ASA) and four photopolymer resins (ABS-like, ECO, WWC). The study aimed to investigate the suitability of these plastics (thermoplastics and photopolymers) for use in the production of biosensors by means of electrochemical impedance spectroscopy (EIS), cyclic voltammetry (CV), and quartz micro-weighing (QCM) techniques. During the experiment, plastic cells were filled with different solutions: PBS (pH 7), 0.01 M H2SO4, and 50 mM Py solution. The changes in the electrochemical properties of the solutions after 24 hours and 7 days of contact with the plastic were investigated using EIS and CV. In addition, microgravimetric studies were carried out to assess the solubility of the plastic films in deionized water by QCM, measuring the changes in the resonance frequency associated with the mass change of the films. The results showed that photopolymers showed a higher dissolution rate (on average about 23 %) compared to thermoplastics (on average about 3 %) within 20 hours. The ASA film showed the lowest swelling, only about 2 %. Electrochemical studies showed that the capacity of double electrical layer increased in PBS and H2SO4 solutions, indicating possible release of impurities from the plastic. In contrast, the capacity of pyrrole in PBS decreased, probably due to a decrease in pyrrole concentration. Overall, the results indicated that cell printed from thermoplastics demonstrated higher chemical stability.",
+  "venue": "Vilnius University Institutional Repository"
+ },
+ {
+  "title": "Investigation of vibration damping behavior of polymer lattice structures produced by additive manufacturing",
+  "date": "2025-01",
+  "url": "https://hdl.handle.net/11630/14495",
+  "category": "lattice-design",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Ufuk Kızılkaya"
+  ],
+  "abstract": "Bu çalışma, bal peteği dolgusu bulunan, dış ölçüleri birbirine eşit ancak cidar kalınlığı, bal peteği kenar uzunluğu, dolgu yoğunluğu gibi parametreleri farklı olan kiriş biçimli numunelerin, eklemeli imalat yöntemiyle PLA malzemesi kullanılarak üretildiği bir araştırmayı sunmaktadır. Çalışma, bu numunelerin darbe ile tetiklenen titreşim davranışlarını detaylı bir şekilde incelemeyi amaçlamaktadır. Deneysel analiz kısmı, çekiç darbe testi ile gerçekleştirilmiş olup, PLA filament ile üretilen numunelerin sönüm oranları belirlenmiştir. Sonrasında, numunelerin sonlu elemanlar yöntemiyle modellenmesi yapılmış, modal analiz ve ardından harmonik analiz uygulanmıştır. Bu süreç, bal peteği dolgulu kiriş şeklindeki numunelerin rezonans frekansları ve çökme değerlerinin elde edilmesini sağlamıştır. Deneysel ve nümerik analizlerin karşılaştırılması, elde edilen sonuçların birbirini destekleyecek şekilde uyumlu olduğunu ortaya koymuştur. Ayrıca, SLA ve FDM üretim yöntemlerinin titreşim özellikleri üzerine karşılaştırmalar yapılmış ve SLA üretim yöntemindeki son adım olan kürleme işleminin etkisi de çalışmada ele alınmıştır. Kafes yapıların doluluk oranı, cidar kalınlığı ve kenar uzunluğu gibi parametrelerinin titreşim davranışını doğrudan etkilediğini ortaya koymuştur. Özellikle, daha yüksek doluluk oranına sahip numunelerin daha iyi sönümleme sağladığı, ancak buna bağlı olarak ağırlıklarının arttığı belirlenmiştir. Sayısal analizler ile deney sonuçları karşılaştırıldığında, sonlu elemanlar yönteminin (FEM) deneysel bulgularla yüksek uyum içinde olduğu görülmüştür. Bal peteği dolgulu numunelerin silikon dolgulu numunelere kıyasla daha yüksek sönümleme özelliğine sahip olduğu tespit edilmiştir.",
+  "venue": "DSpace - AKÜ (Afyon Kocatepe University)"
+ },
+ {
   "title": "Defect detection in fused deposition modelling using lightweight convolutional neural networks",
   "date": "2024-12",
   "url": "https://doi.org/10.1016/j.engappai.2024.109802",
@@ -56983,6 +57759,20 @@
   ],
   "abstract": "This study considers the impact of automation in the rotor shaft-making process of Tesla's rotor shaft based on integrating advanced technologies like CNC machining, robotics, and AI. Automation has greatly revolutionized Tesla's production lines, boosting efficiency, quality control, and cost reduction. Manufacturing via traditions was laborious, error-prone, and inefficient regarding cycle time and wasted materials. The automated systems also increase production rates compared to human intervention, minimize human intervention, and offer consistent product quality. Cost reduction from labor and material carried out through automation is substantial, making Tesla more profitable and competitive in the rapidly emerging electric vehicle market. It mentions Tesla's challenges in the inimitability of automation, workforce adaptation, and large fixed capital investment. Future trends like AI, collaborative robots (cobots), and additive manufacturing are discussed as they reshape rotor shaft production. The study also offers advice on how Tesla can set up its automation strategy to its best advantage, using cases of scalable solutions, employee training, and incorporating industry-specific innovations. The study also considers the long-term implications of automation for Tesla's sustainability and competitiveness. It concludes that in order to continue leading the global electric vehicle market, Tesla must continuously invest in advanced manufacturing technologies. The findings also reinforce automation as a significant source of Tesla's operational success and future growth.",
   "venue": "Journal of Electrical Systems"
+ },
+ {
+  "title": "Void Analysis of Continuous Carbon Fiber Reinforced 3D Printed Thermoset Composites",
+  "date": "2024-11",
+  "url": "https://doi.org/10.1115/imece2024-145625",
+  "category": "composites",
+  "subcategory": "composites",
+  "authors": [
+   "Md. Zahirul Islam",
+   "Bibek Aryal",
+   "Md Atikur Rahman"
+  ],
+  "abstract": "Light assisted 3D printing of continuous carbon fiber reinforced thermoset composites has gained attention due to their ability to print with low-viscosity resin. Void formation during the 3D printing of continuous carbon fiber reinforced thermosets poses a challenge to improving the mechanical strength of the printed composites. The primary objective of this study is to characterize the voids present within continuous fiber reinforced 3D printed thermoset composites and define their influence on fracture or crack propagation. This study conducted 3D printing of continuous carbon fiber reinforced thermoset composites using a light-assisted printing process. Micro-CT analysis was performed to obtain information about the voids present within the 3D printed composites. The effect of a void on fracture or crack propagation depends on both the size and shape of the void. Results indicate that smaller voids were more spherical in shape, intra-tow in position and thus less conducive for crack propagation. However, inter-tow voids are cylindrical in shape. Proper impregnation of fibers with the thermoset resin is helpful to reduce irregularly shaped cylindrical inter-tow voids, which are conducive to crack propagation.",
+  "venue": "ASME International Mechanical Engineering Congress and Exposition (IMECE)"
  },
  {
   "title": "Evaluation of Mechanical Properties of ABS-like Resin for Stereolithography Versus ABS for Fused Deposition Modeling in Three-Dimensional Printing Applications for Odontology",
@@ -66621,6 +67411,20 @@
   "venue": "Zenodo (CERN European Organization for Nuclear Research)"
  },
  {
+  "title": "Evaluation of mechanical properties of polylactic acid and photopolymer resin processed by 3D printer fused deposition modeling and digital light processing at cryogenic temperature",
+  "date": "2024-06",
+  "url": "https://doi.org/10.9714/psac.2024.26.2.019",
+  "category": "sla-dlp",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Richard G. Pascua",
+   "Gellieca Dullas",
+   "SangHeon Lee"
+  ],
+  "abstract": "3D printing has the advantage of being able to process various types of parts by layering materials. In addition to these advantages, 3D printing technology allows models to be processed quickly without any special work that can be used in different fields to produce workpieces for various purposes and shapes. This paper deals to not only increase the utilization of 3D printing technology, but also to revitalize 3D printing technology in applications that require similar cryogenic environments. The goal of this study is to identify the mechanical properties of polylactic acid and photopolymer resin processed by Fused Deposition Modeling (FDM) and Digital Light Processing (DLP) respectively. The entire process is meticulously examined, starting from getting the thermal contraction using an extensometer. A uniaxial tensile test is employed, which enables to obtain the mechanical properties of the samples at both room temperature (RT) and cryogenic temperature of 77 K. As the results, photopolymer resin exhibited higher tensile properties than polylactic acid at RT. However, at cryogenic temperatures (77 K), the photopolymer resin became brittle and failure occurred due to thermal contraction, while polylactic acid demonstrated superior tensile properties. Therefore, polylactic acid is more suitable for lower temperatures.",
+  "venue": "Progress in Superconductivity and Cryogenics"
+ },
+ {
   "title": "3D and 4D printing: A review of virgin polymers used in fused deposition modeling",
   "date": "2024-05",
   "url": "https://doi.org/10.1016/j.jcomc.2024.100472",
@@ -73394,6 +74198,30 @@
   "venue": "3D Printing and Additive Manufacturing"
  },
  {
+  "title": "Study of the processing speed and temperature influence on 3D printing by extrusion of polymers pellets",
+  "date": "2024-02",
+  "url": "https://repositorio.ufscar.br/handle/20.500.14289/19916",
+  "category": "polymer-materials",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Gabriel Consoni Zutin"
+  ],
+  "abstract": "Additive manufacturing is gaining more space in the universe of large-scale production. Invented as an agile and flexible production process, it emerged as a rapid prototyping alternative for small assemblies with complex geometry. Today, the challenges in this new direction towards large-scale manufacturing are numerous. Larger printing platforms, combined with the use of large extruders controlled by robotic arms are examples of new applications of additive manufacturing. The process also needs to adapt to the new requirements. It can be said that the printing quality combined with good properties are among the most desired by the market. In this way, the main objective of this research was to identify the influence of the variables speed and temperature in the printing method by extrusion of granulated material, in the properties of the extruded polymer and printing quality. For this, samples were collected from an extruder customized for vertical orientation of three different polymers (ABS, PLA and PCL), dimensional measurements of filaments were carried out, as well as measurement of extrusion pressure, weight and volume. Thermal characterization was also carried out using DSC (Differential Scanning Calorimetry), to verify the thermal transition temperatures (Tg and Tm) and the degree of crystallinity (Xc). to verify the glass and melt temperatures (Tg and Tm), and the degree of crystallinity (Xc). After compiling all the results, it is possible to conclude that for the three polymers, the rotation speed of 20 rpm manages can deliver filaments with good properties, without significantly losing the geometric qualities. ABS proved to be better when extruded at 190°C and it was also possible to conclude that at 180°C the ABS may not have melted correctly, and that at 200°C there are signs of degradation of the material. PLA showed its best performance extruded at 170°C and at lower temperatures, its density was lower, which can be explained by the polymer not having melted correctly. For PCL, better characteristics were observed when extruded at a temperature of 70°C, but there was great difficulty in handling, cooling and solidifying the samples due to its low melting temperature, relatively close to room temperature. Finally, it is possible to conclude that PCL is not suitable for large extruders, and for the additive manufacturing process of large-scale parts.",
+  "venue": "Repositório Institucional da UFSCar (Universidade Federal de São Carlos)"
+ },
+ {
+  "title": "Pengaruh Pasca-Pemrosesan Annealing Terhadap Sifat Mekanis Polimer Hasil Cetak 3D Fused Deposition Modeling (FDM)",
+  "date": "2024-02",
+  "url": "https://doi.org/10.70746/jstunsada.v13i2.463",
+  "category": "post-processing",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Juan Pratama"
+  ],
+  "abstract": "Nowadays, 3-dimensional (3D) printing technology using the Fused Deposition Modeling (FDM) type for processing polymer materials is widely known and used because of its capability to produce products with complex shapes. Even though they have many advantages, FDM 3D printed products also have several disadvantages, where low mechanical properties are one of the main weaknesses of FDM 3D printed products caused by the non-uniform cooling process in the FDM 3D printed polymer material. In this research, post-processing annealing was carried out to determine the effect of reheating and uniform cooling on the mechanical properties of polylactic acid (PLA) 3D printed FDM results. The specimens were printed by varying the raster angle in the print parameters. Then, 3 variations of annealing temperature were used, i.e., 80, 120, and 150 °C. The research results show that post-processing annealing does not have a significant effect on the tensile strength, elongation, and elastic modulus of 3D FDM printed PLA, regardless of the raster angle used. In the end, this research can confirm one of the previous findings that post-processing annealing is a less effective method for improving the mechanical properties of FDM 3D printed products, especially PLA.",
+  "venue": "Jurnal Sains & Teknologi Fakultas Teknik Universitas Darma Persada"
+ },
+ {
   "title": "Interlayer bonding improvement of PEEK and CF-PEEK composites with laser-assisted fused deposition modeling",
   "date": "2024-01",
   "url": "https://doi.org/10.1016/j.coco.2024.101819",
@@ -77755,6 +78583,20 @@
   ],
   "abstract": "Topology optimization (TO) is one of the most powerful tools when designing products intended for additive manufacturing (AM) because it enables weight reduction while simultaneously maintaining or even increasing the performance of additively manufactured products. This saves resources, primarily used material, and depending on the application, energy savings, which is most obvious in the field of transport/mobility, better ergonomics, customisation to users, etc. The TO procedure implies the implementation of a computer simulation of the behaviour of the future product under given boundary conditions and with the set optimization criteria. Today, several commercial computer programs can be used for this purpose. The paper will present the basics of topology optimization as well as application examples with the indicated advantages.",
   "venue": "CROSBI - Croatian Scientific Bibliography (CroRIS)"
+ },
+ {
+  "title": "A Systematic Review of Available Datasets in Additive Manufacturing",
+  "date": "2024-01",
+  "url": "https://arxiv.org/abs/2401.15448",
+  "category": "defects",
+  "subcategory": "defects",
+  "authors": [
+   "Xiao Liu",
+   "Alessandra Mileo",
+   "Alan F. Smeaton"
+  ],
+  "abstract": "In-situ monitoring incorporating data from visual and other sensor technologies, allows the collection of extensive datasets during the Additive Manufacturing (AM) process. These datasets have potential for determining the quality of the manufactured output and the detection of defects through the use of Machine Learning during the manufacturing process. Open and annotated datasets derived from AM processes are necessary for the machine learning community to address this opportunity, which creates difficulties in the application of computer vision-related machine learning in AM. This systematic review investigates the availability of open image-based datasets originating from AM processes that align with a number of pre-defined selection criteria. The review identifies existing gaps among the current image-based datasets in the domain of AM, and points to the need for greater availability of open datasets in order to allow quality assessment and defect detection during additive manufacturing, to develop.",
+  "venue": "arXiv"
  },
  {
   "title": "Fused Deposition Modelling (FDM) of Thermoplastic-Based Filaments: Process and Rheological Properties—An Overview",
