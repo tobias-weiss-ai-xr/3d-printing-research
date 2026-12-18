@@ -6,36 +6,22 @@ Bootstrap in progress.
 
 ## 📊 Corpus Statistics
 
-**6167 papers** across **23 categories**.  
+**6167 papers** across **9 categories**.  
 Sources: **arXiv** 424 (7%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| processes | **3007** | 1073 | ████████████ |
-| materials | **1999** | 637 | ████████░░░░ |
-| part-quality | **408** | 124 | ██░░░░░░░░░░ |
-| generative-design | **365** | 81 | █░░░░░░░░░░░ |
-| slicing | **131** | 48 | █░░░░░░░░░░░ |
-| print-farm | **121** | 68 | █░░░░░░░░░░░ |
+| processes | **3023** | 1085 | ████████████ |
+| materials | **2007** | 641 | ████████░░░░ |
+| part-quality | **420** | 134 | ██░░░░░░░░░░ |
+| generative-design | **379** | 92 | ██░░░░░░░░░░ |
+| slicing | **134** | 51 | █░░░░░░░░░░░ |
+| print-farm | **124** | 71 | █░░░░░░░░░░░ |
 | printers | **43** | 19 | █░░░░░░░░░░░ |
 | applications | **23** | 4 | █░░░░░░░░░░░ |
 | surveys | **14** | 2 | █░░░░░░░░░░░ |
-| topology-optimization | **8** | 8 | █░░░░░░░░░░░ |
-| lattice-design | **6** | 3 | █░░░░░░░░░░░ |
-| sla-dlp | **6** | 3 | █░░░░░░░░░░░ |
-| defects | **5** | 4 | █░░░░░░░░░░░ |
-| polymer-materials | **5** | 2 | █░░░░░░░░░░░ |
-| calibration | **4** | 4 | █░░░░░░░░░░░ |
-| quality-control | **4** | 4 | █░░░░░░░░░░░ |
-| composites | **3** | 2 | █░░░░░░░░░░░ |
-| fleet-management | **3** | 3 | █░░░░░░░░░░░ |
-| infill | **3** | 3 | █░░░░░░░░░░░ |
-| strength | **3** | 2 | █░░░░░░░░░░░ |
-| toolpath | **3** | 3 | █░░░░░░░░░░░ |
-| fdm-process | **2** | 1 | █░░░░░░░░░░░ |
-| post-processing | **1** | 1 | █░░░░░░░░░░░ |
 
 ### By year
 
@@ -56,27 +42,13 @@ Sources: **arXiv** 424 (7%).
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Print Farm | 121 | 5.7/mo | 56% | 191 |
-| Strength | 3 | 0.2/mo | 67% | 167 |
+| Print Farm | 124 | 5.9/mo | 57% | 202 |
 | Printers | 43 | 1.6/mo | 44% | 134 |
-| Calibration | 4 | 0.3/mo | 100% | 100 |
-| Fleet Management | 3 | 0.2/mo | 100% | 100 |
-| Infill | 3 | 0.2/mo | 100% | 100 |
-| Post Processing | 1 | 0.1/mo | 100% | 100 |
-| Quality Control | 4 | 0.3/mo | 100% | 100 |
-| Sla Dlp | 6 | 0.2/mo | 50% | 100 |
-| Toolpath | 3 | 0.2/mo | 100% | 100 |
-| Topology Optimization | 8 | 0.7/mo | 100% | 100 |
-| Defects | 5 | 0.3/mo | 80% | 80 |
-| Slicing | 131 | 4.0/mo | 37% | 78 |
-| Composites | 3 | 0.2/mo | 67% | 67 |
-| Processes | 3007 | 89.4/mo | 36% | 53 |
-| Fdm Process | 2 | 0.1/mo | 50% | 50 |
-| Lattice Design | 6 | 0.2/mo | 50% | 50 |
-| Polymer Materials | 5 | 0.2/mo | 40% | 40 |
-| Materials | 1999 | 53.1/mo | 32% | 29 |
-| Part Quality | 408 | 10.3/mo | 30% | 12 |
-| Generative Design | 365 | 6.8/mo | 22% | -14 |
+| Slicing | 134 | 4.2/mo | 38% | 88 |
+| Processes | 3023 | 90.4/mo | 36% | 54 |
+| Materials | 2007 | 53.4/mo | 32% | 29 |
+| Part Quality | 420 | 11.2/mo | 32% | 20 |
+| Generative Design | 379 | 7.7/mo | 24% | -4 |
 | Applications | 23 | 0.3/mo | 17% | -38 |
 | Surveys | 14 | 0.2/mo | 14% | -57 |
 

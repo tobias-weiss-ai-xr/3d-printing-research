@@ -161621,7 +161621,7 @@ papers:
     configuration
   date: 2026-09
   url: https://doi.org/10.1007/s40964-026-01961-9
-  category: fdm-process
+  category: processes
   subcategory: fdm-process
   authors:
   - Hoa-Cuc. Nguyen
@@ -161652,7 +161652,7 @@ papers:
     of Functional Products Manufacturing
   date: 2025-11
   url: https://doi.org/10.1007/978-3-031-91953-4_45
-  category: fdm-process
+  category: processes
   subcategory: fdm-process
   authors:
   - Larysa Tumarchenko
@@ -161664,7 +161664,7 @@ papers:
     ABS and HDPE filaments for fused deposition modeling
   date: 2026-12
   url: https://doi.org/10.35429/jtip.2025.10.20.4.1.6
-  category: polymer-materials
+  category: materials
   subcategory: fdm-process
   authors:
   - Yara Eleani Cotardo-Velázquez
@@ -161689,7 +161689,7 @@ papers:
     and Thermal Ageing
   date: 2026-12
   url: https://doi.org/10.3390/ma19245281
-  category: polymer-materials
+  category: materials
   subcategory: fdm-process
   authors:
   - Mirosława Prochoń
@@ -161718,7 +161718,7 @@ papers:
     Promising Future for the Packaging Industry
   date: 2025-01
   url: https://doi.org/10.21608/jdsaa.2024.315434.1427
-  category: polymer-materials
+  category: materials
   subcategory: polymer-materials
   authors:
   - Hager Fahmy
@@ -161745,7 +161745,7 @@ papers:
 - title: 3D프린팅 금형을 이용한 알루미늄 판재 성형 공정과 마찰 변형 연구
   date: 2025-02
   url: https://doi.org/10.9725/kts.2025.41.1.38
-  category: polymer-materials
+  category: materials
   subcategory: fdm-process
   authors:
   - Kyoungtae Kim
@@ -161775,7 +161775,7 @@ papers:
     extrusion of polymers pellets
   date: 2024-02
   url: https://repositorio.ufscar.br/handle/20.500.14289/19916
-  category: polymer-materials
+  category: materials
   subcategory: fdm-process
   authors:
   - Gabriel Consoni Zutin
@@ -161813,7 +161813,7 @@ papers:
 - title: Full-Scale Deep Learning-Based Additive Manufacturing Defect Detection Framework
   date: 2026-09
   url: https://doi.org/10.1115/qnde2026-191421
-  category: defects
+  category: part-quality
   subcategory: tolerances
   authors:
   - Jinman Zhang
@@ -161843,7 +161843,7 @@ papers:
     AI-Based Defect Detection in Additive Manufacturing'
   date: 2026-09
   url: https://doi.org/10.1115/qnde2026-191411
-  category: defects
+  category: part-quality
   subcategory: defects
   authors:
   - Jingting Jiang
@@ -161875,7 +161875,7 @@ papers:
     Modal Analysis
   date: 2026-06
   url: https://doi.org/10.22034/jtae.2026.10.2.1
-  category: defects
+  category: part-quality
   subcategory: polymer-materials
   authors:
   - علیرضا میر محمدخانی
@@ -161906,7 +161906,7 @@ papers:
     and Post Process Monitoring
   date: 2026-10
   url: https://livrepository.liverpool.ac.uk/3204379/
-  category: defects
+  category: part-quality
   subcategory: tolerances
   authors:
   - Alfred Sidambe
@@ -161939,7 +161939,7 @@ papers:
 - title: A Systematic Review of Available Datasets in Additive Manufacturing
   date: 2024-01
   url: https://arxiv.org/abs/2401.15448
-  category: defects
+  category: part-quality
   subcategory: defects
   authors:
   - Xiao Liu
@@ -161963,7 +161963,7 @@ papers:
     Polylactic Acid: Taguchi Optimization and Mechanical Response'
   date: 2026-09
   url: https://doi.org/10.1007/s11665-026-15102-4
-  category: infill
+  category: processes
   subcategory: fdm-process
   authors:
   - Fatih Alibeyoğlu
@@ -161975,7 +161975,7 @@ papers:
     concrete
   date: 2026-09
   url: https://doi.org/10.1002/cepa.70578
-  category: infill
+  category: processes
   subcategory: polymer-materials
   authors:
   - Mohamed Sifan
@@ -162002,7 +162002,7 @@ papers:
     Infill Design, Printing Parameters, and Applications'
   date: 2026-07
   url: https://doi.org/10.61268/5ytdpf27
-  category: infill
+  category: processes
   subcategory: fdm-process
   authors:
   - Oudah
@@ -162032,7 +162032,7 @@ papers:
     in material extrusion
   date: 2026-12
   url: https://doi.org/10.15353/hi-am.v2i1.7646
-  category: toolpath
+  category: slicing
   subcategory: fdm-process
   authors:
   - Dora Strelkova
@@ -162067,7 +162067,7 @@ papers:
     A Computational Study'
   date: 2026-12
   url: https://doi.org/10.3390/a19121099
-  category: toolpath
+  category: slicing
   subcategory: fdm-process
   authors:
   - Jun Wang
@@ -162097,7 +162097,7 @@ papers:
     Scaffolds
   date: 2026-12
   url: https://doi.org/10.15353/hi-am.v2i1.7672
-  category: toolpath
+  category: slicing
   subcategory: polymer-materials
   authors:
   - Muhammad Tariq Mubashir
@@ -162131,7 +162131,7 @@ papers:
     углеродным и базальтовым армированием, изготовленных методом FDM-CFC
   date: 2026-01
   url: https://cyberleninka.ru/article/n/sravnitelnaya-otsenka-mehanicheskih-harakteristik-polimernyh-kompozitov-s-nepreryvnym-uglerodnym-i-bazaltovym-armirovaniem
-  category: strength
+  category: part-quality
   subcategory: fdm-process
   authors:
   - Абдрахманова Анна Эдуардовна
@@ -162159,7 +162159,7 @@ papers:
 - title: Advancing Sustainable Manufacturing through Multi-Material Additive Manufacturing
   date: 2025-10
   url: https://sure.sunderland.ac.uk/id/eprint/19843/
-  category: strength
+  category: part-quality
   subcategory: fdm-process
   authors:
   - Nida Naveed
@@ -162197,7 +162197,7 @@ papers:
     Composites for Fused Deposition Modelling 3D Printing Filament
   date: 2026-12
   url: https://journal.uthm.edu.my/index.php/ijie/article/view/27707
-  category: strength
+  category: part-quality
   subcategory: fdm-process
   authors:
   - Mingxiao Yang
@@ -162225,7 +162225,7 @@ papers:
 - title: Photopolymer-Based Technologies for 3D Printing and Frontal Polymerization
   date: 2025-01
   url: https://hdl.handle.net/11381/3061440
-  category: sla-dlp
+  category: processes
   subcategory: sla-dlp
   authors:
   - Alex Bonacini
@@ -162288,7 +162288,7 @@ papers:
     at cryogenic temperature
   date: 2024-06
   url: https://doi.org/10.9714/psac.2024.26.2.019
-  category: sla-dlp
+  category: processes
   subcategory: fdm-process
   authors:
   - Richard G. Pascua
@@ -162315,7 +162315,7 @@ papers:
 - title: POLYMERIC AND RESIN-BASED MATERIALS USED IN 3D-PRINTED ORTHODONTIC APPLIANCES
   date: 2026-01
   url: https://doi.org/10.5336/978-625-5439-24-6_p99
-  category: sla-dlp
+  category: processes
   subcategory: sla-dlp
   authors:
   - PERİHAN DALGALI
@@ -162362,7 +162362,7 @@ papers:
     and microgravimetric approaches.'
   date: 2025-01
   url: https://repository.vu.lt/VU:ELABAETD239013157&prefLang=en_US
-  category: sla-dlp
+  category: processes
   subcategory: polymer-materials
   authors:
   - Evelina Vaicekauskaite
@@ -162390,7 +162390,7 @@ papers:
     AND CLINICAL CONSIDERATIONS'
   date: 2026-01
   url: https://doi.org/10.5336/978-625-5439-24-6_p85
-  category: sla-dlp
+  category: processes
   subcategory: sla-dlp
   authors:
   - Şule Gökmen
@@ -162435,7 +162435,7 @@ papers:
     in a photopolymer matrix.
   date: 2026-01
   url: https://repository.vu.lt/VU:ELABAETD308155835&prefLang=en_US
-  category: sla-dlp
+  category: processes
   subcategory: polymer-materials
   authors:
   - Matas Daunys
@@ -162477,7 +162477,7 @@ papers:
     constraints for additive manufacturing
   date: 2026-12
   url: https://doi.org/10.1016/j.cma.2026.119639
-  category: topology-optimization
+  category: generative-design
   subcategory: topology-optimization
   authors:
   - Shuya Onodera
@@ -162503,7 +162503,7 @@ papers:
     MANUFACTURING
   date: 2026-12
   url: https://doi.org/10.20998/2078-7405.2026.105.01
-  category: topology-optimization
+  category: generative-design
   subcategory: polymer-materials
   authors:
   - Bálint Varga
@@ -162544,7 +162544,7 @@ papers:
     STRUCTURAL DESIGN'
   date: 2026-11
   url: https://doi.org/10.58532/nbennuretas2b2p1c2
-  category: topology-optimization
+  category: generative-design
   subcategory: polymer-materials
   authors:
   - Manjunath G. Avalappa
@@ -162580,7 +162580,7 @@ papers:
     manufacturing
   date: 2026-12
   url: https://doi.org/10.1016/j.applthermaleng.2026.134409
-  category: topology-optimization
+  category: generative-design
   subcategory: topology-optimization
   authors:
   - Yang Zhang
@@ -162592,7 +162592,7 @@ papers:
     of Spinodal Material Architectures
   date: 2026-04
   url: https://doi.org/10.1007/978-3-032-17231-0_111
-  category: topology-optimization
+  category: generative-design
   subcategory: topology-optimization
   authors:
   - Andrea Chiozzi
@@ -162604,7 +162604,7 @@ papers:
     a comprehensive review and prospective advances'
   date: 2026-06
   url: https://doi.org/10.1007/s00170-026-18547-y
-  category: topology-optimization
+  category: generative-design
   subcategory: topology-optimization
   authors:
   - Bin Ji
@@ -162616,7 +162616,7 @@ papers:
     in metallic additive manufacturing
   date: 2026-04
   url: https://doi.org/10.1007/s00158-026-04279-w
-  category: topology-optimization
+  category: generative-design
   subcategory: polymer-materials
   authors:
   - H. A. Masson
@@ -162652,7 +162652,7 @@ papers:
     Reinforced Additive Manufacturing
   date: 2026-04
   url: https://doi.org/10.4271/2026-01-0257
-  category: topology-optimization
+  category: generative-design
   subcategory: composites
   authors:
   - Erik Wotten
@@ -162682,7 +162682,7 @@ papers:
 - title: Porous and lattice structures using additive manufacturing
   date: 2026-12
   url: https://doi.org/10.1016/b978-0-443-34288-2.00001-x
-  category: lattice-design
+  category: generative-design
   subcategory: lattice-design
   authors:
   - Mehrshad Mehrpouya
@@ -162694,7 +162694,7 @@ papers:
     with Enhanced Strength
   date: 2025-11
   url: https://doi.org/10.1007/s11665-025-12849-0
-  category: lattice-design
+  category: generative-design
   subcategory: lattice-design
   authors:
   - Honghui Li
@@ -162706,7 +162706,7 @@ papers:
     Structures for Biomedical Applications
   date: 2026-11
   url: https://doi.org/10.3390/ma19234973
-  category: lattice-design
+  category: generative-design
   subcategory: post-processing
   authors:
   - Jacek Grabarczyk
@@ -162737,7 +162737,7 @@ papers:
     Study'
   date: 2026-11
   url: https://doi.org/10.1201/9781042041961
-  category: lattice-design
+  category: generative-design
   subcategory: lattice-design
   authors:
   - Mallaiah Manjaiah
@@ -162748,7 +162748,7 @@ papers:
     produced by additive manufacturing
   date: 2025-01
   url: https://hdl.handle.net/11630/14495
-  category: lattice-design
+  category: generative-design
   subcategory: fdm-process
   authors:
   - Ufuk Kızılkaya
@@ -162778,7 +162778,7 @@ papers:
     FOR BONE APPLICATIONS
   date: 2025-07
   url: https://scholarbank.nus.edu.sg/handle/10635/317026
-  category: lattice-design
+  category: generative-design
   subcategory: lattice-design
   authors:
   - TAN SENG LEONG ADRIAN
@@ -162788,7 +162788,7 @@ papers:
     de coroas odontológicas
   date: 2026-12
   url: https://doi.org/10.69849/cd04m181
-  category: calibration
+  category: processes
   subcategory: sla-dlp
   authors:
   - Pedro Paulo Rodrigues Pinheiro Filho
@@ -162820,7 +162820,7 @@ papers:
     aircraft applications
   date: 2026-12
   url: https://doi.org/10.1108/rpj-06-2026-0344
-  category: calibration
+  category: processes
   subcategory: fdm-process
   authors:
   - Abbas Radaidah
@@ -162871,7 +162871,7 @@ papers:
     Additive Manufacturing
   date: 2026-09
   url: https://doi.org/10.1115/imece-india2026-187716
-  category: calibration
+  category: processes
   subcategory: fdm-process
   authors:
   - Sunny Sarraf
@@ -162897,7 +162897,7 @@ papers:
     materials under sensor operation
   date: 2026-06
   url: https://doi.org/10.36410/jcpr.2026.27.3.585
-  category: calibration
+  category: processes
   subcategory: polymer-materials
   authors:
   - Xi Miao
@@ -162921,7 +162921,7 @@ papers:
     leaf surface humidity and CO2
   date: 2026-12
   url: https://doi.org/10.1016/j.isci.2026.118456
-  category: quality-control
+  category: part-quality
   subcategory: polymer-materials
   authors:
   - Shuting Liang
@@ -162946,7 +162946,7 @@ papers:
     embedded sensing layers for stable high-temperature operation
   date: 2026-12
   url: https://doi.org/10.1016/j.jmapro.2026.11.089
-  category: quality-control
+  category: part-quality
   subcategory: fdm-process
   authors:
   - Daosen Song
@@ -162958,7 +162958,7 @@ papers:
     conventional residential buildings in Saudi Arabia
   date: 2026-07
   url: https://repository.nottingham.ac.uk/handle/123456789/78272
-  category: quality-control
+  category: part-quality
   subcategory: quality-control
   authors:
   - Khalid Abdulrauof A Mirza
@@ -163023,7 +163023,7 @@ papers:
     Spatter in SLM
   date: 2026-02
   url: https://ijdsis.com/index.php/IJDSS/article/view/26
-  category: quality-control
+  category: part-quality
   subcategory: defects
   authors:
   - Lena Hoffmann
@@ -163051,7 +163051,7 @@ papers:
 - title: 'Fiber reinforcement in 3D printing technology: A comprehensive review'
   date: 2026-12
   url: https://doi.org/10.1051/e3sconf/202676613002
-  category: composites
+  category: materials
   subcategory: polymer-materials
   authors:
   - Suraj Maruti Shet
@@ -163080,7 +163080,7 @@ papers:
     Composites
   date: 2024-11
   url: https://doi.org/10.1115/imece2024-145625
-  category: composites
+  category: materials
   subcategory: composites
   authors:
   - Md. Zahirul Islam
@@ -163107,7 +163107,7 @@ papers:
     polymers
   date: 2026-05
   url: https://doaj.org/article/2aa9ad864ba94311b18bbc2819c1b67a
-  category: composites
+  category: materials
   subcategory: fdm-process
   authors:
   - Zhiran Zheng
@@ -163130,7 +163130,7 @@ papers:
     Manipulator
   date: 2026-09
   url: https://doi.org/10.1115/imece-india2026-189144
-  category: fleet-management
+  category: print-farm
   subcategory: fdm-process
   authors:
   - Harshavadhan E.
@@ -163163,7 +163163,7 @@ papers:
     AND LOGISTICS IN ADDITIVE MANUFACTURING OF NANOPARTICLES
   date: 2026-08
   url: https://doi.org/10.31044/1684-5781-2026-0-8-34-40
-  category: fleet-management
+  category: print-farm
   subcategory: fdm-process
   authors:
   - Yu. M. Averina
@@ -163181,7 +163181,7 @@ papers:
     of Integration Across the 3D Printing Process'
   date: 2026-05
   url: https://doi.org/10.2991/978-94-6239-687-6_22
-  category: fleet-management
+  category: print-farm
   subcategory: post-processing
   authors:
   - Yarabisa Yanuar
@@ -163207,7 +163207,7 @@ papers:
     на трехточечный изгиб от параметров 3D-печати
   date: 2026-01
   url: https://cyberleninka.ru/article/n/zavisimost-mehanicheskih-harakteristik-izdeliy-iz-peek-i-peek-cf-pri-ispytaniyah-na-trehtochechnyy-izgib-ot-parametrov-3d-pechati
-  category: post-processing
+  category: processes
   subcategory: fdm-process
   authors:
   - Колотий Александр Игоревич

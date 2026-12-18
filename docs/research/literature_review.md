@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2026-12-18  
-**Corpus:** 6,167 papers across 23 categories
+**Corpus:** 6,167 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,12 +11,12 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Processes | 3007 |
-| 2 | Materials & Filaments | 1999 |
-| 3 | Part Quality & Strength | 408 |
-| 4 | Generative Design | 365 |
-| 5 | Slicing & Toolpath | 131 |
-| 6 | Print Farms & Automation | 121 |
+| 1 | Processes | 3023 |
+| 2 | Materials & Filaments | 2007 |
+| 3 | Part Quality & Strength | 420 |
+| 4 | Generative Design | 379 |
+| 5 | Slicing & Toolpath | 134 |
+| 6 | Print Farms & Automation | 124 |
 | 7 | Printers & Firmware | 43 |
 | 8 | Applications | 23 |
 
@@ -29,18 +29,15 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Print Farm | 121 | 68 | 29 | +134% | 56% | 5.7 |
-| Strength | 3 | 2 | 1 | +100% | 67% | 0.2 |
+| Print Farm | 124 | 71 | 29 | +145% | 57% | 5.9 |
 | Printers | 43 | 19 | 10 | +90% | 44% | 1.6 |
-| Calibration | 4 | 4 | 0 | — | 100% | 0.3 |
-| Fleet Management | 3 | 3 | 0 | — | 100% | 0.2 |
-| Infill | 3 | 3 | 0 | — | 100% | 0.2 |
-| Post Processing | 1 | 1 | 0 | — | 100% | 0.1 |
-| Quality Control | 4 | 4 | 0 | — | 100% | 0.3 |
-| Sla Dlp | 6 | 3 | 2 | +50% | 50% | 0.2 |
-| Toolpath | 3 | 3 | 0 | — | 100% | 0.2 |
-| Topology Optimization | 8 | 8 | 0 | — | 100% | 0.7 |
-| Defects | 5 | 4 | 0 | — | 80% | 0.3 |
+| Slicing | 134 | 51 | 34 | +50% | 38% | 4.2 |
+| Processes | 3023 | 1085 | 921 | +18% | 36% | 90.4 |
+| Materials | 2007 | 641 | 658 | -3% | 32% | 53.4 |
+| Part Quality | 420 | 134 | 153 | -12% | 32% | 11.2 |
+| Generative Design | 379 | 92 | 129 | -29% | 24% | 7.7 |
+| Applications | 23 | 4 | 9 | -56% | 17% | 0.3 |
+| Surveys | 14 | 2 | 7 | -71% | 14% | 0.2 |
 
 ---
 
@@ -64,7 +61,7 @@
 
 ### Processes (`processes`)
 
-**Corpus size:** 3007 papers
+**Corpus size:** 3023 papers
 
 **Recent papers:**
 
@@ -76,7 +73,7 @@
 
 ### Materials & Filaments (`materials`)
 
-**Corpus size:** 1999 papers
+**Corpus size:** 2007 papers
 
 **Recent papers:**
 
@@ -88,7 +85,7 @@
 
 ### Part Quality & Strength (`part-quality`)
 
-**Corpus size:** 408 papers
+**Corpus size:** 420 papers
 
 **Recent papers:**
 
@@ -100,31 +97,31 @@
 
 ### Generative Design (`generative-design`)
 
-**Corpus size:** 365 papers
+**Corpus size:** 379 papers
 
 **Recent papers:**
 
-- [2026-11] Crashworthiness optimization of bio-inspired fish-cell lattice structures — https://doi.org/10.1007/s40430-026-07054-6
-- [2026-11] Investigation on Mechanical and Acoustic Properties of Triply Periodic Minimal Surface Metamate — https://doi.org/10.1007/s11665-026-15455-w
-- [2026-11] Topology Optimization for Improved Magnetic Core Utilization and Torque Density in Additively M — https://doi.org/10.23658/taltech.80/2026
+- [2026-12] Neural-network-based topology optimization with morphological manufacturability constraints for — https://doi.org/10.1016/j.cma.2026.119639
+- [2026-12] STRESS-CONSTRAINED TOPOLOGY OPTIMIZATION AND FUNCTIONAL INFILLS FOR ADDITIVE MANUFACTURING — https://doi.org/10.20998/2078-7405.2026.105.01
+- [2026-12] Electric machine cooling— A review of topology optimization and additive manufacturing — https://doi.org/10.1016/j.applthermaleng.2026.134409
 
 ---
 
 ### Slicing & Toolpath (`slicing`)
 
-**Corpus size:** 131 papers
+**Corpus size:** 134 papers
 
 **Recent papers:**
 
-- [2026-11] CuEVM: Scaling Smart Contract Execution on GPUs — https://arxiv.org/abs/2611.14916
-- [2026-11] A RISC-V Simulator for the Tenstorrent Tensix Architecture — https://arxiv.org/abs/2611.04740
-- [2026-11] ArcadeDB in Python: An In-Process Multi-Model Database — https://arxiv.org/abs/2611.07971
+- [2026-12] Enhancing tensile performance with discrete bead width and height woven toolpaths in material e — https://doi.org/10.15353/hi-am.v2i1.7646
+- [2026-12] Multi-Source Geodesic Surface Contours and Toolpaths for Curved-Layer FDM: A Computational Stud — https://doi.org/10.3390/a19121099
+- [2026-12] Radial Interlocking Infill Strategies for Large-Scale 3D Printed Cylindrical Scaffolds — https://doi.org/10.15353/hi-am.v2i1.7672
 
 ---
 
 ### Print Farms & Automation (`print-farm`)
 
-**Corpus size:** 121 papers
+**Corpus size:** 124 papers
 
 **Recent papers:**
 
@@ -167,171 +164,6 @@
 - [2026-02] Additive Manufacturing as an Enabler of Lean Construction: A Systematic Literature Review — https://doi.org/10.3390/buildings16040880
 - [2025-12] The digital transition of collaborative consumption: toward sharing Economy 4.0 — https://doi.org/10.1108/mip-06-2024-0435
 - [2025-11] Artificial Intelligence in Additive Manufacturing: A Systematic Review Across the Digital-to-Ph — https://doi.org/10.1007/978-3-032-09700-2_21
-
----
-
-### Topology Optimization (`topology-optimization`)
-
-**Corpus size:** 8 papers
-
-**Recent papers:**
-
-- [2026-12] Neural-network-based topology optimization with morphological manufacturability constraints for — https://doi.org/10.1016/j.cma.2026.119639
-- [2026-12] STRESS-CONSTRAINED TOPOLOGY OPTIMIZATION AND FUNCTIONAL INFILLS FOR ADDITIVE MANUFACTURING — https://doi.org/10.20998/2078-7405.2026.105.01
-- [2026-12] Electric machine cooling— A review of topology optimization and additive manufacturing — https://doi.org/10.1016/j.applthermaleng.2026.134409
-
----
-
-### SLA & DLP (`sla-dlp`)
-
-**Corpus size:** 6 papers
-
-**Recent papers:**
-
-- [2026-01] POLYMERIC AND RESIN-BASED MATERIALS USED IN 3D-PRINTED ORTHODONTIC APPLIANCES — https://doi.org/10.5336/978-625-5439-24-6_p99
-- [2026-01] DENTAL BIOMATERIALS FOR 3D PRINTING IN ORTHODONTICS: PROPERTIES, BIOCOMPATIBILITY AND CLINICAL  — https://doi.org/10.5336/978-625-5439-24-6_p85
-- [2026-01] Development and investigation of a caffeine sensitive molecular imprints in a photopolymer matr — https://repository.vu.lt/VU:ELABAETD308155835&prefLang=en_US
-
----
-
-### Lattice & Cellular (`lattice-design`)
-
-**Corpus size:** 6 papers
-
-**Recent papers:**
-
-- [2026-12] Porous and lattice structures using additive manufacturing — https://doi.org/10.1016/b978-0-443-34288-2.00001-x
-- [2026-11] Multi-Stage Surface Engineering of Additively Manufactured Ti6Al4V Lattice Structures for Biome — https://doi.org/10.3390/ma19234973
-- [2026-11] Impact Response of Ti-6Al-4V Lattice Structures: An Additive Manufacturing Study — https://doi.org/10.1201/9781042041961
-
----
-
-### Polymers & Filaments (`polymer-materials`)
-
-**Corpus size:** 5 papers
-
-**Recent papers:**
-
-- [2026-12] Standardization and preliminary technological validation of recycled PLA, ABS and HDPE filament — https://doi.org/10.35429/jtip.2025.10.20.4.1.6
-- [2026-12] Printed PLA, ABS and PET-G CF Samples Under Mechanical Tests After Climatic and Thermal Ageing — https://doi.org/10.3390/ma19245281
-- [2025-02] 3D프린팅 금형을 이용한 알루미늄 판재 성형 공정과 마찰 변형 연구 — https://doi.org/10.9725/kts.2025.41.1.38
-
----
-
-### Defects & Detection (`defects`)
-
-**Corpus size:** 5 papers
-
-**Recent papers:**
-
-- [2026-10] Defect Characterisation in Additive Manufacturing of Pure Tungsten - In Process and Post Proces — https://livrepository.liverpool.ac.uk/3204379/
-- [2026-09] Full-Scale Deep Learning-Based Additive Manufacturing Defect Detection Framework — https://doi.org/10.1115/qnde2026-191421
-- [2026-09] Standardizing the Frontier: A Comprehensive Benchmark Dataset for Reliable AI-Based Defect Dete — https://doi.org/10.1115/qnde2026-191411
-
----
-
-### Calibration (`calibration`)
-
-**Corpus size:** 4 papers
-
-**Recent papers:**
-
-- [2026-12] Manual operacional para calibração de resinas e fatiamento na impressão 3D de coroas odontológi — https://doi.org/10.69849/cd04m181
-- [2026-12] Experimental evaluation of 3D-printed materials suitable for remote-controlled aircraft applica — https://doi.org/10.1108/rpj-06-2026-0344
-- [2026-09] Design and Development of a Three-Axis Fused Deposition System for Clay-Based Additive Manufact — https://doi.org/10.1115/imece-india2026-187716
-
----
-
-### Quality Control (`quality-control`)
-
-**Corpus size:** 4 papers
-
-**Recent papers:**
-
-- [2026-12] 3D-printed liquid metal flexible electronic leaf for in-situ monitoring of leaf surface humidit — https://doi.org/10.1016/j.isci.2026.118456
-- [2026-12] 3D-printed Pt/LTCC co-sintered resistance temperature detector with in situ embedded sensing la — https://doi.org/10.1016/j.jmapro.2026.11.089
-- [2026-07] Evaluating and improving thermal and energy performance of 3D-printed and conventional resident — https://repository.nottingham.ac.uk/handle/123456789/78272
-
----
-
-### Infill Patterns (`infill`)
-
-**Corpus size:** 3 papers
-
-**Recent papers:**
-
-- [2026-09] Hybrid Gyroid–Honeycomb Infill Architectures for Fused Deposition Modeling-Printed Polylactic A — https://doi.org/10.1007/s11665-026-15102-4
-- [2026-09] Axial compression response built‐up cold form sections infilled with rubberised concrete — https://doi.org/10.1002/cepa.70578
-- [2026-07] A Comprehensive Review of 3D-Printed Shape Memory Polymers: Influence of Infill Design, Printin — https://doi.org/10.61268/5ytdpf27
-
----
-
-### Toolpath Optimization (`toolpath`)
-
-**Corpus size:** 3 papers
-
-**Recent papers:**
-
-- [2026-12] Enhancing tensile performance with discrete bead width and height woven toolpaths in material e — https://doi.org/10.15353/hi-am.v2i1.7646
-- [2026-12] Multi-Source Geodesic Surface Contours and Toolpaths for Curved-Layer FDM: A Computational Stud — https://doi.org/10.3390/a19121099
-- [2026-12] Radial Interlocking Infill Strategies for Large-Scale 3D Printed Cylindrical Scaffolds — https://doi.org/10.15353/hi-am.v2i1.7672
-
----
-
-### Strength & Adhesion (`strength`)
-
-**Corpus size:** 3 papers
-
-**Recent papers:**
-
-- [2026-12] Influence of Biomass-Derived Carbon Loading in Poly (Butylene Succinate) Composites for Fused D — https://journal.uthm.edu.my/index.php/ijie/article/view/27707
-- [2026-01] Сравнительная оценка механических характеристик полимерных композитов с непрерывным углеродным  — https://cyberleninka.ru/article/n/sravnitelnaya-otsenka-mehanicheskih-harakteristik-polimernyh-kompozitov-s-nepreryvnym-uglerodnym-i-bazaltovym-armirovaniem
-- [2025-10] Advancing Sustainable Manufacturing through Multi-Material Additive Manufacturing — https://sure.sunderland.ac.uk/id/eprint/19843/
-
----
-
-### Composites & Filled (`composites`)
-
-**Corpus size:** 3 papers
-
-**Recent papers:**
-
-- [2026-12] Fiber reinforcement in 3D printing technology: A comprehensive review — https://doi.org/10.1051/e3sconf/202676613002
-- [2026-05] Research progress on 3D printed continuous carbon fiber reinforced thermoplastic polymers — https://doaj.org/article/2aa9ad864ba94311b18bbc2819c1b67a
-- [2024-11] Void Analysis of Continuous Carbon Fiber Reinforced 3D Printed Thermoset Composites — https://doi.org/10.1115/imece2024-145625
-
----
-
-### Fleet Management (`fleet-management`)
-
-**Corpus size:** 3 papers
-
-**Recent papers:**
-
-- [2026-09] Automating Post-Print Operations in Additive Manufacturing Using a Robotic Manipulator — https://doi.org/10.1115/imece-india2026-189144
-- [2026-08] DEVELOPMENT OF A SOFTWARE PACKAGE FOR OPTIMIZATION OF EQUIPMENT SELECTION AND LOGISTICS IN ADDI — https://doi.org/10.31044/1684-5781-2026-0-8-34-40
-- [2026-05] Artificial Intelligence Capabilities in Additive Manufacturing: A Review of Integration Across  — https://doi.org/10.2991/978-94-6239-687-6_22
-
----
-
-### FDM/FFF Process (`fdm-process`)
-
-**Corpus size:** 2 papers
-
-**Recent papers:**
-
-- [2026-09] Geometry-aware multi-output learning for interpretable fused deposition modeling configuration — https://doi.org/10.1007/s40964-026-01961-9
-- [2025-11] Influence of Fused Deposition Modeling Parameters on the Process Intensification of Functional  — https://doi.org/10.1007/978-3-031-91953-4_45
-
----
-
-### Post-Processing (`post-processing`)
-
-**Corpus size:** 1 papers
-
-**Recent papers:**
-
-- [2026-01] Зависимость механических характеристик изделий из PEEK и PEEK CF при испытаниях на трехточечный — https://cyberleninka.ru/article/n/zavisimost-mehanicheskih-harakteristik-izdeliy-iz-peek-i-peek-cf-pri-ispytaniyah-na-trehtochechnyy-izgib-ot-parametrov-3d-pechati
 
 ---
 

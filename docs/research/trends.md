@@ -21,18 +21,18 @@
 |------|--------|-------|--------------|
 | `applications/fdm-process` | 1 | 1 | 100% |
 | `part-quality/supports` | 1 | 1 | 100% |
-| `part-quality/fdm-process` | 2 | 2 | 100% |
 | `part-quality/topology-optimization` | 1 | 1 | 100% |
 | `processes/dfam` | 1 | 1 | 100% |
 | `applications/dfam` | 1 | 1 | 100% |
-| `print-farm/fdm-process` | 2 | 2 | 100% |
-| `defects/tolerances` | 2 | 2 | 100% |
-| `defects/polymer-materials` | 1 | 1 | 100% |
-| `infill/fdm-process` | 2 | 2 | 100% |
-| `infill/polymer-materials` | 1 | 1 | 100% |
-| `toolpath/fdm-process` | 2 | 2 | 100% |
-| `toolpath/polymer-materials` | 1 | 1 | 100% |
-| `topology-optimization/topology-optimization` | 4 | 4 | 100% |
-| `topology-optimization/polymer-materials` | 3 | 3 | 100% |
+| `print-farm/fdm-process` | 4 | 4 | 100% |
+| `part-quality/polymer-materials` | 2 | 2 | 100% |
+| `slicing/fdm-process` | 2 | 2 | 100% |
+| `slicing/polymer-materials` | 1 | 1 | 100% |
+| `generative-design/polymer-materials` | 3 | 3 | 100% |
+| `generative-design/composites` | 1 | 1 | 100% |
+| `generative-design/post-processing` | 1 | 1 | 100% |
+| `part-quality/quality-control` | 1 | 1 | 100% |
+| `print-farm/post-processing` | 1 | 1 | 100% |
+| `print-farm/fleet-management` | 28 | 30 | 93% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.

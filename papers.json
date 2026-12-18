@@ -325,7 +325,7 @@
   "title": "Standardization and preliminary technological validation of recycled PLA, ABS and HDPE filaments for fused deposition modeling",
   "date": "2026-12",
   "url": "https://doi.org/10.35429/jtip.2025.10.20.4.1.6",
-  "category": "polymer-materials",
+  "category": "materials",
   "subcategory": "fdm-process",
   "authors": [
    "Yara Eleani Cotardo-Velázquez",
@@ -339,7 +339,7 @@
   "title": "Printed PLA, ABS and PET-G CF Samples Under Mechanical Tests After Climatic and Thermal Ageing",
   "date": "2026-12",
   "url": "https://doi.org/10.3390/ma19245281",
-  "category": "polymer-materials",
+  "category": "materials",
   "subcategory": "fdm-process",
   "authors": [
    "Mirosława Prochoń",
@@ -352,7 +352,7 @@
   "title": "Enhancing tensile performance with discrete bead width and height woven toolpaths in material extrusion",
   "date": "2026-12",
   "url": "https://doi.org/10.15353/hi-am.v2i1.7646",
-  "category": "toolpath",
+  "category": "slicing",
   "subcategory": "fdm-process",
   "authors": [
    "Dora Strelkova",
@@ -366,7 +366,7 @@
   "title": "Multi-Source Geodesic Surface Contours and Toolpaths for Curved-Layer FDM: A Computational Study",
   "date": "2026-12",
   "url": "https://doi.org/10.3390/a19121099",
-  "category": "toolpath",
+  "category": "slicing",
   "subcategory": "fdm-process",
   "authors": [
    "Jun Wang",
@@ -380,7 +380,7 @@
   "title": "Radial Interlocking Infill Strategies for Large-Scale 3D Printed Cylindrical Scaffolds",
   "date": "2026-12",
   "url": "https://doi.org/10.15353/hi-am.v2i1.7672",
-  "category": "toolpath",
+  "category": "slicing",
   "subcategory": "polymer-materials",
   "authors": [
    "Muhammad Tariq Mubashir",
@@ -394,7 +394,7 @@
   "title": "Influence of Biomass-Derived Carbon Loading in Poly (Butylene Succinate) Composites for Fused Deposition Modelling 3D Printing Filament",
   "date": "2026-12",
   "url": "https://journal.uthm.edu.my/index.php/ijie/article/view/27707",
-  "category": "strength",
+  "category": "part-quality",
   "subcategory": "fdm-process",
   "authors": [
    "Mingxiao Yang",
@@ -408,7 +408,7 @@
   "title": "Neural-network-based topology optimization with morphological manufacturability constraints for additive manufacturing",
   "date": "2026-12",
   "url": "https://doi.org/10.1016/j.cma.2026.119639",
-  "category": "topology-optimization",
+  "category": "generative-design",
   "subcategory": "topology-optimization",
   "authors": [
    "Shuya Onodera",
@@ -421,7 +421,7 @@
   "title": "STRESS-CONSTRAINED TOPOLOGY OPTIMIZATION AND FUNCTIONAL INFILLS FOR ADDITIVE MANUFACTURING",
   "date": "2026-12",
   "url": "https://doi.org/10.20998/2078-7405.2026.105.01",
-  "category": "topology-optimization",
+  "category": "generative-design",
   "subcategory": "polymer-materials",
   "authors": [
    "Bálint Varga"
@@ -433,7 +433,7 @@
   "title": "Electric machine cooling— A review of topology optimization and additive manufacturing",
   "date": "2026-12",
   "url": "https://doi.org/10.1016/j.applthermaleng.2026.134409",
-  "category": "topology-optimization",
+  "category": "generative-design",
   "subcategory": "topology-optimization",
   "authors": [
    "Yang Zhang",
@@ -447,7 +447,7 @@
   "title": "Porous and lattice structures using additive manufacturing",
   "date": "2026-12",
   "url": "https://doi.org/10.1016/b978-0-443-34288-2.00001-x",
-  "category": "lattice-design",
+  "category": "generative-design",
   "subcategory": "lattice-design",
   "authors": [
    "Mehrshad Mehrpouya",
@@ -461,7 +461,7 @@
   "title": "Manual operacional para calibração de resinas e fatiamento na impressão 3D de coroas odontológicas",
   "date": "2026-12",
   "url": "https://doi.org/10.69849/cd04m181",
-  "category": "calibration",
+  "category": "processes",
   "subcategory": "sla-dlp",
   "authors": [
    "Pedro Paulo Rodrigues Pinheiro Filho",
@@ -475,7 +475,7 @@
   "title": "Experimental evaluation of 3D-printed materials suitable for remote-controlled aircraft applications",
   "date": "2026-12",
   "url": "https://doi.org/10.1108/rpj-06-2026-0344",
-  "category": "calibration",
+  "category": "processes",
   "subcategory": "fdm-process",
   "authors": [
    "Abbas Radaidah",
@@ -489,7 +489,7 @@
   "title": "3D-printed liquid metal flexible electronic leaf for in-situ monitoring of leaf surface humidity and CO2",
   "date": "2026-12",
   "url": "https://doi.org/10.1016/j.isci.2026.118456",
-  "category": "quality-control",
+  "category": "part-quality",
   "subcategory": "polymer-materials",
   "authors": [
    "Shuting Liang",
@@ -503,7 +503,7 @@
   "title": "3D-printed Pt/LTCC co-sintered resistance temperature detector with in situ embedded sensing layers for stable high-temperature operation",
   "date": "2026-12",
   "url": "https://doi.org/10.1016/j.jmapro.2026.11.089",
-  "category": "quality-control",
+  "category": "part-quality",
   "subcategory": "fdm-process",
   "authors": [
    "Daosen Song",
@@ -517,7 +517,7 @@
   "title": "Fiber reinforcement in 3D printing technology: A comprehensive review",
   "date": "2026-12",
   "url": "https://doi.org/10.1051/e3sconf/202676613002",
-  "category": "composites",
+  "category": "materials",
   "subcategory": "polymer-materials",
   "authors": [
    "Suraj Maruti Shet",
@@ -4714,7 +4714,7 @@
   "title": "DESIGN FOR ADDITIVE MANUFACTURING (DFAM): TOPOLOGY OPTIMIZATION AND LIGHTWEIGHT STRUCTURAL DESIGN",
   "date": "2026-11",
   "url": "https://doi.org/10.58532/nbennuretas2b2p1c2",
-  "category": "topology-optimization",
+  "category": "generative-design",
   "subcategory": "polymer-materials",
   "authors": [
    "Manjunath G. Avalappa",
@@ -4728,7 +4728,7 @@
   "title": "Multi-Stage Surface Engineering of Additively Manufactured Ti6Al4V Lattice Structures for Biomedical Applications",
   "date": "2026-11",
   "url": "https://doi.org/10.3390/ma19234973",
-  "category": "lattice-design",
+  "category": "generative-design",
   "subcategory": "post-processing",
   "authors": [
    "Jacek Grabarczyk",
@@ -4742,7 +4742,7 @@
   "title": "Impact Response of Ti-6Al-4V Lattice Structures: An Additive Manufacturing Study",
   "date": "2026-11",
   "url": "https://doi.org/10.1201/9781042041961",
-  "category": "lattice-design",
+  "category": "generative-design",
   "subcategory": "lattice-design",
   "authors": [
    "Mallaiah Manjaiah",
@@ -9184,7 +9184,7 @@
   "title": "Defect Characterisation in Additive Manufacturing of Pure Tungsten - In Process and Post Process Monitoring",
   "date": "2026-10",
   "url": "https://livrepository.liverpool.ac.uk/3204379/",
-  "category": "defects",
+  "category": "part-quality",
   "subcategory": "tolerances",
   "authors": [
    "Alfred Sidambe",
@@ -10713,7 +10713,7 @@
   "title": "Geometry-aware multi-output learning for interpretable fused deposition modeling configuration",
   "date": "2026-09",
   "url": "https://doi.org/10.1007/s40964-026-01961-9",
-  "category": "fdm-process",
+  "category": "processes",
   "subcategory": "fdm-process",
   "authors": [
    "Hoa-Cuc. Nguyen",
@@ -10727,7 +10727,7 @@
   "title": "Full-Scale Deep Learning-Based Additive Manufacturing Defect Detection Framework",
   "date": "2026-09",
   "url": "https://doi.org/10.1115/qnde2026-191421",
-  "category": "defects",
+  "category": "part-quality",
   "subcategory": "tolerances",
   "authors": [
    "Jinman Zhang",
@@ -10741,7 +10741,7 @@
   "title": "Standardizing the Frontier: A Comprehensive Benchmark Dataset for Reliable AI-Based Defect Detection in Additive Manufacturing",
   "date": "2026-09",
   "url": "https://doi.org/10.1115/qnde2026-191411",
-  "category": "defects",
+  "category": "part-quality",
   "subcategory": "defects",
   "authors": [
    "Jingting Jiang",
@@ -10755,7 +10755,7 @@
   "title": "Hybrid Gyroid–Honeycomb Infill Architectures for Fused Deposition Modeling-Printed Polylactic Acid: Taguchi Optimization and Mechanical Response",
   "date": "2026-09",
   "url": "https://doi.org/10.1007/s11665-026-15102-4",
-  "category": "infill",
+  "category": "processes",
   "subcategory": "fdm-process",
   "authors": [
    "Fatih Alibeyoğlu",
@@ -10769,7 +10769,7 @@
   "title": "Axial compression response built‐up cold form sections infilled with rubberised concrete",
   "date": "2026-09",
   "url": "https://doi.org/10.1002/cepa.70578",
-  "category": "infill",
+  "category": "processes",
   "subcategory": "polymer-materials",
   "authors": [
    "Mohamed Sifan",
@@ -10783,7 +10783,7 @@
   "title": "Design and Development of a Three-Axis Fused Deposition System for Clay-Based Additive Manufacturing",
   "date": "2026-09",
   "url": "https://doi.org/10.1115/imece-india2026-187716",
-  "category": "calibration",
+  "category": "processes",
   "subcategory": "fdm-process",
   "authors": [
    "Sunny Sarraf",
@@ -10797,7 +10797,7 @@
   "title": "Automating Post-Print Operations in Additive Manufacturing Using a Robotic Manipulator",
   "date": "2026-09",
   "url": "https://doi.org/10.1115/imece-india2026-189144",
-  "category": "fleet-management",
+  "category": "print-farm",
   "subcategory": "fdm-process",
   "authors": [
    "Harshavadhan E.",
@@ -12241,7 +12241,7 @@
   "title": "DEVELOPMENT OF A SOFTWARE PACKAGE FOR OPTIMIZATION OF EQUIPMENT SELECTION AND LOGISTICS IN ADDITIVE MANUFACTURING OF NANOPARTICLES",
   "date": "2026-08",
   "url": "https://doi.org/10.31044/1684-5781-2026-0-8-34-40",
-  "category": "fleet-management",
+  "category": "print-farm",
   "subcategory": "fdm-process",
   "authors": [
    "Yu. M. Averina",
@@ -14228,7 +14228,7 @@
   "title": "A Comprehensive Review of 3D-Printed Shape Memory Polymers: Influence of Infill Design, Printing Parameters, and Applications",
   "date": "2026-07",
   "url": "https://doi.org/10.61268/5ytdpf27",
-  "category": "infill",
+  "category": "processes",
   "subcategory": "fdm-process",
   "authors": [
    "Oudah"
@@ -14240,7 +14240,7 @@
   "title": "Evaluating and improving thermal and energy performance of 3D-printed and conventional residential buildings in Saudi Arabia",
   "date": "2026-07",
   "url": "https://repository.nottingham.ac.uk/handle/123456789/78272",
-  "category": "quality-control",
+  "category": "part-quality",
   "subcategory": "quality-control",
   "authors": [
    "Khalid Abdulrauof A Mirza"
@@ -16572,7 +16572,7 @@
   "title": "Identification of Crack Defect in Additively Manufactured Steel Plates Using Modal Analysis",
   "date": "2026-06",
   "url": "https://doi.org/10.22034/jtae.2026.10.2.1",
-  "category": "defects",
+  "category": "part-quality",
   "subcategory": "polymer-materials",
   "authors": [
    "علیرضا میر محمدخانی",
@@ -16586,7 +16586,7 @@
   "title": "Topology optimization methods and applications in metal additive manufacturing: a comprehensive review and prospective advances",
   "date": "2026-06",
   "url": "https://doi.org/10.1007/s00170-026-18547-y",
-  "category": "topology-optimization",
+  "category": "generative-design",
   "subcategory": "topology-optimization",
   "authors": [
    "Bin Ji",
@@ -16600,7 +16600,7 @@
   "title": "Exploration of the electrical properties and sensing mechanism of new energy materials under sensor operation",
   "date": "2026-06",
   "url": "https://doi.org/10.36410/jcpr.2026.27.3.585",
-  "category": "calibration",
+  "category": "processes",
   "subcategory": "polymer-materials",
   "authors": [
    "Xi Miao"
@@ -18232,7 +18232,7 @@
   "title": "Research progress on 3D printed continuous carbon fiber reinforced thermoplastic polymers",
   "date": "2026-05",
   "url": "https://doaj.org/article/2aa9ad864ba94311b18bbc2819c1b67a",
-  "category": "composites",
+  "category": "materials",
   "subcategory": "fdm-process",
   "authors": [
    "Zhiran Zheng",
@@ -18246,7 +18246,7 @@
   "title": "Artificial Intelligence Capabilities in Additive Manufacturing: A Review of Integration Across the 3D Printing Process",
   "date": "2026-05",
   "url": "https://doi.org/10.2991/978-94-6239-687-6_22",
-  "category": "fleet-management",
+  "category": "print-farm",
   "subcategory": "post-processing",
   "authors": [
    "Yarabisa Yanuar"
@@ -19909,7 +19909,7 @@
   "title": "A Multimaterial Topology Optimization Approach for Large-Scale Additive Manufacturing of Spinodal Material Architectures",
   "date": "2026-04",
   "url": "https://doi.org/10.1007/978-3-032-17231-0_111",
-  "category": "topology-optimization",
+  "category": "generative-design",
   "subcategory": "topology-optimization",
   "authors": [
    "Andrea Chiozzi",
@@ -19923,7 +19923,7 @@
   "title": "Robust topology optimization accounting for uncertain micro-structural changes in metallic additive manufacturing",
   "date": "2026-04",
   "url": "https://doi.org/10.1007/s00158-026-04279-w",
-  "category": "topology-optimization",
+  "category": "generative-design",
   "subcategory": "polymer-materials",
   "authors": [
    "H. A. Masson",
@@ -19937,7 +19937,7 @@
   "title": "Multi-Objective Topology Optimization for Cost and Time Minimization in Fiber Reinforced Additive Manufacturing",
   "date": "2026-04",
   "url": "https://doi.org/10.4271/2026-01-0257",
-  "category": "topology-optimization",
+  "category": "generative-design",
   "subcategory": "composites",
   "authors": [
    "Erik Wotten",
@@ -22970,7 +22970,7 @@
   "title": "High-Speed Visual Monitoring and ResNet-50 Anomaly Warning for Melt Pool Spatter in SLM",
   "date": "2026-02",
   "url": "https://ijdsis.com/index.php/IJDSS/article/view/26",
-  "category": "quality-control",
+  "category": "part-quality",
   "subcategory": "defects",
   "authors": [
    "Lena Hoffmann",
@@ -26828,7 +26828,7 @@
   "title": "Сравнительная оценка механических характеристик полимерных композитов с непрерывным углеродным и базальтовым армированием, изготовленных методом FDM-CFC",
   "date": "2026-01",
   "url": "https://cyberleninka.ru/article/n/sravnitelnaya-otsenka-mehanicheskih-harakteristik-polimernyh-kompozitov-s-nepreryvnym-uglerodnym-i-bazaltovym-armirovaniem",
-  "category": "strength",
+  "category": "part-quality",
   "subcategory": "fdm-process",
   "authors": [
    "Абдрахманова Анна Эдуардовна",
@@ -26842,7 +26842,7 @@
   "title": "POLYMERIC AND RESIN-BASED MATERIALS USED IN 3D-PRINTED ORTHODONTIC APPLIANCES",
   "date": "2026-01",
   "url": "https://doi.org/10.5336/978-625-5439-24-6_p99",
-  "category": "sla-dlp",
+  "category": "processes",
   "subcategory": "sla-dlp",
   "authors": [
    "PERİHAN DALGALI"
@@ -26854,7 +26854,7 @@
   "title": "DENTAL BIOMATERIALS FOR 3D PRINTING IN ORTHODONTICS: PROPERTIES, BIOCOMPATIBILITY AND CLINICAL CONSIDERATIONS",
   "date": "2026-01",
   "url": "https://doi.org/10.5336/978-625-5439-24-6_p85",
-  "category": "sla-dlp",
+  "category": "processes",
   "subcategory": "sla-dlp",
   "authors": [
    "Şule Gökmen"
@@ -26866,7 +26866,7 @@
   "title": "Development and investigation of a caffeine sensitive molecular imprints in a photopolymer matrix.",
   "date": "2026-01",
   "url": "https://repository.vu.lt/VU:ELABAETD308155835&prefLang=en_US",
-  "category": "sla-dlp",
+  "category": "processes",
   "subcategory": "polymer-materials",
   "authors": [
    "Matas Daunys"
@@ -26878,7 +26878,7 @@
   "title": "Зависимость механических характеристик изделий из PEEK и PEEK CF при испытаниях на трехточечный изгиб от параметров 3D-печати",
   "date": "2026-01",
   "url": "https://cyberleninka.ru/article/n/zavisimost-mehanicheskih-harakteristik-izdeliy-iz-peek-i-peek-cf-pri-ispytaniyah-na-trehtochechnyy-izgib-ot-parametrov-3d-pechati",
-  "category": "post-processing",
+  "category": "processes",
   "subcategory": "fdm-process",
   "authors": [
    "Колотий Александр Игоревич",
@@ -31403,7 +31403,7 @@
   "title": "Influence of Fused Deposition Modeling Parameters on the Process Intensification of Functional Products Manufacturing",
   "date": "2025-11",
   "url": "https://doi.org/10.1007/978-3-031-91953-4_45",
-  "category": "fdm-process",
+  "category": "processes",
   "subcategory": "fdm-process",
   "authors": [
    "Larysa Tumarchenko",
@@ -31417,7 +31417,7 @@
   "title": "Additive-Manufactured Hierarchical Fractal Menger Sponge Lattice Structures with Enhanced Strength",
   "date": "2025-11",
   "url": "https://doi.org/10.1007/s11665-025-12849-0",
-  "category": "lattice-design",
+  "category": "generative-design",
   "subcategory": "lattice-design",
   "authors": [
    "Honghui Li",
@@ -33502,7 +33502,7 @@
   "title": "Advancing Sustainable Manufacturing through Multi-Material Additive Manufacturing",
   "date": "2025-10",
   "url": "https://sure.sunderland.ac.uk/id/eprint/19843/",
-  "category": "strength",
+  "category": "part-quality",
   "subcategory": "fdm-process",
   "authors": [
    "Nida Naveed"
@@ -39127,7 +39127,7 @@
   "title": "DESIGN AND MODELLING OF ADDITIVELY MANUFACTURED NATURE-INSPIRED LATTICE STRUCTURES FOR BONE APPLICATIONS",
   "date": "2025-07",
   "url": "https://scholarbank.nus.edu.sg/handle/10635/317026",
-  "category": "lattice-design",
+  "category": "generative-design",
   "subcategory": "lattice-design",
   "authors": [
    "TAN SENG LEONG ADRIAN"
@@ -48930,7 +48930,7 @@
   "title": "3D프린팅 금형을 이용한 알루미늄 판재 성형 공정과 마찰 변형 연구",
   "date": "2025-02",
   "url": "https://doi.org/10.9725/kts.2025.41.1.38",
-  "category": "polymer-materials",
+  "category": "materials",
   "subcategory": "fdm-process",
   "authors": [
    "Kyoungtae Kim",
@@ -53589,7 +53589,7 @@
   "title": "Interactive Packaging with an Egyptian Identity Based on 3D Printing is a Promising Future for the Packaging Industry",
   "date": "2025-01",
   "url": "https://doi.org/10.21608/jdsaa.2024.315434.1427",
-  "category": "polymer-materials",
+  "category": "materials",
   "subcategory": "polymer-materials",
   "authors": [
    "Hager Fahmy",
@@ -53602,7 +53602,7 @@
   "title": "Photopolymer-Based Technologies for 3D Printing and Frontal Polymerization",
   "date": "2025-01",
   "url": "https://hdl.handle.net/11381/3061440",
-  "category": "sla-dlp",
+  "category": "processes",
   "subcategory": "sla-dlp",
   "authors": [
    "Alex Bonacini"
@@ -53614,7 +53614,7 @@
   "title": "Testing of 3d printing plastics for biosensor technology: electrochemical and microgravimetric approaches.",
   "date": "2025-01",
   "url": "https://repository.vu.lt/VU:ELABAETD239013157&prefLang=en_US",
-  "category": "sla-dlp",
+  "category": "processes",
   "subcategory": "polymer-materials",
   "authors": [
    "Evelina Vaicekauskaite"
@@ -53626,7 +53626,7 @@
   "title": "Investigation of vibration damping behavior of polymer lattice structures produced by additive manufacturing",
   "date": "2025-01",
   "url": "https://hdl.handle.net/11630/14495",
-  "category": "lattice-design",
+  "category": "generative-design",
   "subcategory": "fdm-process",
   "authors": [
    "Ufuk Kızılkaya"
@@ -57682,7 +57682,7 @@
   "title": "Void Analysis of Continuous Carbon Fiber Reinforced 3D Printed Thermoset Composites",
   "date": "2024-11",
   "url": "https://doi.org/10.1115/imece2024-145625",
-  "category": "composites",
+  "category": "materials",
   "subcategory": "composites",
   "authors": [
    "Md. Zahirul Islam",
@@ -67332,7 +67332,7 @@
   "title": "Evaluation of mechanical properties of polylactic acid and photopolymer resin processed by 3D printer fused deposition modeling and digital light processing at cryogenic temperature",
   "date": "2024-06",
   "url": "https://doi.org/10.9714/psac.2024.26.2.019",
-  "category": "sla-dlp",
+  "category": "processes",
   "subcategory": "fdm-process",
   "authors": [
    "Richard G. Pascua",
@@ -74119,7 +74119,7 @@
   "title": "Study of the processing speed and temperature influence on 3D printing by extrusion of polymers pellets",
   "date": "2024-02",
   "url": "https://repositorio.ufscar.br/handle/20.500.14289/19916",
-  "category": "polymer-materials",
+  "category": "materials",
   "subcategory": "fdm-process",
   "authors": [
    "Gabriel Consoni Zutin"
@@ -78494,7 +78494,7 @@
   "title": "A Systematic Review of Available Datasets in Additive Manufacturing",
   "date": "2024-01",
   "url": "https://arxiv.org/abs/2401.15448",
-  "category": "defects",
+  "category": "part-quality",
   "subcategory": "defects",
   "authors": [
    "Xiao Liu",

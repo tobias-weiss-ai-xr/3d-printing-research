@@ -22,268 +22,91 @@
    }
   },
   {
-   "id": "calibration",
-   "name": "calibration",
-   "count": 4,
-   "trajectory": {
-    "2026": 4
-   },
-   "momentum": {
-    "id": "calibration",
-    "name": "Calibration",
-    "total": 4,
-    "recent": 4,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 1.0,
-    "papers_per_month": 0.3,
-    "score": 100.0
-   }
-  },
-  {
-   "id": "composites",
-   "name": "composites",
-   "count": 3,
-   "trajectory": {
-    "2024": 1,
-    "2026": 2
-   },
-   "momentum": {
-    "id": "composites",
-    "name": "Composites",
-    "total": 3,
-    "recent": 2,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 0.667,
-    "papers_per_month": 0.2,
-    "score": 66.7
-   }
-  },
-  {
-   "id": "defects",
-   "name": "defects",
-   "count": 5,
-   "trajectory": {
-    "2024": 1,
-    "2026": 4
-   },
-   "momentum": {
-    "id": "defects",
-    "name": "Defects",
-    "total": 5,
-    "recent": 4,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 0.8,
-    "papers_per_month": 0.3,
-    "score": 80.0
-   }
-  },
-  {
-   "id": "fdm-process",
-   "name": "fdm-process",
-   "count": 2,
-   "trajectory": {
-    "2025": 1,
-    "2026": 1
-   },
-   "momentum": {
-    "id": "fdm-process",
-    "name": "Fdm Process",
-    "total": 2,
-    "recent": 1,
-    "prior": 1,
-    "growth_pct": 0.0,
-    "recent_share": 0.5,
-    "papers_per_month": 0.1,
-    "score": 50.0
-   }
-  },
-  {
-   "id": "fleet-management",
-   "name": "fleet-management",
-   "count": 3,
-   "trajectory": {
-    "2026": 3
-   },
-   "momentum": {
-    "id": "fleet-management",
-    "name": "Fleet Management",
-    "total": 3,
-    "recent": 3,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 1.0,
-    "papers_per_month": 0.2,
-    "score": 100.0
-   }
-  },
-  {
    "id": "generative-design",
    "name": "Generative Design",
-   "count": 365,
+   "count": 379,
    "trajectory": {
     "2023": 39,
     "2024": 136,
-    "2025": 113,
-    "2026": 77
+    "2025": 116,
+    "2026": 88
    },
    "momentum": {
     "id": "generative-design",
     "name": "Generative Design",
-    "total": 365,
-    "recent": 81,
-    "prior": 126,
-    "growth_pct": -35.7,
-    "recent_share": 0.222,
-    "papers_per_month": 6.8,
-    "score": -13.5
-   }
-  },
-  {
-   "id": "infill",
-   "name": "infill",
-   "count": 3,
-   "trajectory": {
-    "2026": 3
-   },
-   "momentum": {
-    "id": "infill",
-    "name": "Infill",
-    "total": 3,
-    "recent": 3,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 1.0,
-    "papers_per_month": 0.2,
-    "score": 100.0
-   }
-  },
-  {
-   "id": "lattice-design",
-   "name": "lattice-design",
-   "count": 6,
-   "trajectory": {
-    "2025": 3,
-    "2026": 3
-   },
-   "momentum": {
-    "id": "lattice-design",
-    "name": "Lattice Design",
-    "total": 6,
-    "recent": 3,
-    "prior": 3,
-    "growth_pct": 0.0,
-    "recent_share": 0.5,
-    "papers_per_month": 0.2,
-    "score": 50.0
+    "total": 379,
+    "recent": 92,
+    "prior": 129,
+    "growth_pct": -28.7,
+    "recent_share": 0.243,
+    "papers_per_month": 7.7,
+    "score": -4.4
    }
   },
   {
    "id": "materials",
    "name": "Materials & Filaments",
-   "count": 1999,
+   "count": 2007,
    "trajectory": {
     "2023": 144,
-    "2024": 609,
-    "2025": 659,
-    "2026": 587
+    "2024": 611,
+    "2025": 661,
+    "2026": 591
    },
    "momentum": {
     "id": "materials",
     "name": "Materials",
-    "total": 1999,
-    "recent": 637,
-    "prior": 656,
-    "growth_pct": -2.9,
+    "total": 2007,
+    "recent": 641,
+    "prior": 658,
+    "growth_pct": -2.6,
     "recent_share": 0.319,
-    "papers_per_month": 53.1,
-    "score": 29.0
+    "papers_per_month": 53.4,
+    "score": 29.3
    }
   },
   {
    "id": "part-quality",
    "name": "Part Quality & Strength",
-   "count": 408,
+   "count": 420,
    "trajectory": {
     "2023": 21,
-    "2024": 118,
-    "2025": 161,
-    "2026": 108
+    "2024": 119,
+    "2025": 162,
+    "2026": 118
    },
    "momentum": {
     "id": "part-quality",
     "name": "Part Quality",
-    "total": 408,
-    "recent": 124,
-    "prior": 152,
-    "growth_pct": -18.4,
-    "recent_share": 0.304,
-    "papers_per_month": 10.3,
-    "score": 12.0
-   }
-  },
-  {
-   "id": "polymer-materials",
-   "name": "polymer-materials",
-   "count": 5,
-   "trajectory": {
-    "2024": 1,
-    "2025": 2,
-    "2026": 2
-   },
-   "momentum": {
-    "id": "polymer-materials",
-    "name": "Polymer Materials",
-    "total": 5,
-    "recent": 2,
-    "prior": 2,
-    "growth_pct": 0.0,
-    "recent_share": 0.4,
-    "papers_per_month": 0.2,
-    "score": 40.0
-   }
-  },
-  {
-   "id": "post-processing",
-   "name": "post-processing",
-   "count": 1,
-   "trajectory": {
-    "2026": 1
-   },
-   "momentum": {
-    "id": "post-processing",
-    "name": "Post Processing",
-    "total": 1,
-    "recent": 1,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 1.0,
-    "papers_per_month": 0.1,
-    "score": 100.0
+    "total": 420,
+    "recent": 134,
+    "prior": 153,
+    "growth_pct": -12.4,
+    "recent_share": 0.319,
+    "papers_per_month": 11.2,
+    "score": 19.5
    }
   },
   {
    "id": "print-farm",
    "name": "Print Farms & Automation",
-   "count": 121,
+   "count": 124,
    "trajectory": {
     "2023": 2,
     "2024": 22,
     "2025": 30,
-    "2026": 67
+    "2026": 70
    },
    "momentum": {
     "id": "print-farm",
     "name": "Print Farm",
-    "total": 121,
-    "recent": 68,
+    "total": 124,
+    "recent": 71,
     "prior": 29,
-    "growth_pct": 134.5,
-    "recent_share": 0.562,
-    "papers_per_month": 5.7,
-    "score": 190.7
+    "growth_pct": 144.8,
+    "recent_share": 0.573,
+    "papers_per_month": 5.9,
+    "score": 202.1
    }
   },
   {
@@ -311,7 +134,7 @@
   {
    "id": "processes",
    "name": "Processes",
-   "count": 3007,
+   "count": 3023,
    "trajectory": {
     "1968": 1,
     "1988": 1,
@@ -320,102 +143,42 @@
     "2018": 2,
     "2019": 1,
     "2023": 224,
-    "2024": 856,
-    "2025": 923,
-    "2026": 997
+    "2024": 857,
+    "2025": 926,
+    "2026": 1009
    },
    "momentum": {
     "id": "processes",
     "name": "Processes",
-    "total": 3007,
-    "recent": 1073,
-    "prior": 918,
-    "growth_pct": 16.9,
-    "recent_share": 0.357,
-    "papers_per_month": 89.4,
-    "score": 52.6
-   }
-  },
-  {
-   "id": "quality-control",
-   "name": "quality-control",
-   "count": 4,
-   "trajectory": {
-    "2026": 4
-   },
-   "momentum": {
-    "id": "quality-control",
-    "name": "Quality Control",
-    "total": 4,
-    "recent": 4,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 1.0,
-    "papers_per_month": 0.3,
-    "score": 100.0
-   }
-  },
-  {
-   "id": "sla-dlp",
-   "name": "sla-dlp",
-   "count": 6,
-   "trajectory": {
-    "2024": 1,
-    "2025": 2,
-    "2026": 3
-   },
-   "momentum": {
-    "id": "sla-dlp",
-    "name": "Sla Dlp",
-    "total": 6,
-    "recent": 3,
-    "prior": 2,
-    "growth_pct": 50.0,
-    "recent_share": 0.5,
-    "papers_per_month": 0.2,
-    "score": 100.0
+    "total": 3023,
+    "recent": 1085,
+    "prior": 921,
+    "growth_pct": 17.8,
+    "recent_share": 0.359,
+    "papers_per_month": 90.4,
+    "score": 53.7
    }
   },
   {
    "id": "slicing",
    "name": "Slicing & Toolpath",
-   "count": 131,
+   "count": 134,
    "trajectory": {
     "2023": 12,
     "2024": 39,
     "2025": 36,
-    "2026": 44
+    "2026": 47
    },
    "momentum": {
     "id": "slicing",
     "name": "Slicing",
-    "total": 131,
-    "recent": 48,
+    "total": 134,
+    "recent": 51,
     "prior": 34,
-    "growth_pct": 41.2,
-    "recent_share": 0.366,
-    "papers_per_month": 4.0,
-    "score": 77.8
-   }
-  },
-  {
-   "id": "strength",
-   "name": "strength",
-   "count": 3,
-   "trajectory": {
-    "2025": 1,
-    "2026": 2
-   },
-   "momentum": {
-    "id": "strength",
-    "name": "Strength",
-    "total": 3,
-    "recent": 2,
-    "prior": 1,
-    "growth_pct": 100.0,
-    "recent_share": 0.667,
-    "papers_per_month": 0.2,
-    "score": 166.7
+    "growth_pct": 50.0,
+    "recent_share": 0.381,
+    "papers_per_month": 4.2,
+    "score": 88.1
    }
   },
   {
@@ -438,44 +201,6 @@
     "recent_share": 0.143,
     "papers_per_month": 0.2,
     "score": -57.1
-   }
-  },
-  {
-   "id": "toolpath",
-   "name": "toolpath",
-   "count": 3,
-   "trajectory": {
-    "2026": 3
-   },
-   "momentum": {
-    "id": "toolpath",
-    "name": "Toolpath",
-    "total": 3,
-    "recent": 3,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 1.0,
-    "papers_per_month": 0.2,
-    "score": 100.0
-   }
-  },
-  {
-   "id": "topology-optimization",
-   "name": "topology-optimization",
-   "count": 8,
-   "trajectory": {
-    "2026": 8
-   },
-   "momentum": {
-    "id": "topology-optimization",
-    "name": "Topology Optimization",
-    "total": 8,
-    "recent": 8,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 1.0,
-    "papers_per_month": 0.7,
-    "score": 100.0
    }
   }
  ],
@@ -2889,11 +2614,6 @@
   ],
   [
    "2024-01",
-   "defects",
-   "defects"
-  ],
-  [
-   "2024-01",
    "generative-design",
    "dfam"
   ],
@@ -3421,6 +3141,11 @@
    "2024-01",
    "materials",
    "resin-materials"
+  ],
+  [
+   "2024-01",
+   "part-quality",
+   "defects"
   ],
   [
    "2024-01",
@@ -4550,187 +4275,187 @@
   [
    "2024-02",
    "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2024-02",
-   "part-quality",
-   "defects"
-  ],
-  [
-   "2024-02",
-   "part-quality",
-   "defects"
-  ],
-  [
-   "2024-02",
-   "part-quality",
-   "defects"
-  ],
-  [
-   "2024-02",
-   "part-quality",
-   "defects"
-  ],
-  [
-   "2024-02",
-   "part-quality",
-   "defects"
-  ],
-  [
-   "2024-02",
-   "part-quality",
-   "tolerances"
-  ],
-  [
-   "2024-02",
-   "part-quality",
-   "tolerances"
-  ],
-  [
-   "2024-02",
-   "polymer-materials",
    "fdm-process"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2024-02",
+   "part-quality",
+   "defects"
+  ],
+  [
+   "2024-02",
+   "part-quality",
+   "defects"
+  ],
+  [
+   "2024-02",
+   "part-quality",
+   "defects"
+  ],
+  [
+   "2024-02",
+   "part-quality",
+   "defects"
+  ],
+  [
+   "2024-02",
+   "part-quality",
+   "defects"
+  ],
+  [
+   "2024-02",
+   "part-quality",
+   "tolerances"
+  ],
+  [
+   "2024-02",
+   "part-quality",
+   "tolerances"
   ],
   [
    "2024-02",
@@ -7585,62 +7310,62 @@
   [
    "2024-06",
    "processes",
-   "post-processing"
-  ],
-  [
-   "2024-06",
-   "processes",
-   "post-processing"
-  ],
-  [
-   "2024-06",
-   "processes",
-   "post-processing"
-  ],
-  [
-   "2024-06",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2024-06",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2024-06",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2024-06",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2024-06",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2024-06",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2024-06",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2024-06",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2024-06",
-   "sla-dlp",
    "fdm-process"
+  ],
+  [
+   "2024-06",
+   "processes",
+   "post-processing"
+  ],
+  [
+   "2024-06",
+   "processes",
+   "post-processing"
+  ],
+  [
+   "2024-06",
+   "processes",
+   "post-processing"
+  ],
+  [
+   "2024-06",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2024-06",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2024-06",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2024-06",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2024-06",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2024-06",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2024-06",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2024-06",
+   "processes",
+   "sla-dlp"
   ],
   [
    "2024-06",
@@ -10454,73 +10179,73 @@
   ],
   [
    "2024-11",
-   "composites",
+   "generative-design",
+   "lattice-design"
+  ],
+  [
+   "2024-11",
+   "generative-design",
+   "lattice-design"
+  ],
+  [
+   "2024-11",
+   "generative-design",
+   "lattice-design"
+  ],
+  [
+   "2024-11",
+   "generative-design",
+   "lattice-design"
+  ],
+  [
+   "2024-11",
+   "generative-design",
+   "lattice-design"
+  ],
+  [
+   "2024-11",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2024-11",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2024-11",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2024-11",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2024-11",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2024-11",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2024-11",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2024-11",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2024-11",
+   "materials",
    "composites"
-  ],
-  [
-   "2024-11",
-   "generative-design",
-   "lattice-design"
-  ],
-  [
-   "2024-11",
-   "generative-design",
-   "lattice-design"
-  ],
-  [
-   "2024-11",
-   "generative-design",
-   "lattice-design"
-  ],
-  [
-   "2024-11",
-   "generative-design",
-   "lattice-design"
-  ],
-  [
-   "2024-11",
-   "generative-design",
-   "lattice-design"
-  ],
-  [
-   "2024-11",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2024-11",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2024-11",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2024-11",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2024-11",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2024-11",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2024-11",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2024-11",
-   "generative-design",
-   "topology-optimization"
   ],
   [
    "2024-11",
@@ -11940,127 +11665,122 @@
   [
    "2025-01",
    "generative-design",
-   "lattice-design"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "lattice-design"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "lattice-design"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "lattice-design"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "lattice-design"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "lattice-design"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "lattice-design"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "lattice-design"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "lattice-design"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "lattice-design"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "lattice-design"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "lattice-design"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2025-01",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2025-01",
-   "lattice-design",
    "fdm-process"
   ],
   [
    "2025-01",
-   "materials",
-   "composites"
+   "generative-design",
+   "lattice-design"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "lattice-design"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "lattice-design"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "lattice-design"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "lattice-design"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "lattice-design"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "lattice-design"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "lattice-design"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "lattice-design"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "lattice-design"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "lattice-design"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "lattice-design"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2025-01",
+   "generative-design",
+   "topology-optimization"
   ],
   [
    "2025-01",
@@ -12111,6 +11831,16 @@
    "2025-01",
    "materials",
    "composites"
+  ],
+  [
+   "2025-01",
+   "materials",
+   "composites"
+  ],
+  [
+   "2025-01",
+   "materials",
+   "polymer-materials"
   ],
   [
    "2025-01",
@@ -12804,11 +12534,6 @@
   ],
   [
    "2025-01",
-   "polymer-materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-01",
    "print-farm",
    "quality-control"
   ],
@@ -13460,171 +13185,171 @@
   [
    "2025-01",
    "processes",
-   "post-processing"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "post-processing"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "post-processing"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "post-processing"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "post-processing"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "post-processing"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "post-processing"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "post-processing"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "post-processing"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "post-processing"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2025-01",
-   "sla-dlp",
    "polymer-materials"
   ],
   [
    "2025-01",
-   "sla-dlp",
+   "processes",
+   "post-processing"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "post-processing"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "post-processing"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "post-processing"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "post-processing"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "post-processing"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "post-processing"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "post-processing"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "post-processing"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "post-processing"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2025-01",
+   "processes",
    "sla-dlp"
   ],
   [
@@ -13740,272 +13465,272 @@
   [
    "2025-02",
    "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "materials",
-   "polymer-materials"
-  ],
-  [
-   "2025-02",
-   "part-quality",
-   "defects"
-  ],
-  [
-   "2025-02",
-   "part-quality",
-   "defects"
-  ],
-  [
-   "2025-02",
-   "part-quality",
-   "defects"
-  ],
-  [
-   "2025-02",
-   "part-quality",
-   "defects"
-  ],
-  [
-   "2025-02",
-   "part-quality",
-   "defects"
-  ],
-  [
-   "2025-02",
-   "part-quality",
-   "tolerances"
-  ],
-  [
-   "2025-02",
-   "part-quality",
-   "tolerances"
-  ],
-  [
-   "2025-02",
-   "part-quality",
-   "tolerances"
-  ],
-  [
-   "2025-02",
-   "polymer-materials",
    "fdm-process"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2025-02",
+   "part-quality",
+   "defects"
+  ],
+  [
+   "2025-02",
+   "part-quality",
+   "defects"
+  ],
+  [
+   "2025-02",
+   "part-quality",
+   "defects"
+  ],
+  [
+   "2025-02",
+   "part-quality",
+   "defects"
+  ],
+  [
+   "2025-02",
+   "part-quality",
+   "defects"
+  ],
+  [
+   "2025-02",
+   "part-quality",
+   "tolerances"
+  ],
+  [
+   "2025-02",
+   "part-quality",
+   "tolerances"
+  ],
+  [
+   "2025-02",
+   "part-quality",
+   "tolerances"
   ],
   [
    "2025-02",
@@ -17235,22 +16960,22 @@
   [
    "2025-07",
    "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2025-07",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2025-07",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2025-07",
-   "lattice-design",
    "lattice-design"
+  ],
+  [
+   "2025-07",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2025-07",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2025-07",
+   "generative-design",
+   "topology-optimization"
   ],
   [
    "2025-07",
@@ -19615,6 +19340,11 @@
   [
    "2025-10",
    "part-quality",
+   "fdm-process"
+  ],
+  [
+   "2025-10",
+   "part-quality",
    "strength"
   ],
   [
@@ -20033,16 +19763,6 @@
    "supports"
   ],
   [
-   "2025-10",
-   "strength",
-   "fdm-process"
-  ],
-  [
-   "2025-11",
-   "fdm-process",
-   "fdm-process"
-  ],
-  [
    "2025-11",
    "generative-design",
    "lattice-design"
@@ -20065,42 +19785,42 @@
   [
    "2025-11",
    "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2025-11",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2025-11",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2025-11",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2025-11",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2025-11",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2025-11",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2025-11",
-   "lattice-design",
    "lattice-design"
+  ],
+  [
+   "2025-11",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2025-11",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2025-11",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2025-11",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2025-11",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2025-11",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2025-11",
+   "generative-design",
+   "topology-optimization"
   ],
   [
    "2025-11",
@@ -20456,6 +20176,11 @@
    "2025-11",
    "print-farm",
    "quality-control"
+  ],
+  [
+   "2025-11",
+   "processes",
+   "fdm-process"
   ],
   [
    "2025-11",
@@ -22255,6 +21980,11 @@
   [
    "2026-01",
    "part-quality",
+   "fdm-process"
+  ],
+  [
+   "2026-01",
+   "part-quality",
    "strength"
   ],
   [
@@ -22289,11 +22019,6 @@
   ],
   [
    "2026-01",
-   "post-processing",
-   "fdm-process"
-  ],
-  [
-   "2026-01",
    "print-farm",
    "quality-control"
   ],
@@ -22971,6 +22696,16 @@
    "2026-01",
    "processes",
    "fdm-process"
+  ],
+  [
+   "2026-01",
+   "processes",
+   "fdm-process"
+  ],
+  [
+   "2026-01",
+   "processes",
+   "polymer-materials"
   ],
   [
    "2026-01",
@@ -23099,17 +22834,12 @@
   ],
   [
    "2026-01",
-   "sla-dlp",
-   "polymer-materials"
-  ],
-  [
-   "2026-01",
-   "sla-dlp",
+   "processes",
    "sla-dlp"
   ],
   [
    "2026-01",
-   "sla-dlp",
+   "processes",
    "sla-dlp"
   ],
   [
@@ -23136,11 +22866,6 @@
    "2026-01",
    "slicing",
    "toolpath"
-  ],
-  [
-   "2026-01",
-   "strength",
-   "fdm-process"
   ],
   [
    "2026-02",
@@ -23315,6 +23040,11 @@
   [
    "2026-02",
    "part-quality",
+   "defects"
+  ],
+  [
+   "2026-02",
+   "part-quality",
    "strength"
   ],
   [
@@ -23616,11 +23346,6 @@
    "2026-02",
    "processes",
    "sla-dlp"
-  ],
-  [
-   "2026-02",
-   "quality-control",
-   "defects"
   ],
   [
    "2026-02",
@@ -24255,6 +23980,11 @@
   [
    "2026-04",
    "generative-design",
+   "composites"
+  ],
+  [
+   "2026-04",
+   "generative-design",
    "dfam"
   ],
   [
@@ -24276,6 +24006,16 @@
    "2026-04",
    "generative-design",
    "lattice-design"
+  ],
+  [
+   "2026-04",
+   "generative-design",
+   "polymer-materials"
+  ],
+  [
+   "2026-04",
+   "generative-design",
+   "topology-optimization"
   ],
   [
    "2026-04",
@@ -24858,59 +24598,39 @@
    "supports"
   ],
   [
-   "2026-04",
-   "topology-optimization",
-   "composites"
-  ],
-  [
-   "2026-04",
-   "topology-optimization",
-   "polymer-materials"
-  ],
-  [
-   "2026-04",
-   "topology-optimization",
+   "2026-05",
+   "generative-design",
    "topology-optimization"
   ],
   [
    "2026-05",
-   "composites",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2026-05",
+   "materials",
+   "composites"
+  ],
+  [
+   "2026-05",
+   "materials",
+   "composites"
+  ],
+  [
+   "2026-05",
+   "materials",
+   "composites"
+  ],
+  [
+   "2026-05",
+   "materials",
+   "composites"
+  ],
+  [
+   "2026-05",
+   "materials",
    "fdm-process"
-  ],
-  [
-   "2026-05",
-   "fleet-management",
-   "post-processing"
-  ],
-  [
-   "2026-05",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2026-05",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2026-05",
-   "materials",
-   "composites"
-  ],
-  [
-   "2026-05",
-   "materials",
-   "composites"
-  ],
-  [
-   "2026-05",
-   "materials",
-   "composites"
-  ],
-  [
-   "2026-05",
-   "materials",
-   "composites"
   ],
   [
    "2026-05",
@@ -25051,6 +24771,11 @@
    "2026-05",
    "part-quality",
    "tolerances"
+  ],
+  [
+   "2026-05",
+   "print-farm",
+   "post-processing"
   ],
   [
    "2026-05",
@@ -25479,16 +25204,6 @@
   ],
   [
    "2026-06",
-   "calibration",
-   "polymer-materials"
-  ],
-  [
-   "2026-06",
-   "defects",
-   "polymer-materials"
-  ],
-  [
-   "2026-06",
    "generative-design",
    "lattice-design"
   ],
@@ -25504,6 +25219,11 @@
   ],
   [
    "2026-06",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2026-06",
    "materials",
    "composites"
   ],
@@ -25871,6 +25591,11 @@
    "2026-06",
    "part-quality",
    "defects"
+  ],
+  [
+   "2026-06",
+   "part-quality",
+   "polymer-materials"
   ],
   [
    "2026-06",
@@ -26215,6 +25940,11 @@
   [
    "2026-06",
    "processes",
+   "polymer-materials"
+  ],
+  [
+   "2026-06",
+   "processes",
    "post-processing"
   ],
   [
@@ -26311,11 +26041,6 @@
    "2026-06",
    "slicing",
    "toolpath"
-  ],
-  [
-   "2026-06",
-   "topology-optimization",
-   "topology-optimization"
   ],
   [
    "2026-07",
@@ -26349,11 +26074,6 @@
   ],
   [
    "2026-07",
-   "infill",
-   "fdm-process"
-  ],
-  [
-   "2026-07",
    "materials",
    "composites"
   ],
@@ -26595,6 +26315,11 @@
   [
    "2026-07",
    "part-quality",
+   "quality-control"
+  ],
+  [
+   "2026-07",
+   "part-quality",
    "tolerances"
   ],
   [
@@ -26930,112 +26655,107 @@
   [
    "2026-07",
    "processes",
-   "post-processing"
-  ],
-  [
-   "2026-07",
-   "processes",
-   "post-processing"
-  ],
-  [
-   "2026-07",
-   "processes",
-   "post-processing"
-  ],
-  [
-   "2026-07",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2026-07",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2026-07",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2026-07",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2026-07",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2026-07",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2026-07",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2026-07",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2026-07",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2026-07",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2026-07",
-   "processes",
-   "sla-dlp"
-  ],
-  [
-   "2026-07",
-   "quality-control",
-   "quality-control"
-  ],
-  [
-   "2026-07",
-   "slicing",
-   "supports"
-  ],
-  [
-   "2026-07",
-   "slicing",
-   "supports"
-  ],
-  [
-   "2026-07",
-   "slicing",
-   "supports"
-  ],
-  [
-   "2026-07",
-   "slicing",
-   "toolpath"
-  ],
-  [
-   "2026-07",
-   "slicing",
-   "toolpath"
-  ],
-  [
-   "2026-07",
-   "slicing",
-   "toolpath"
-  ],
-  [
-   "2026-08",
-   "fleet-management",
    "fdm-process"
+  ],
+  [
+   "2026-07",
+   "processes",
+   "post-processing"
+  ],
+  [
+   "2026-07",
+   "processes",
+   "post-processing"
+  ],
+  [
+   "2026-07",
+   "processes",
+   "post-processing"
+  ],
+  [
+   "2026-07",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2026-07",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2026-07",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2026-07",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2026-07",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2026-07",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2026-07",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2026-07",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2026-07",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2026-07",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2026-07",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2026-07",
+   "slicing",
+   "supports"
+  ],
+  [
+   "2026-07",
+   "slicing",
+   "supports"
+  ],
+  [
+   "2026-07",
+   "slicing",
+   "supports"
+  ],
+  [
+   "2026-07",
+   "slicing",
+   "toolpath"
+  ],
+  [
+   "2026-07",
+   "slicing",
+   "toolpath"
+  ],
+  [
+   "2026-07",
+   "slicing",
+   "toolpath"
   ],
   [
    "2026-08",
@@ -27256,6 +26976,11 @@
    "2026-08",
    "part-quality",
    "strength"
+  ],
+  [
+   "2026-08",
+   "print-farm",
+   "fdm-process"
   ],
   [
    "2026-08",
@@ -27554,31 +27279,6 @@
   ],
   [
    "2026-09",
-   "calibration",
-   "fdm-process"
-  ],
-  [
-   "2026-09",
-   "defects",
-   "defects"
-  ],
-  [
-   "2026-09",
-   "defects",
-   "tolerances"
-  ],
-  [
-   "2026-09",
-   "fdm-process",
-   "fdm-process"
-  ],
-  [
-   "2026-09",
-   "fleet-management",
-   "fdm-process"
-  ],
-  [
-   "2026-09",
    "generative-design",
    "lattice-design"
   ],
@@ -27604,16 +27304,6 @@
   ],
   [
    "2026-09",
-   "infill",
-   "fdm-process"
-  ],
-  [
-   "2026-09",
-   "infill",
-   "polymer-materials"
-  ],
-  [
-   "2026-09",
    "materials",
    "polymer-materials"
   ],
@@ -27801,6 +27491,11 @@
    "2026-09",
    "materials",
    "polymer-materials"
+  ],
+  [
+   "2026-09",
+   "part-quality",
+   "defects"
   ],
   [
    "2026-09",
@@ -27841,6 +27536,16 @@
    "2026-09",
    "part-quality",
    "tolerances"
+  ],
+  [
+   "2026-09",
+   "part-quality",
+   "tolerances"
+  ],
+  [
+   "2026-09",
+   "print-farm",
+   "fdm-process"
   ],
   [
    "2026-09",
@@ -28041,6 +27746,26 @@
    "2026-09",
    "processes",
    "fdm-process"
+  ],
+  [
+   "2026-09",
+   "processes",
+   "fdm-process"
+  ],
+  [
+   "2026-09",
+   "processes",
+   "fdm-process"
+  ],
+  [
+   "2026-09",
+   "processes",
+   "fdm-process"
+  ],
+  [
+   "2026-09",
+   "processes",
+   "polymer-materials"
   ],
   [
    "2026-09",
@@ -28134,11 +27859,6 @@
   ],
   [
    "2026-10",
-   "defects",
-   "tolerances"
-  ],
-  [
-   "2026-10",
    "generative-design",
    "lattice-design"
   ],
@@ -28769,6 +28489,11 @@
   ],
   [
    "2026-10",
+   "part-quality",
+   "tolerances"
+  ],
+  [
+   "2026-10",
    "print-farm",
    "fleet-management"
   ],
@@ -29780,37 +29505,42 @@
   [
    "2026-11",
    "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2026-11",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2026-11",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2026-11",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2026-11",
-   "generative-design",
-   "topology-optimization"
-  ],
-  [
-   "2026-11",
-   "lattice-design",
    "lattice-design"
   ],
   [
    "2026-11",
-   "lattice-design",
+   "generative-design",
+   "polymer-materials"
+  ],
+  [
+   "2026-11",
+   "generative-design",
    "post-processing"
+  ],
+  [
+   "2026-11",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2026-11",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2026-11",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2026-11",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2026-11",
+   "generative-design",
+   "topology-optimization"
   ],
   [
    "2026-11",
@@ -31238,32 +30968,42 @@
    "toolpath"
   ],
   [
-   "2026-11",
-   "topology-optimization",
-   "polymer-materials"
-  ],
-  [
    "2026-12",
-   "calibration",
-   "fdm-process"
-  ],
-  [
-   "2026-12",
-   "calibration",
-   "sla-dlp"
-  ],
-  [
-   "2026-12",
-   "composites",
-   "polymer-materials"
-  ],
-  [
-   "2026-12",
-   "lattice-design",
+   "generative-design",
    "lattice-design"
   ],
   [
    "2026-12",
+   "generative-design",
+   "polymer-materials"
+  ],
+  [
+   "2026-12",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2026-12",
+   "generative-design",
+   "topology-optimization"
+  ],
+  [
+   "2026-12",
+   "materials",
+   "fdm-process"
+  ],
+  [
+   "2026-12",
+   "materials",
+   "fdm-process"
+  ],
+  [
+   "2026-12",
+   "materials",
+   "polymer-materials"
+  ],
+  [
+   "2026-12",
    "materials",
    "polymer-materials"
   ],
@@ -31304,13 +31044,18 @@
   ],
   [
    "2026-12",
-   "polymer-materials",
+   "part-quality",
    "fdm-process"
   ],
   [
    "2026-12",
-   "polymer-materials",
+   "part-quality",
    "fdm-process"
+  ],
+  [
+   "2026-12",
+   "part-quality",
+   "polymer-materials"
   ],
   [
    "2026-12",
@@ -31380,6 +31125,11 @@
   [
    "2026-12",
    "processes",
+   "fdm-process"
+  ],
+  [
+   "2026-12",
+   "processes",
    "sla-dlp"
   ],
   [
@@ -31389,48 +31139,23 @@
   ],
   [
    "2026-12",
-   "quality-control",
+   "processes",
+   "sla-dlp"
+  ],
+  [
+   "2026-12",
+   "slicing",
    "fdm-process"
   ],
   [
    "2026-12",
-   "quality-control",
+   "slicing",
+   "fdm-process"
+  ],
+  [
+   "2026-12",
+   "slicing",
    "polymer-materials"
-  ],
-  [
-   "2026-12",
-   "strength",
-   "fdm-process"
-  ],
-  [
-   "2026-12",
-   "toolpath",
-   "fdm-process"
-  ],
-  [
-   "2026-12",
-   "toolpath",
-   "fdm-process"
-  ],
-  [
-   "2026-12",
-   "toolpath",
-   "polymer-materials"
-  ],
-  [
-   "2026-12",
-   "topology-optimization",
-   "polymer-materials"
-  ],
-  [
-   "2026-12",
-   "topology-optimization",
-   "topology-optimization"
-  ],
-  [
-   "2026-12",
-   "topology-optimization",
-   "topology-optimization"
   ]
  ],
  "venues": [
