@@ -185,118 +185,154 @@ taxonomy:
 # Each entry is an arXiv API query string (cat: + abs:/ti: operators).
 arxiv_queries:
   - query: 'cat:cs.RO AND (abs:"3D printing" OR abs:"additive manufacturing" OR abs:"fused deposition")'
-    category: fdm-process
+    category: processes
+    subcategory_hint: fdm-process
 
   - query: 'cat:cs.LG AND (abs:"additive manufacturing" AND abs:"machine learning")'
-    category: defects
+    category: part-quality
+    subcategory_hint: defects
 
   - query: 'cat:cs.GR AND (abs:"toolpath" OR abs:"slicing" OR abs:"3D printing")'
-    category: toolpath
+    category: slicing
+    subcategory_hint: toolpath
 
   - query: 'cat:cs.GR AND abs:"infill"'
-    category: infill
+    category: slicing
+    subcategory_hint: infill
 
   - query: 'cat:cs.RO AND abs:"3D printer"'
-    category: calibration
+    category: printers
+    subcategory_hint: calibration
 
   - query: 'cat:cs.CG AND (abs:"topology optimization" OR abs:"generative design")'
-    category: topology-optimization
+    category: generative-design
+    subcategory_hint: topology-optimization
 
   - query: 'cat:cond-mat.mtrl-sci AND (abs:"additive manufacturing" OR abs:"FDM")'
-    category: polymer-materials
+    category: materials
+    subcategory_hint: polymer-materials
 
   - query: 'cat:cs.RO AND (abs:"input shaping" OR abs:"resonance compensation")'
-    category: kinematics
+    category: printers
+    subcategory_hint: kinematics
 
   - query: 'cat:cs.CY AND (abs:"distributed manufacturing" OR abs:"digital fabrication")'
-    category: maker-application
+    category: applications
+    subcategory_hint: maker-application
 
   - query: 'cat:cs.LG AND (abs:"lattice structure" OR abs:"cellular material")'
-    category: lattice-design
+    category: generative-design
+    subcategory_hint: lattice-design
 
   - query: 'cat:cs.RO AND (abs:"print defect" OR abs:"layer adhesion" OR abs:"print quality")'
-    category: defects
+    category: part-quality
+    subcategory_hint: defects
 
   - query: 'cat:cs.RO AND (abs:"print farm" OR abs:"multi-printer" OR abs:"fleet")'
-    category: fleet-management
+    category: print-farm
+    subcategory_hint: fleet-management
 
   - query: 'cat:cs.SY AND (abs:"3D printing" AND (abs:"monitor" OR abs:"sensor" OR abs:"vision"))'
-    category: quality-control
+    category: print-farm
+    subcategory_hint: quality-control
 
   - query: 'cat:cs.RO AND (abs:"SLA" OR abs:"DLP" OR abs:"resin printing")'
-    category: sla-dlp
+    category: processes
+    subcategory_hint: sla-dlp
 
   - query: 'cat:cs.LG AND (abs:"generative design" OR abs:"design for manufacturing")'
-    category: dfam
+    category: print-farm
+    subcategory_hint: dfam
 
   - query: 'cat:eess.IV AND (abs:"3D printing" AND (abs:"inspection" OR abs:"defect detection"))'
-    category: quality-control
+    category: print-farm
+    subcategory_hint: quality-control
 
   - query: 'cat:cs.RO AND (abs:"carbon fiber" OR abs:"composite" AND abs:"3D printing")'
-    category: composites
+    category: materials
+    subcategory_hint: composites
 
   - query: 'cat:cs.DB OR cat:cs.DC'
-    category: survey
+    category: surveys
+    subcategory_hint: survey
 
 # --- Discovery: OpenAlex bulk queries (fetch_openalex_bulk.py) ---
 # Each entry defines one query phrase.
 openalex_queries:
-  - category: fdm-process
+  - category: processes
+    subcategory_hint: fdm-process
     query: "fused deposition modeling"
 
-  - category: polymer-materials
+  - category: materials
+    subcategory_hint: polymer-materials
     query: "PLA ABS filament properties"
 
-  - category: defects
+  - category: part-quality
+    subcategory_hint: defects
     query: "additive manufacturing defect detection"
 
-  - category: infill
+  - category: slicing
+    subcategory_hint: infill
     query: "infill pattern mechanical strength"
 
-  - category: toolpath
+  - category: slicing
+    subcategory_hint: toolpath
     query: "toolpath optimization slicing"
 
-  - category: strength
+  - category: part-quality
+    subcategory_hint: strength
     query: "layer adhesion tensile strength FDM"
 
-  - category: sla-dlp
+  - category: processes
+    subcategory_hint: sla-dlp
     query: "resin 3D printing photopolymer"
 
-  - category: topology-optimization
+  - category: generative-design
+    subcategory_hint: topology-optimization
     query: "topology optimization additive manufacturing"
 
-  - category: lattice-design
+  - category: generative-design
+    subcategory_hint: lattice-design
     query: "lattice structures additive manufacturing"
 
-  - category: calibration
+  - category: printers
+    subcategory_hint: calibration
     query: "3D printer calibration"
 
-  - category: quality-control
+  - category: print-farm
+    subcategory_hint: quality-control
     query: "in situ monitoring 3D printing"
 
-  - category: composites
+  - category: materials
+    subcategory_hint: composites
     query: "carbon fiber 3D printing"
 
-  - category: fleet-management
+  - category: print-farm
+    subcategory_hint: fleet-management
     query: "additive manufacturing automation"
 
-  - category: post-processing
+  - category: processes
+    subcategory_hint: post-processing
     query: "annealing FDM strength"
 
 # --- Multi-source queries (fetch_other_sources.py) ---
 other_sources_queries:
   - source: crossref
     query: "fused deposition modeling"
-    category: fdm-process
+    category: processes
+    subcategory_hint: fdm-process
   - source: crossref
     query: "3D printing materials"
-    category: polymer-materials
+    category: materials
+    subcategory_hint: polymer-materials
   - source: dblp
     query: "additive manufacturing machine learning"
-    category: defects
+    category: part-quality
+    subcategory_hint: defects
   - source: crossref
     query: "topology optimization additive manufacturing"
-    category: topology-optimization
+    category: generative-design
+    subcategory_hint: topology-optimization
 
 # --- Trend keywords for standard_stats.py ---
 trend_keywords:
