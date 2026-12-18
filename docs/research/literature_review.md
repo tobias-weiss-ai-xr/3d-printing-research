@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2026-12-18  
-**Corpus:** 6,174 papers across 23 categories
+**Corpus:** 6,167 papers across 23 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -21,7 +21,7 @@
 | 8 | Applications | 23 |
 
 **Time span:** 1968–2026 (median year 2019)
-**Dominant aspects:** FDM/FFF Process (2510), Polymers & Filaments (1773), SLA & DLP (393)
+**Dominant aspects:** FDM/FFF Process (2505), Polymers & Filaments (1773), SLA & DLP (393)
 
 ---
 
@@ -29,18 +29,18 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Infill | 6 | 5 | 1 | +400% | 83% | 0.4 |
 | Print Farm | 121 | 68 | 29 | +134% | 56% | 5.7 |
 | Strength | 3 | 2 | 1 | +100% | 67% | 0.2 |
 | Printers | 43 | 19 | 10 | +90% | 44% | 1.6 |
 | Calibration | 4 | 4 | 0 | — | 100% | 0.3 |
-| Fleet Management | 4 | 4 | 0 | — | 100% | 0.3 |
-| Polymer Materials | 6 | 3 | 2 | +50% | 50% | 0.2 |
+| Fleet Management | 3 | 3 | 0 | — | 100% | 0.2 |
+| Infill | 3 | 3 | 0 | — | 100% | 0.2 |
+| Post Processing | 1 | 1 | 0 | — | 100% | 0.1 |
 | Quality Control | 4 | 4 | 0 | — | 100% | 0.3 |
 | Sla Dlp | 6 | 3 | 2 | +50% | 50% | 0.2 |
 | Toolpath | 3 | 3 | 0 | — | 100% | 0.2 |
 | Topology Optimization | 8 | 8 | 0 | — | 100% | 0.7 |
-| Lattice Design | 7 | 4 | 3 | +33% | 57% | 0.3 |
+| Defects | 5 | 4 | 0 | — | 80% | 0.3 |
 
 ---
 
@@ -182,9 +182,21 @@
 
 ---
 
+### SLA & DLP (`sla-dlp`)
+
+**Corpus size:** 6 papers
+
+**Recent papers:**
+
+- [2026-01] POLYMERIC AND RESIN-BASED MATERIALS USED IN 3D-PRINTED ORTHODONTIC APPLIANCES — https://doi.org/10.5336/978-625-5439-24-6_p99
+- [2026-01] DENTAL BIOMATERIALS FOR 3D PRINTING IN ORTHODONTICS: PROPERTIES, BIOCOMPATIBILITY AND CLINICAL  — https://doi.org/10.5336/978-625-5439-24-6_p85
+- [2026-01] Development and investigation of a caffeine sensitive molecular imprints in a photopolymer matr — https://repository.vu.lt/VU:ELABAETD308155835&prefLang=en_US
+
+---
+
 ### Lattice & Cellular (`lattice-design`)
 
-**Corpus size:** 7 papers
+**Corpus size:** 6 papers
 
 **Recent papers:**
 
@@ -196,37 +208,13 @@
 
 ### Polymers & Filaments (`polymer-materials`)
 
-**Corpus size:** 6 papers
+**Corpus size:** 5 papers
 
 **Recent papers:**
 
 - [2026-12] Standardization and preliminary technological validation of recycled PLA, ABS and HDPE filament — https://doi.org/10.35429/jtip.2025.10.20.4.1.6
 - [2026-12] Printed PLA, ABS and PET-G CF Samples Under Mechanical Tests After Climatic and Thermal Ageing — https://doi.org/10.3390/ma19245281
-- [2026-09] Enhancing Acoustic Absorption Performance Through 3D-Printed Infill Designs and Material Select — https://doi.org/10.21872/annual2025_9065
-
----
-
-### Infill Patterns (`infill`)
-
-**Corpus size:** 6 papers
-
-**Recent papers:**
-
-- [2026-10] The effect of infill structure modification on impact and flexural strength of recycled PET fil — https://doi.org/10.37373/jttm.v7i2.2278
-- [2026-09] Hybrid Gyroid–Honeycomb Infill Architectures for Fused Deposition Modeling-Printed Polylactic A — https://doi.org/10.1007/s11665-026-15102-4
-- [2026-09] Axial compression response built‐up cold form sections infilled with rubberised concrete — https://doi.org/10.1002/cepa.70578
-
----
-
-### SLA & DLP (`sla-dlp`)
-
-**Corpus size:** 6 papers
-
-**Recent papers:**
-
-- [2026-01] POLYMERIC AND RESIN-BASED MATERIALS USED IN 3D-PRINTED ORTHODONTIC APPLIANCES — https://doi.org/10.5336/978-625-5439-24-6_p99
-- [2026-01] DENTAL BIOMATERIALS FOR 3D PRINTING IN ORTHODONTICS: PROPERTIES, BIOCOMPATIBILITY AND CLINICAL  — https://doi.org/10.5336/978-625-5439-24-6_p85
-- [2026-01] Development and investigation of a caffeine sensitive molecular imprints in a photopolymer matr — https://repository.vu.lt/VU:ELABAETD308155835&prefLang=en_US
+- [2025-02] 3D프린팅 금형을 이용한 알루미늄 판재 성형 공정과 마찰 변형 연구 — https://doi.org/10.9725/kts.2025.41.1.38
 
 ---
 
@@ -266,15 +254,15 @@
 
 ---
 
-### Fleet Management (`fleet-management`)
+### Infill Patterns (`infill`)
 
-**Corpus size:** 4 papers
+**Corpus size:** 3 papers
 
 **Recent papers:**
 
-- [2026-12] An AI-Driven Interactive Framework for Enhancing Additive Manufacturing in Construction — https://doi.org/10.21872/annual2026_16342
-- [2026-09] Automating Post-Print Operations in Additive Manufacturing Using a Robotic Manipulator — https://doi.org/10.1115/imece-india2026-189144
-- [2026-08] DEVELOPMENT OF A SOFTWARE PACKAGE FOR OPTIMIZATION OF EQUIPMENT SELECTION AND LOGISTICS IN ADDI — https://doi.org/10.31044/1684-5781-2026-0-8-34-40
+- [2026-09] Hybrid Gyroid–Honeycomb Infill Architectures for Fused Deposition Modeling-Printed Polylactic A — https://doi.org/10.1007/s11665-026-15102-4
+- [2026-09] Axial compression response built‐up cold form sections infilled with rubberised concrete — https://doi.org/10.1002/cepa.70578
+- [2026-07] A Comprehensive Review of 3D-Printed Shape Memory Polymers: Influence of Infill Design, Printin — https://doi.org/10.61268/5ytdpf27
 
 ---
 
@@ -314,6 +302,18 @@
 
 ---
 
+### Fleet Management (`fleet-management`)
+
+**Corpus size:** 3 papers
+
+**Recent papers:**
+
+- [2026-09] Automating Post-Print Operations in Additive Manufacturing Using a Robotic Manipulator — https://doi.org/10.1115/imece-india2026-189144
+- [2026-08] DEVELOPMENT OF A SOFTWARE PACKAGE FOR OPTIMIZATION OF EQUIPMENT SELECTION AND LOGISTICS IN ADDI — https://doi.org/10.31044/1684-5781-2026-0-8-34-40
+- [2026-05] Artificial Intelligence Capabilities in Additive Manufacturing: A Review of Integration Across  — https://doi.org/10.2991/978-94-6239-687-6_22
+
+---
+
 ### FDM/FFF Process (`fdm-process`)
 
 **Corpus size:** 2 papers
@@ -327,12 +327,11 @@
 
 ### Post-Processing (`post-processing`)
 
-**Corpus size:** 2 papers
+**Corpus size:** 1 papers
 
 **Recent papers:**
 
 - [2026-01] Зависимость механических характеристик изделий из PEEK и PEEK CF при испытаниях на трехточечный — https://cyberleninka.ru/article/n/zavisimost-mehanicheskih-harakteristik-izdeliy-iz-peek-i-peek-cf-pri-ispytaniyah-na-trehtochechnyy-izgib-ot-parametrov-3d-pechati
-- [2024-02] Pengaruh Pasca-Pemrosesan Annealing Terhadap Sifat Mekanis Polimer Hasil Cetak 3D Fused Deposit — https://doi.org/10.70746/jstunsada.v13i2.463
 
 ---
 

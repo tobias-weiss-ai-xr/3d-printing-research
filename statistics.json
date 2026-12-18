@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "total_papers": 6174,
+    "total_papers": 6167,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 23,
       "subcategories": 23,
       "total_cells": 529,
-      "filled_cells": 71,
-      "saturation": 13.4,
-      "empty_cells": 458
+      "filled_cells": 70,
+      "saturation": 13.2,
+      "empty_cells": 459
     },
     "analysis_window": {
       "last_12m_start": "2025-12"
@@ -20,14 +20,14 @@
     "composites": 3,
     "defects": 5,
     "fdm-process": 2,
-    "fleet-management": 4,
+    "fleet-management": 3,
     "generative-design": 365,
-    "infill": 6,
-    "lattice-design": 7,
+    "infill": 3,
+    "lattice-design": 6,
     "materials": 1999,
     "part-quality": 408,
-    "polymer-materials": 6,
-    "post-processing": 2,
+    "polymer-materials": 5,
+    "post-processing": 1,
     "print-farm": 121,
     "printers": 43,
     "processes": 3007,
@@ -44,12 +44,12 @@
     "composites": 226,
     "defects": 287,
     "dfam": 10,
-    "fdm-process": 2510,
+    "fdm-process": 2505,
     "firmware": 6,
     "fleet-management": 30,
     "infill": 58,
     "kinematics": 14,
-    "lattice-design": 166,
+    "lattice-design": 165,
     "maker-application": 13,
     "medical-application": 8,
     "polymer-materials": 1773,
@@ -61,7 +61,7 @@
     "supports": 44,
     "survey": 14,
     "tolerances": 91,
-    "toolpath": 31,
+    "toolpath": 30,
     "topology-optimization": 209
   },
   "by_year": {
@@ -72,9 +72,9 @@
     "2018": 2,
     "2019": 1,
     "2023": 449,
-    "2024": 1810,
-    "2025": 1957,
-    "2026": 1951
+    "2024": 1809,
+    "2025": 1955,
+    "2026": 1947
   },
   "by_cell": {
     "processes/fdm-process": 2478,
@@ -99,11 +99,10 @@
     "applications/maker-application": 13,
     "applications/medical-application": 8,
     "printers/firmware": 6,
-    "polymer-materials/fdm-process": 5,
-    "infill/fdm-process": 5,
-    "lattice-design/lattice-design": 5,
     "print-farm/dfam": 4,
+    "polymer-materials/fdm-process": 4,
     "topology-optimization/topology-optimization": 4,
+    "lattice-design/lattice-design": 4,
     "generative-design/dfam": 3,
     "strength/fdm-process": 3,
     "sla-dlp/sla-dlp": 3,
@@ -116,11 +115,11 @@
     "fdm-process/fdm-process": 2,
     "defects/tolerances": 2,
     "defects/defects": 2,
+    "infill/fdm-process": 2,
     "toolpath/fdm-process": 2,
     "sla-dlp/polymer-materials": 2,
     "calibration/fdm-process": 2,
     "fleet-management/fdm-process": 2,
-    "post-processing/fdm-process": 2,
     "applications/fdm-process": 1,
     "part-quality/dfam": 1,
     "print-farm/polymer-materials": 1,
@@ -146,8 +145,8 @@
     "composites/polymer-materials": 1,
     "composites/composites": 1,
     "composites/fdm-process": 1,
-    "fleet-management/toolpath": 1,
-    "fleet-management/post-processing": 1
+    "fleet-management/post-processing": 1,
+    "post-processing/fdm-process": 1
   },
   "emerging_themes_12m": [
     {
@@ -164,33 +163,22 @@
     },
     {
       "keyword": "infill",
-      "papers": 267
+      "papers": 264
     },
     {
       "keyword": "additive manufacturing",
-      "papers": 854
-    },
-    {
-      "keyword": "lattice",
-      "papers": 218
+      "papers": 850
     },
     {
       "keyword": "topology optimization",
       "papers": 142
+    },
+    {
+      "keyword": "lattice",
+      "papers": 217
     }
   ],
   "momentum": [
-    {
-      "id": "infill",
-      "name": "Infill",
-      "total": 6,
-      "recent": 5,
-      "prior": 1,
-      "growth_pct": 400.0,
-      "recent_share": 0.833,
-      "papers_per_month": 0.4,
-      "score": 483.3
-    },
     {
       "id": "print-farm",
       "name": "Print Farm",
@@ -238,23 +226,34 @@
     {
       "id": "fleet-management",
       "name": "Fleet Management",
-      "total": 4,
-      "recent": 4,
+      "total": 3,
+      "recent": 3,
       "prior": 0,
       "growth_pct": null,
       "recent_share": 1.0,
-      "papers_per_month": 0.3,
+      "papers_per_month": 0.2,
       "score": 100.0
     },
     {
-      "id": "polymer-materials",
-      "name": "Polymer Materials",
-      "total": 6,
+      "id": "infill",
+      "name": "Infill",
+      "total": 3,
       "recent": 3,
-      "prior": 2,
-      "growth_pct": 50.0,
-      "recent_share": 0.5,
+      "prior": 0,
+      "growth_pct": null,
+      "recent_share": 1.0,
       "papers_per_month": 0.2,
+      "score": 100.0
+    },
+    {
+      "id": "post-processing",
+      "name": "Post Processing",
+      "total": 1,
+      "recent": 1,
+      "prior": 0,
+      "growth_pct": null,
+      "recent_share": 1.0,
+      "papers_per_month": 0.1,
       "score": 100.0
     },
     {
@@ -300,17 +299,6 @@
       "recent_share": 1.0,
       "papers_per_month": 0.7,
       "score": 100.0
-    },
-    {
-      "id": "lattice-design",
-      "name": "Lattice Design",
-      "total": 7,
-      "recent": 4,
-      "prior": 3,
-      "growth_pct": 33.3,
-      "recent_share": 0.571,
-      "papers_per_month": 0.3,
-      "score": 90.4
     },
     {
       "id": "defects",
@@ -368,15 +356,26 @@
       "score": 50.0
     },
     {
-      "id": "post-processing",
-      "name": "Post Processing",
-      "total": 2,
-      "recent": 1,
-      "prior": 0,
-      "growth_pct": null,
+      "id": "lattice-design",
+      "name": "Lattice Design",
+      "total": 6,
+      "recent": 3,
+      "prior": 3,
+      "growth_pct": 0.0,
       "recent_share": 0.5,
-      "papers_per_month": 0.1,
+      "papers_per_month": 0.2,
       "score": 50.0
+    },
+    {
+      "id": "polymer-materials",
+      "name": "Polymer Materials",
+      "total": 5,
+      "recent": 2,
+      "prior": 2,
+      "growth_pct": 0.0,
+      "recent_share": 0.4,
+      "papers_per_month": 0.2,
+      "score": 40.0
     },
     {
       "id": "materials",
@@ -456,7 +455,7 @@
       "2026": 1
     },
     "fleet-management": {
-      "2026": 4
+      "2026": 3
     },
     "generative-design": {
       "2023": 39,
@@ -465,12 +464,11 @@
       "2026": 77
     },
     "infill": {
-      "2025": 2,
-      "2026": 4
+      "2026": 3
     },
     "lattice-design": {
       "2025": 3,
-      "2026": 4
+      "2026": 3
     },
     "materials": {
       "2023": 144,
@@ -487,10 +485,9 @@
     "polymer-materials": {
       "2024": 1,
       "2025": 2,
-      "2026": 3
+      "2026": 2
     },
     "post-processing": {
-      "2024": 1,
       "2026": 1
     },
     "print-farm": {
@@ -554,55 +551,55 @@
       "recent": 125,
       "total": 250,
       "burst_score": 1.47,
-      "recent_share": 0.0594
+      "recent_share": 0.0596
     },
     {
       "keyword": "toolpath",
       "recent": 51,
       "total": 107,
       "burst_score": 1.4,
-      "recent_share": 0.0242
+      "recent_share": 0.0243
     },
     {
       "keyword": "layer adhesion",
       "recent": 53,
       "total": 112,
       "burst_score": 1.39,
-      "recent_share": 0.0252
+      "recent_share": 0.0253
     },
     {
       "keyword": "infill",
-      "recent": 267,
-      "total": 777,
-      "burst_score": 1.01,
-      "recent_share": 0.1269
+      "recent": 264,
+      "total": 773,
+      "burst_score": 1.0,
+      "recent_share": 0.1258
     },
     {
       "keyword": "additive manufacturing",
-      "recent": 854,
-      "total": 2857,
+      "recent": 850,
+      "total": 2853,
       "burst_score": 0.88,
-      "recent_share": 0.4059
-    },
-    {
-      "keyword": "lattice",
-      "recent": 218,
-      "total": 821,
-      "burst_score": 0.78,
-      "recent_share": 0.1036
+      "recent_share": 0.405
     },
     {
       "keyword": "topology optimization",
       "recent": 142,
       "total": 531,
+      "burst_score": 0.79,
+      "recent_share": 0.0677
+    },
+    {
+      "keyword": "lattice",
+      "recent": 217,
+      "total": 820,
       "burst_score": 0.78,
-      "recent_share": 0.0675
+      "recent_share": 0.1034
     }
   ],
   "source_breakdown": {
     "arxiv": 424,
-    "doi": 5509,
-    "other": 241
+    "doi": 5503,
+    "other": 240
   },
   "venues": [
     {
@@ -723,28 +720,10 @@
         "recent_share": 1.0
       },
       {
-        "cell": "infill/fdm-process",
-        "total": 5,
-        "recent": 4,
-        "recent_share": 0.8
-      },
-      {
         "cell": "print-farm/dfam",
         "total": 4,
         "recent": 3,
         "recent_share": 0.75
-      },
-      {
-        "cell": "polymer-materials/fdm-process",
-        "total": 5,
-        "recent": 3,
-        "recent_share": 0.6
-      },
-      {
-        "cell": "lattice-design/lattice-design",
-        "total": 5,
-        "recent": 3,
-        "recent_share": 0.6
       },
       {
         "cell": "printers/calibration",

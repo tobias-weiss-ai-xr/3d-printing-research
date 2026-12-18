@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
 **Generated:** 2026-12-18  
-**Window:** since 2025-12 — 2104 of 6174 papers
+**Window:** since 2025-12 — 2099 of 6167 papers
 
 ## 🔥 Keyword Bursts
 
@@ -10,9 +10,9 @@
 | calibration | 125 | 250 | 1.5× |
 | layer adhesion | 53 | 112 | 1.4× |
 | toolpath | 51 | 107 | 1.4× |
-| infill | 267 | 777 | 1.0× |
-| additive manufacturing | 854 | 2857 | 0.9× |
-| lattice | 218 | 821 | 0.8× |
+| infill | 264 | 773 | 1.0× |
+| additive manufacturing | 850 | 2853 | 0.9× |
+| lattice | 217 | 820 | 0.8× |
 | topology optimization | 142 | 531 | 0.8× |
 
 ## 📈 Fastest-Growing Cells
@@ -28,11 +28,11 @@
 | `print-farm/fdm-process` | 2 | 2 | 100% |
 | `defects/tolerances` | 2 | 2 | 100% |
 | `defects/polymer-materials` | 1 | 1 | 100% |
+| `infill/fdm-process` | 2 | 2 | 100% |
 | `infill/polymer-materials` | 1 | 1 | 100% |
 | `toolpath/fdm-process` | 2 | 2 | 100% |
 | `toolpath/polymer-materials` | 1 | 1 | 100% |
 | `topology-optimization/topology-optimization` | 4 | 4 | 100% |
 | `topology-optimization/polymer-materials` | 3 | 3 | 100% |
-| `topology-optimization/composites` | 1 | 1 | 100% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.
