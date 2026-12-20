@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2026-12-20  
-**Corpus:** 6,188 papers across 9 categories
+**Corpus:** 6,181 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Processes | 3030 |
-| 2 | Materials & Filaments | 2008 |
+| 1 | Processes | 3029 |
+| 2 | Materials & Filaments | 2007 |
 | 3 | Part Quality & Strength | 422 |
-| 4 | Generative Design | 383 |
-| 5 | Slicing & Toolpath | 137 |
-| 6 | Print Farms & Automation | 127 |
+| 4 | Generative Design | 382 |
+| 5 | Slicing & Toolpath | 134 |
+| 6 | Print Farms & Automation | 126 |
 | 7 | Printers & Firmware | 44 |
 | 8 | Applications | 23 |
 
 **Time span:** 1968–2026 (median year 2019)
-**Dominant aspects:** FDM/FFF Process (2516), Polymers & Filaments (1777), SLA & DLP (394)
+**Dominant aspects:** FDM/FFF Process (2511), Polymers & Filaments (1777), SLA & DLP (394)
 
 ---
 
@@ -29,13 +29,13 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Print Farm | 127 | 74 | 29 | +155% | 58% | 6.2 |
+| Print Farm | 126 | 73 | 29 | +152% | 58% | 6.1 |
 | Printers | 44 | 20 | 10 | +100% | 46% | 1.7 |
-| Slicing | 137 | 53 | 35 | +51% | 39% | 4.4 |
-| Processes | 3030 | 1091 | 921 | +18% | 36% | 90.9 |
-| Materials | 2008 | 642 | 658 | -2% | 32% | 53.5 |
+| Slicing | 134 | 51 | 34 | +50% | 38% | 4.2 |
+| Processes | 3029 | 1091 | 921 | +18% | 36% | 90.9 |
+| Materials | 2007 | 641 | 658 | -3% | 32% | 53.4 |
 | Part Quality | 422 | 136 | 153 | -11% | 32% | 11.3 |
-| Generative Design | 383 | 96 | 129 | -26% | 25% | 8.0 |
+| Generative Design | 382 | 95 | 129 | -26% | 25% | 7.9 |
 | Applications | 23 | 4 | 9 | -56% | 17% | 0.3 |
 | Surveys | 14 | 2 | 7 | -71% | 14% | 0.2 |
 
@@ -61,7 +61,7 @@
 
 ### Processes (`processes`)
 
-**Corpus size:** 3030 papers
+**Corpus size:** 3029 papers
 
 **Recent papers:**
 
@@ -73,7 +73,7 @@
 
 ### Materials & Filaments (`materials`)
 
-**Corpus size:** 2008 papers
+**Corpus size:** 2007 papers
 
 **Recent papers:**
 
@@ -97,7 +97,7 @@
 
 ### Generative Design (`generative-design`)
 
-**Corpus size:** 383 papers
+**Corpus size:** 382 papers
 
 **Recent papers:**
 
@@ -109,7 +109,7 @@
 
 ### Slicing & Toolpath (`slicing`)
 
-**Corpus size:** 137 papers
+**Corpus size:** 134 papers
 
 **Recent papers:**
 
@@ -121,7 +121,7 @@
 
 ### Print Farms & Automation (`print-farm`)
 
-**Corpus size:** 127 papers
+**Corpus size:** 126 papers
 
 **Recent papers:**
 
