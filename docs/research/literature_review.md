@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-18  
-**Corpus:** 6,167 papers across 9 categories
+**Generated:** 2026-12-20  
+**Corpus:** 6,188 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Processes | 3023 |
-| 2 | Materials & Filaments | 2007 |
-| 3 | Part Quality & Strength | 420 |
-| 4 | Generative Design | 379 |
-| 5 | Slicing & Toolpath | 134 |
-| 6 | Print Farms & Automation | 124 |
-| 7 | Printers & Firmware | 43 |
+| 1 | Processes | 3030 |
+| 2 | Materials & Filaments | 2008 |
+| 3 | Part Quality & Strength | 422 |
+| 4 | Generative Design | 383 |
+| 5 | Slicing & Toolpath | 137 |
+| 6 | Print Farms & Automation | 127 |
+| 7 | Printers & Firmware | 44 |
 | 8 | Applications | 23 |
 
 **Time span:** 1968–2026 (median year 2019)
-**Dominant aspects:** FDM/FFF Process (2505), Polymers & Filaments (1773), SLA & DLP (393)
+**Dominant aspects:** FDM/FFF Process (2516), Polymers & Filaments (1777), SLA & DLP (394)
 
 ---
 
@@ -29,13 +29,13 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Print Farm | 124 | 71 | 29 | +145% | 57% | 5.9 |
-| Printers | 43 | 19 | 10 | +90% | 44% | 1.6 |
-| Slicing | 134 | 51 | 34 | +50% | 38% | 4.2 |
-| Processes | 3023 | 1085 | 921 | +18% | 36% | 90.4 |
-| Materials | 2007 | 641 | 658 | -3% | 32% | 53.4 |
-| Part Quality | 420 | 134 | 153 | -12% | 32% | 11.2 |
-| Generative Design | 379 | 92 | 129 | -29% | 24% | 7.7 |
+| Print Farm | 127 | 74 | 29 | +155% | 58% | 6.2 |
+| Printers | 44 | 20 | 10 | +100% | 46% | 1.7 |
+| Slicing | 137 | 53 | 35 | +51% | 39% | 4.4 |
+| Processes | 3030 | 1091 | 921 | +18% | 36% | 90.9 |
+| Materials | 2008 | 642 | 658 | -2% | 32% | 53.5 |
+| Part Quality | 422 | 136 | 153 | -11% | 32% | 11.3 |
+| Generative Design | 383 | 96 | 129 | -26% | 25% | 8.0 |
 | Applications | 23 | 4 | 9 | -56% | 17% | 0.3 |
 | Surveys | 14 | 2 | 7 | -71% | 14% | 0.2 |
 
@@ -47,12 +47,12 @@
 |------|--------:|
 | `applications/fdm-process` | 1 |
 | `part-quality/dfam` | 1 |
-| `print-farm/polymer-materials` | 1 |
 | `part-quality/supports` | 1 |
 | `part-quality/topology-optimization` | 1 |
 | `print-farm/lattice-design` | 1 |
 | `processes/dfam` | 1 |
 | `applications/dfam` | 1 |
+| `slicing/polymer-materials` | 1 |
 
 ---
 
@@ -61,7 +61,7 @@
 
 ### Processes (`processes`)
 
-**Corpus size:** 3023 papers
+**Corpus size:** 3030 papers
 
 **Recent papers:**
 
@@ -73,7 +73,7 @@
 
 ### Materials & Filaments (`materials`)
 
-**Corpus size:** 2007 papers
+**Corpus size:** 2008 papers
 
 **Recent papers:**
 
@@ -85,7 +85,7 @@
 
 ### Part Quality & Strength (`part-quality`)
 
-**Corpus size:** 420 papers
+**Corpus size:** 422 papers
 
 **Recent papers:**
 
@@ -97,7 +97,7 @@
 
 ### Generative Design (`generative-design`)
 
-**Corpus size:** 379 papers
+**Corpus size:** 383 papers
 
 **Recent papers:**
 
@@ -109,7 +109,7 @@
 
 ### Slicing & Toolpath (`slicing`)
 
-**Corpus size:** 134 papers
+**Corpus size:** 137 papers
 
 **Recent papers:**
 
@@ -121,7 +121,7 @@
 
 ### Print Farms & Automation (`print-farm`)
 
-**Corpus size:** 124 papers
+**Corpus size:** 127 papers
 
 **Recent papers:**
 
@@ -133,13 +133,13 @@
 
 ### Printers & Firmware (`printers`)
 
-**Corpus size:** 43 papers
+**Corpus size:** 44 papers
 
 **Recent papers:**
 
 - [2026-12] A Simulation Framework for Evaluating Deep-Sea Nodule Collection Using Digital Asset Decoupling — https://arxiv.org/abs/2612.05073
 - [2026-12] Supervise, Intervene, Improve: Interface Design for Human Oversight of Multiple Autonomous Robo — https://arxiv.org/abs/2612.02316
-- [2026-11] Taxonomy-Agnostic Neurosymbolic Grounding of Robot Kinematics — https://arxiv.org/abs/2611.13850
+- [2026-12] Development of a Web-Based Platform for Detecting and Classifying 3D Printing Defects Using Art — https://doi.org/10.5281/zenodo.25325489
 
 ---
 
