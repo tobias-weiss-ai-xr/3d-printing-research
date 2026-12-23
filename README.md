@@ -6,19 +6,19 @@ Bootstrap in progress.
 
 ## 📊 Corpus Statistics
 
-**6181 papers** across **9 categories**.  
+**6193 papers** across **9 categories**.  
 Sources: **arXiv** 424 (7%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| processes | **3029** | 1091 | ████████████ |
-| materials | **2007** | 641 | ████████░░░░ |
-| part-quality | **422** | 136 | ██░░░░░░░░░░ |
-| generative-design | **382** | 95 | ██░░░░░░░░░░ |
-| slicing | **134** | 51 | █░░░░░░░░░░░ |
-| print-farm | **126** | 73 | █░░░░░░░░░░░ |
+| processes | **3031** | 1092 | ████████████ |
+| materials | **2009** | 642 | ████████░░░░ |
+| part-quality | **423** | 137 | ██░░░░░░░░░░ |
+| generative-design | **385** | 98 | ██░░░░░░░░░░ |
+| slicing | **137** | 53 | █░░░░░░░░░░░ |
+| print-farm | **127** | 74 | █░░░░░░░░░░░ |
 | printers | **44** | 20 | █░░░░░░░░░░░ |
 | applications | **23** | 4 | █░░░░░░░░░░░ |
 | surveys | **14** | 2 | █░░░░░░░░░░░ |
@@ -34,21 +34,21 @@ Sources: **arXiv** 424 (7%).
 | 2018 | 2 | █░░░░░░░░░░░ |
 | 2019 | 1 | █░░░░░░░░░░░ |
 | 2023 | 449 | ███░░░░░░░░░ |
-| 2024 | 1809 | ███████████░ |
-| 2025 | 1955 | ████████████ |
-| 2026 | 1961 | ████████████ |
+| 2024 | 1811 | ███████████░ |
+| 2025 | 1957 | ████████████ |
+| 2026 | 1969 | ████████████ |
 
 ### Momentum (hottest categories)
 
 | Category | Total | Rate | Recent | Score |
 |----------|-------|------|--------|-------|
-| Print Farm | 126 | 6.1/mo | 58% | 210 |
+| Print Farm | 127 | 6.2/mo | 58% | 214 |
 | Printers | 44 | 1.7/mo | 46% | 146 |
-| Slicing | 134 | 4.2/mo | 38% | 88 |
-| Processes | 3029 | 90.9/mo | 36% | 54 |
-| Materials | 2007 | 53.4/mo | 32% | 29 |
-| Part Quality | 422 | 11.3/mo | 32% | 21 |
-| Generative Design | 382 | 7.9/mo | 25% | -2 |
+| Slicing | 137 | 4.4/mo | 39% | 90 |
+| Processes | 3031 | 91.0/mo | 36% | 55 |
+| Materials | 2009 | 53.5/mo | 32% | 29 |
+| Part Quality | 423 | 11.4/mo | 32% | 22 |
+| Generative Design | 385 | 8.2/mo | 26% | 2 |
 | Applications | 23 | 0.3/mo | 17% | -38 |
 | Surveys | 14 | 0.2/mo | 14% | -57 |
 
@@ -59,10 +59,10 @@ Sources: **arXiv** 424 (7%).
 | calibration | 127 | 1.47 |
 | toolpath | 51 | 1.39 |
 | layer adhesion | 53 | 1.38 |
-| infill | 265 | 1.0 |
-| additive manufacturing | 857 | 0.88 |
-| topology optimization | 143 | 0.79 |
-| lattice | 219 | 0.78 |
+| infill | 268 | 1.01 |
+| additive manufacturing | 864 | 0.88 |
+| topology optimization | 144 | 0.79 |
+| lattice | 221 | 0.78 |
 
 ### Top venues
 

@@ -163596,3 +163596,358 @@ papers:
     raises ILSS by 40% before and 46% after annealing, though transfer requires a
     comparable thermal arrangement.'
   venue: Polymer Composites
+- title: 'ANÁLISE COMPARATIVA DOS FILAMENTOS PLA, ABS E PETG NA IMPRESSÃO 3D: PROPRIEDADES
+    E APLICAÇÕES EM SETORES QUE DEMANDAM AVANÇOS TECNOLÓGICOS'
+  date: 2024-12
+  url: https://doi.org/10.31692/ijm-pdvg.v4i2.122
+  category: materials
+  subcategory: fdm-process
+  authors:
+  - Brendha Cecília da Silva Sergio
+  - Letícia Suruagy Gadelha De Melo
+  - Marcos Antonio Souza do Nascimento Segundo
+  abstract: 3D printing, or additive manufacturing, has revolutionized various fields,
+    such as healthcare and engineering, through the production of customized parts
+    and reduction of material waste. This article aims to classify and analyze the
+    main types of filaments used in 3D printers, focusing on PLA (polylactic acid),
+    ABS (acrylonitrile butadiene styrene), and PETG (glycol-modified polyethylene
+    terephthalate). The investigation concentrates on the mechanical, thermal, and
+    chemical properties of these materials, which are widely used in FDM (Fused Deposition
+    Modeling) printers. The central hypothesis is that by understanding the characteristics
+    of the main filaments, it is possible to optimize the printing process and ensure
+    superior performance of the parts. The methodology adopted involves a comprehensive
+    integrative literature review, analyzing data from previous studies and practical
+    experiments. The results obtained indicate that PLA stands out for its biodegradability
+    and high tensile strength, making it suitable for prototypes, while ABS is preferred
+    in industrial and automotive applications due to its thermal and impact resistance.
+    PETG emerges as a versatile alternative, balancing chemical resistance and flexibility,
+    increasing its popularity in demanding environments. The research confirmed the
+    central hypothesis and highlighted the growing preference for PETG in industrial
+    applications, challenging the predominance of ABS. It is concluded that the choice
+    of the appropriate filament is crucial for success in 3D printing, and the integration
+    of sustainability principles and technological innovation can guide more informed
+    decisions in material selection. This work provides a solid foundation for professionals
+    and enthusiasts in the field, emphasizing the importance of critical analysis
+    in the choice of filaments and paving the way for future investigations into the
+    evolution of 3D printing.
+  venue: International Journal of Management - PDVG
+- title: Enhancing Acoustic Absorption Performance Through 3D-Printed Infill Designs
+    and Material Selection in Fused Filament Fabrication
+  date: 2026-09
+  url: https://doi.org/10.21872/annual2025_9065
+  category: materials
+  subcategory: fdm-process
+  authors:
+  - Unaffiliated
+  - Weijun Shen
+  - NA
+  abstract: This study explores the potential of Fused Filament Fabrication (FFF)
+    3D printing to enhance acoustic absorption performance by leveraging innovative
+    infill designs and material selection. Addressing a critical gap in current research,
+    this work examines how geometric configurations and material properties influence
+    sound absorption efficiency. Polylactic acid (PLA), acrylonitrile butadiene styrene
+    (ABS), and polyethylene terephthalate glycol (PETG) are utilized to evaluate the
+    acoustic performance of traditional infill patterns, including aligned rectilinear,
+    honeycomb, triangles, gyroid, and grid, alongside a novel Kresling Origami (KO)
+    structure. The results demonstrate that the KO pattern achieves superior sound
+    absorption compared to conventional patterns, with material properties playing
+    a significant role in performance variations across frequency ranges. PLA and
+    PETG exhibit promising acoustic properties, while ABS demonstrates potential in
+    specific configurations, highlighting the influence of material damping characteristics
+    and density. Design parameters such as infill density, cell size, and wall thickness
+    further influence the absorption performance, demonstrating the importance of
+    integrated design strategies. This research underscores the potential of 3D-printed
+    structures for customizable and sustainable noise management solutions. By enabling
+    precise control over internal geometries and material combinations, 3D printing
+    presents a unique opportunity to optimize acoustic absorption for various applications,
+    including environmental noise mitigation and soundproofing systems. Future work
+    will focus on refining geometric and material parameters and expanding the study
+    to include additional materials and larger frequency ranges, paving the way for
+    advanced, multi-functional acoustic absorbers tailored to specific needs.
+  venue: IISE Annual Conference & Expo
+- title: Computer vision for defect detection and source identification in additive
+    manufacturing
+  date: 2026-03
+  url: https://hdl.handle.net/2142/134582
+  category: part-quality
+  subcategory: defects
+  authors:
+  - Miles V. Bimrose
+  abstract: Additive manufacturing (AM) provides agile and distributed production
+    in modern supply chains; however, this flexibility introduces vulnerabilities
+    regarding quality control, process consistency, and supply chain security. As
+    manufacturing networks become more complex, there is a critical need for monitoring
+    technologies capable of validating part quality and authenticating the source
+    of components. This work presents deep learning computer vision frameworks designed
+    to detect hidden defects and identify latent machine-specific surface textures,
+    known as manufacturing fingerprints, across varying imaging modalities and data
+    constraints. To assess part quality, the research first develops a method for
+    detecting hidden defects using X-ray computed tomography (CT) and synthetic training
+    data. A Vision Transformer (ViT) is trained using 50,000 computer-generated images
+    and successfully identifies defects in 227 real experimental parts with over 90%
+    accuracy, demonstrating that synthetic data can generalize models to rare and
+    unseen manufacturing defects. In a second study, the research introduces a source
+    identification model that extracts the manufacturing fingerprint from high-resolution
+    part images to predict manufacturing origin. The fingerprinting model achieves
+    over 98% accuracy across a large dataset of 9,192 parts produced with 21 different
+    printers and four additive processes. The model demonstrates robust performance
+    with document scanner and smartphone images and generalizes successfully to predict
+    the source of unseen part geometries with as few as 10 parts per manufacturer.
+    To address the challenges of generalization and data scarcity in uncontrolled
+    environments, a Differential Patch Selection (DPS) module is integrated into the
+    fingerprinting architecture to isolate key textural features. Trained using a
+    custom robotic system which images parts from 132 unique angles, the method achieves
+    84% accuracy using only a single part per supplier. The model successfully generalizes
+    to novel part designs and arbitrary viewing angles, and demonstrates robustness
+    when applied to smartphone videos, indicating the applicability of AM fingerprinting
+    in inspection environments. Finally, to reduce the reliance on ground-truth labels,
+    the research introduces a model architecture using a self-supervised Vision Transformer
+    Masked Auto-Encoder (ViT-MAE) with Gaussian Mixture Model (GMM) clustering. The
+    framework excels in data-sparse scenarios, achieving an unsupervised F1 score
+    of 0.595 and a semi-supervised F1 score of 0.9 with minimal labeled data. The
+    architecture is capable of complex recognition tasks with novel classes and anomalies
+    including Open Set Recognition (OSR) and Generalized Category Discovery (GCD).
+    In addition to the printer of origin, the model identifies other fine-grained
+    manufacturing attributes such as the printer model, material, specific build,
+    and location of the part in the printer. The research establishes a comprehensive,
+    image-based deep learning framework for identifying both the source and anomalies
+    of manufactured parts, characterized by robust generalizability and data efficiency.
+    The models demonstrate the fine-grained recognition capabilities required to secure
+    distributed manufacturing supply chains against quality vulnerabilities without
+    relying on the cooperation of third-party suppliers.
+  venue: Illinois Digital Environment for Access to Learning and Scholarship (University
+    of Illinois at Urbana-Champaign)
+- title: Impact of infill pattern and line width on tensile strength of PLA FDM 3d
+    printing
+  date: 2025-01
+  url: https://doi.org/10.37373/tekno.v12i1.1221
+  category: slicing
+  subcategory: fdm-process
+  authors:
+  - Agus Hari Wahyudi
+  - Dini Cahyandari
+  - Slamet Saefudin
+  abstract: 'Mechanical properties of Fused Deposition Modelling (FDM) 3D-printed
+    products are a top priority in prosthesis manufacturing. Damage to 3D-printed
+    products is often caused by the low mechanical strength when subjected to loading.
+    Many parameters can influence the strength of the printed product during the process,
+    including the infill pattern and line width. The infill pattern and line width
+    serve as benchmarks for product quality, making it important to understand the
+    impact of printing parameters to achieve optimal product strength. This study
+    aims to analyze the mechanical properties of 3D-printed products through tensile
+    testing with variations in infill pattern and line width. The method used to determine
+    the mechanical properties is tensile testing. The tensile test samples were made
+    using a Creality Ender 3 Pro 3D printer. The printing parameters were varied with
+    three patterns: cubic, line, and triangle, as well as two infill line widths:
+    0.4 mm and 0.5 mm. The tensile test results showed significant differences in
+    the variations of infill pattern and line width. The highest tensile strength
+    was obtained with the line pattern and 0.5 mm line width, with an average tensile
+    strength of 28.85 MPa, while the lowest value was observed with the cubic pattern
+    and 0.4 mm line width, with an average of 27.63 MPa. These findings can serve
+    as a valuable reference in the printing of prosthetic products using FDM 3D printing'
+  venue: 'TEKNOSAINS: Jurnal Sains, Teknologi dan Informatika'
+- title: Comparative Mechanical Performance of FDM-Printed PETG and ABS at Different
+    Infill Percentages
+  date: 2025-12
+  url: https://doi.org/10.70935/y4n8aq82
+  category: slicing
+  subcategory: fdm-process
+  authors:
+  - Saeful Rofi Romadhon
+  - Baharudin Priwintoko
+  - Wahyu Hidayat
+  abstract: The use of Fused Deposition Modeling (FDM) in additive manufacturing requires
+    a material selection strategy that considers not only strength, but also the balance
+    between stiffness, ductility, toughness, and surface resistance. This study evaluates
+    the comparative mechanical performance of Acrylonitrile Butadiene Styrene (ABS)
+    and Polyethylene Terephthalate Glycol (PETG) at 25%, 50%, 75%, and 100% infill
+    using FDM printing and performance-map analysis. Specimens were designed according
+    to ASTM standards and printed using the same printer, hexagonal infill pattern,
+    print speed, and build orientation, while material-specific parameters such as
+    extrusion temperature, heated bed temperature, layer height, first-layer height,
+    enclosure, and cooling fan setting were adjusted according to ABS and PETG processing
+    requirements. Mechanical characterization included tensile, flexural, impact,
+    Shore D hardness, and density tests. The highest tensile strength was obtained
+    by PETG at 100% infill, reaching 40.74 MPa, while ABS at the same infill reached
+    38.72 MPa. PETG also showed the highest elongation at break of 16.16%, flexural
+    strength of 59.51 MPa, and impact strength of 0.053 J/mm². In contrast, ABS produced
+    the highest surface hardness, reaching 84.17 Shore D at 100% infill, compared
+    with 80.42 Shore D for PETG. The density values of both materials increased with
+    infill and became similar at 100% infill, namely 1.00 g/cm³. These findings confirm
+    a clear trade-off between strength, toughness, resilience, and hardness in FDM
+    materials. PETG offers a more balanced mechanical profile for applications that
+    require strength, deformation tolerance, and impact resistance, while ABS remains
+    relevant for applications that prioritize rigidity and surface hardness.
+  venue: Multidisciplinary Innovations and Research in Applied Engineering
+- title: The effect of infill structure modification on impact and flexural strength
+    of recycled PET filament in fused deposition modeling
+  date: 2026-10
+  url: https://doi.org/10.37373/jttm.v7i2.2278
+  category: slicing
+  subcategory: fdm-process
+  authors:
+  - Yasir Akmal
+  - Rahmat Doni Widodo
+  - Muhammad Irfan Nuryanta
+  abstract: This study investigated the effect of hexagonal, re-entrant, and chiral
+    infill structure modification on the impact and flexural strength of recycled
+    polyethylene terephthalate (PET) filament derived from waste plastic bottles in
+    the fused deposition modeling process. The increasing demand for sustainable materials
+    in additive manufacturing encouraged the reuse of plastic waste as an alternative
+    filament source. An experimental quantitative method was applied by producing
+    recycled polyethylene terephthalate filament and printing test specimens using
+    a three-dimensional printer in accordance with ASTM D256 for impact testing and
+    ASTM D790 for flexural testing. The results showed that the chiral infill pattern
+    produced the highest impact strength value of 0.00982J/mm², indicating superior
+    energy absorption capability under dynamic loading. In contrast, the hexagonal
+    pattern exhibited the lowest impact strength value of 0.00284J/mm². For flexural
+    performance, the unpatterned specimens achieved the highest flexural strength
+    of 14.84MPa, significantly surpassing the patterned specimens due to a larger
+    effective cross-sectional area. In contrast, the hexagonal pattern showed the
+    lowest flexural strength value of 2.16MPa. For the elastic modulus, the unpatterned
+    specimens reached the highest stiffness of 0.27GPa. Conversely, the hexagonal
+    pattern showed the lowest stiffness value of 0.028GPa. These findings affirm the
+    existence of a trade-off between dynamic toughness and static flexural strength
+    depending on the infill design. Therefore, the choice of infill should be adjusted
+    according to the intended mechanical applications of the printed component
+  venue: 'JTTM: Jurnal Terapan Teknik Mesin'
+- title: Modular cartridge-based low-volume platform for high-throughput screening
+    of photopolymer formulations for SLA/DLP 3D printing
+  date: 2026-12
+  url: https://doi.org/10.1016/j.ohx.2026.e00873
+  category: processes
+  subcategory: sla-dlp
+  authors:
+  - David Fernando Ramirez Bejarano
+  - Catalin Daniel Constantinescu
+  - Eric Besson
+  abstract: Early-stage photopolymer formulation development is limited by material
+    scarcity, high screening costs, and the inherent inefficiency of conventional
+    single-vat stereolithography (SLA) workflows. Standard bottom-up SLA/DLP printers
+    require a shared reservoir and are therefore poorly suited to parallel screening
+    when each formulation is available only in millilitre-scale quantities. Here we
+    present an open, modular multi-cartridge platform that converts a commercial Formlabs
+    Form~4 printer into a parallel isolated screening system without modification
+    of the printer itself. The standard build platform is replaced by a carrier bearing
+    eight fixed, miniaturised build surfaces, and the resin tank by two removable
+    four-reservoir cartridge modules, each equipped with an independent FEP optical
+    interface, yielding eight independently sealed screening positions. Up to eight
+    distinct formulations can be printed simultaneously under matched exposure conditions,
+    at 1--10~mL per formulation, well below the $\sim$250~mL minimum of the standard
+    tank. Benchmark validation demonstrates equivalent printability in the standard
+    single-tank and cartridge-based configurations, with all mean dimensions within
+    1.0\% of nominal. The platform is in active use for parallel screening of multiple
+    formulations, with detailed results to be reported separately. All design files
+    are released under CERN-OHL-S~v2 at \href{https://doi.org/10.5281/zenodo.19552372}{doi:10.5281/zenodo.19552372}.
+  venue: HardwareX
+- title: An adaptive additive manufacturing filter for self-supporting multiscale
+    topology optimization
+  date: 2026-12
+  url: https://doi.org/10.1007/s00158-026-04468-7
+  category: generative-design
+  subcategory: topology-optimization
+  authors:
+  - Zhihui Liu
+  - Bin Niu
+  abstract: ''
+  venue: Structural and Multidisciplinary Optimization
+- title: Mechanical Enhancement of Lattice Structures and Multimaterial Interfaces
+    in Additive Manufacturing
+  date: 2026-01
+  url: https://hdl.handle.net/1854/LU-01M3SB1DWZX0J9E9Z0MNSXN2EB
+  category: generative-design
+  subcategory: lattice-design
+  authors:
+  - Laia Farràs-Tasias
+  abstract: 3D-printen heeft de manier waarop producten worden ontworpen en vervaardigd
+    ingrijpend veranderd. Het maakt mogelijk om complexe, lichte en maatgemaakte onderdelen
+    te produceren voor toepassingen variërend van luchtvaart en gezondheidszorg tot
+    consumentengoederen. Toch berust het vervaardigen van hoogwaardige onderdelen
+    nog op trial-and-error, waardoor het proces inefficiënt en moeilijk voorspelbaar
+    blijft. Bovendien falen onderdelen die uit meerdere materialen bestaan op overgang
+    tussen die materialen, wat toepassing in geavanceerde systemen beperkt. Dit doctoraatsonderzoek
+    pakt beide uitdagingen aan. Ten eerste wordt een systematische methode ontwikkeld
+    om 3D-printinstellingen te optimaliseren door het stromingsgedrag van materialen
+    tijdens het printen te koppelen aan de uiteindelijke mechanische prestaties van
+    geprinte structuren. Hierdoor wordt de noodzaak voor tijdrovende en kostbare experimenten
+    verminderd en kunnen ingenieurs efficiënter beter presterende componenten ontwerpen.
+    De methode werd aangetoond in toepassingen zoals flexibele structuren voor aanpasbare
+    vliegtuigvleugels en gepersonaliseerde schoenzolen. Ten tweede verbetert dit onderzoek
+    de sterkte van multimateriaal 3D-geprinte onderdelen door nieuwe interfaceontwerpen
+    te ontwikkelen die materialen mechanisch met elkaar verankeren op verschillende
+    lengteschalen. Deze ontwerpen verminderen aanzienlijk het risico dat materialen
+    van elkaar loskomen. Door 3D-printen voorspelbaarder, efficiënter en betrouwbaarder
+    te maken, draagt dit onderzoek bij aan de bredere toepassing van geavanceerde
+    productietechnologieën in toekomstige technische en industriële toepassingen.
+  venue: Ghent University Academic Bibliography (Ghent University)
+- title: Mechanical performance of bone-inspired stochastic lattice structures against
+    regular lattice structures in additive manufacturing
+  date: 2026-12
+  url: https://doi.org/10.1007/s40430-026-07227-3
+  category: generative-design
+  subcategory: lattice-design
+  authors:
+  - A. Sivanand
+  - B. Navin Kumar
+  - T. Sathish
+  abstract: ''
+  venue: Journal of the Brazilian Society of Mechanical Sciences and Engineering
+- title: An AI-Driven Interactive Framework for Enhancing Additive Manufacturing in
+    Construction
+  date: 2026-12
+  url: https://doi.org/10.21872/annual2026_16342
+  category: print-farm
+  subcategory: toolpath
+  authors:
+  - Abhinav Dhakal
+  - Yue Zhao
+  - Jun Wang
+  abstract: Driven by advances in digital technologies, the construction industry
+    has adopted innovative approaches to improve productivity, precision, and sustainability.
+    Among these innovations, additive manufacturing (AM) has brought automation and
+    customization to the construction industry. However, modifying three-dimensional
+    models for existing 3D printing systems often require advanced modeling or programming
+    skills, creating barriers for the construction workforce with limited technical
+    expertise in AM technologies. This study develops an AI-driven interactive framework
+    that automates AM for construction users with limited experience. The overarching
+    goal is to investigate the framework’s feasibility and efficiency and to examine
+    how it can improve interaction and automation in AM for construction. This framework
+    includes an interactive module that allows users to issue voice and text commands
+    to perform model modifications, adjusting design dimensions, resizing, removing,
+    or adding openings, followed by the automated generation of Slicer files and G-code.
+    OpenAI was integrated into the framework to evaluate backend performance, with
+    an evaluation module assessing system feasibility through command recognition
+    accuracy, model modification precision, and system process latency. A preliminary
+    test of this framework was conducted, collecting a total of 116 commands from
+    7 participants. Results demonstrated that this framework enabled non-expert users
+    to modify BIM models in AM workflows through natural language interaction, achieving
+    a 78.7% first-pass accuracy, an 88.9% adjusted success rate, and an average system
+    latency of 12.1 seconds. This study contributes an interactive framework to improve
+    accessibility, intelligence, and user-friendliness for the construction workforce,
+    supporting broader adoption of AM and workforce development in construction.
+  venue: IISE Annual Conference & Expo
+- title: Pengaruh Pasca-Pemrosesan Annealing Terhadap Sifat Mekanis Polimer Hasil
+    Cetak 3D Fused Deposition Modeling (FDM)
+  date: 2024-02
+  url: https://doi.org/10.70746/jstunsada.v13i2.463
+  category: processes
+  subcategory: fdm-process
+  authors:
+  - Juan Pratama
+  abstract: Nowadays, 3-dimensional (3D) printing technology using the Fused Deposition
+    Modeling (FDM) type for processing polymer materials is widely known and used
+    because of its capability to produce products with complex shapes. Even though
+    they have many advantages, FDM 3D printed products also have several disadvantages,
+    where low mechanical properties are one of the main weaknesses of FDM 3D printed
+    products caused by the non-uniform cooling process in the FDM 3D printed polymer
+    material. In this research, post-processing annealing was carried out to determine
+    the effect of reheating and uniform cooling on the mechanical properties of polylactic
+    acid (PLA) 3D printed FDM results. The specimens were printed by varying the raster
+    angle in the print parameters. Then, 3 variations of annealing temperature were
+    used, i.e., 80, 120, and 150 °C. The research results show that post-processing
+    annealing does not have a significant effect on the tensile strength, elongation,
+    and elastic modulus of 3D FDM printed PLA, regardless of the raster angle used.
+    In the end, this research can confirm one of the previous findings that post-processing
+    annealing is a less effective method for improving the mechanical properties of
+    FDM 3D printed products, especially PLA.
+  venue: Jurnal Sains & Teknologi Fakultas Teknik Universitas Darma Persada
