@@ -187019,3 +187019,127 @@ papers:
     these audiences and will be engaging for any reader with an interest in the subject
     matter.
   venue: Routledge eBooks
+- title: Analyzing and optimizing fused deposition modeling parameters for dimensional
+    accuracy of microturbine impellers
+  date: 2025-01
+  url: https://doi.org/10.1177/25165984241307129
+  category: processes
+  subcategory: fdm-process
+  authors:
+  - Shrikrishna Pawar
+  - Dhananjay R. Dolas
+  abstract: Additive manufacturing (AM) processes are gaining widespread applications
+    due to their ability to produce complex parts with reduced lead times. Fused deposition
+    modeling (FDM), a promising AM process, demands precise control over its process
+    parameters to optimize the performance. This article investigates the impact of
+    FDM process parameters on dimensional accuracy of a microturbine impeller used
+    in an organic rankine cycle (ORC). A full factorial design was employed to analyze
+    the impact of FDM parameters including layer thickness, infill density, and infill
+    angle. Dimensions of the impeller were measured using a coordinate measuring machine
+    (CMM), and these experimental results were further used to establish the relationship
+    between process parameters and dimensional accuracy. The adequacy of a developed
+    predictive quadratic regression model was verified through analysis of variance
+    (ANOVA). Individual and interaction effects of selected parameters were identified
+    and discussed. The analysis revealed that layer thickness is significantly impacting
+    the dimensional accuracy. Further, response surface methodology (RSM) was used
+    to optimize the FDM process for enhanced dimensional accuracy. This study presents
+    a significant method to enhance the adoption of the FDM process for manufacturing
+    complex and functional parts.
+  venue: Journal of Micromanufacturing
+- title: Empirical Mechanical Property Characterization and Anisotropic Tensile Fracture
+    Analysis of FDM-Fabricated PLA, PETG, and ABS Polymers Under Varied Infill Densities
+  date: 2024-10
+  url: https://doi.org/10.64751/ajaccm.2024.v4.n4.1098
+  category: materials
+  subcategory: fdm-process
+  authors:
+  - Alla Satish
+  - Lakavath Saideswar
+  - Madhu Pavani Godhumala
+  abstract: Fused Deposition Modelling (FDM) has transitioned from rapid prototyping
+    to end-use industrial component fabrication. However, intrinsic interlayer anisotropy,
+    mesostructural porosity and filament chemistry govern the mechanical integrity
+    of 3D-printed parts. This investigation delivers a statistically controlled comparative
+    experimental study evaluating the mechanical behavior of Polylactic Acid (PLA),
+    Polyethylene Terephthalate Glycol (PETG), and Acrylonitrile Butadiene Styrene
+    (ABS). Standardized ASTM D638 Type IV tensile specimens were fabricated across
+    three infill densities (40%, 70%, and 100%) utilizing a grid raster configuration
+    under tightly controlled thermal print parameters. Experimental uniaxial tensile
+    testing reveals that 100% infill PLA demonstrates the highest Ultimate Tensile
+    Strength (UTS) at 62.4 MPa with an elastic modulus of 3.52 GPa, yet exhibits brittle
+    failure with low elongation at break (4.5%). Conversely, PETG displays superior
+    ductile toughness, sustaining a UTS of 51.8 MPa and extending to 7.5% elongation
+    without sudden cleavage. ABS achieves 42.1 MPa tensile strength while outperforming
+    all materials in impact resilience and elevated heat deflection. Fractographic
+    analysis links these responses to interlayer diffusion bonding quality, and the
+    empirical findings provide quantitative design guidelines for structural component
+    fabrication in aerospace, automotive, and industrial tooling.
+  venue: American Journal of AI Cyber Computing Management
+- title: 'Coupled slicing-toolpath optimization for 3D concrete printing: Eulerian-graph-guided
+    soft actor-critic framework'
+  date: 2026-12
+  url: https://doi.org/10.1016/j.autcon.2026.107448
+  category: slicing
+  subcategory: toolpath
+  authors:
+  - Liping Lv
+  - Zongfang Ma
+  - Jiazhe Chen
+  abstract: ''
+  venue: Automation in Construction
+- title: Ultra-low Two-Photon Polymerization Threshold Titanocene-Doped Resin with
+    In Situ Real-Time Monitoring via Optical Diffraction
+  date: 2026-12
+  url: https://doi.org/10.1021/acsomega.6c11496
+  category: print-farm
+  subcategory: post-processing
+  authors:
+  - Natthanan Olanchantarothai
+  - Napon Po-ngarm
+  - Nattanon Chaidet
+  abstract: Two-photon polymerization (TPP) enables sub-diffraction-limit 3D nanofabrication,
+    but the technique still encounters the materials’ bottleneck. Exploring commercially
+    viable photoinitiators with high two-photon absorption (TPA) would help lower
+    polymerization thresholds, increase availability of the technique by enabling
+    cheaper laser sources for TPP, and boost throughput via parallelization. This
+    work introduces and characterizes a new TPP photopolymer system based on a commercial
+    titanocene photoinitiator and dimethacrylate monomers with high TPA cross section
+    (428 GM) and a record-low polymerization threshold average intensity down to 10.28
+    kW/cm2. Furthermore, nonlinear refraction was characterized in detail, and self-defocusing
+    has been shown to distort the local intensity and alter the printing volume, which
+    is crucial but often overlooked for adaptive voxel size in recent grayscale lithography.
+    In addition, we introduced an in situ real-time diffraction-based monitoring method
+    that enables identification of the polymerization threshold, effective focal plane,
+    and structure dimensions, providing a simple means to optimize fabrication parameters
+    without additional components or post-processing.
+  venue: ACS Omega
+- title: Shear capacity of additive-manufactured stainless-steel single-lap bolted
+    connections
+  date: 2024-10
+  url: https://doi.org/10.12989/scs.2024.53.2.227
+  category: print-farm
+  subcategory: polymer-materials
+  authors:
+  - Zhengyi Kong
+  - Ningning Hu
+  - Ya Wen Jin
+  abstract: 'Advancements in additive manufacturing technology, notably for its efficiency,
+    accuracy, automation, and streamlined procedures, are increasingly relevant in
+    civil engineering. This study evaluates the mechanical properties of 316L stainless
+    steel bolted connections fabricated using Powder Bed Fusion (PBF) additive manufacturing.
+    Eleven single-lap bolted connection specimens were tested under monotonic loading
+    to assess the influence of various factors, including plate thickness, manufacturing
+    direction, bolt end and edge distances, and bolt quantity, on the connections''
+    anti-sliding and shear capacities. Material tests conducted prior to the connection
+    tests revealed that PBF-manufactured stainless steel plates possess higher yield
+    and ultimate strength, as well as greater elongation capacity, compared to traditional
+    stainless steel plates. The connection tests indicated that the anti-sliding coefficient
+    values range from 0.348 to 0.698, aligning with current standards for stainless
+    steel bolted connections. Three distinct failure modes were identified: net section
+    failure in the stainless-steel plate, bolt shear failure, and plate shear failure.
+    It was determined that existing standards for anti-sliding capacity may not be
+    entirely applicable to PBFmanufactured connections. Therefore, a modified model
+    for the anti-sliding capacity of these connections is proposed. Additionally,
+    a more accurate formula for calculating their shear capacity, which addresses
+    the oversight of friction forces in current standards, is introduced.'
+  venue: Steel and Composite Structures

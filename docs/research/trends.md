@@ -1,19 +1,19 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-23  
-**Window:** since 2025-12 — 2122 of 6193 papers
+**Generated:** 2026-12-30  
+**Window:** since 2025-12 — 2891 of 7013 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
-| calibration | 127 | 252 | 1.5× |
-| layer adhesion | 53 | 112 | 1.4× |
-| toolpath | 51 | 107 | 1.4× |
-| infill | 268 | 778 | 1.0× |
-| additive manufacturing | 864 | 2868 | 0.9× |
-| lattice | 221 | 824 | 0.8× |
-| topology optimization | 144 | 533 | 0.8× |
+| calibration | 139 | 264 | 1.3× |
+| toolpath | 61 | 117 | 1.3× |
+| layer adhesion | 61 | 120 | 1.2× |
+| additive manufacturing | 1159 | 3174 | 0.9× |
+| lattice | 358 | 966 | 0.9× |
+| infill | 311 | 826 | 0.9× |
+| topology optimization | 199 | 589 | 0.8× |
 
 ## 📈 Fastest-Growing Cells
 
@@ -31,7 +31,7 @@
 | `generative-design/composites` | 1 | 1 | 100% |
 | `generative-design/post-processing` | 1 | 1 | 100% |
 | `part-quality/quality-control` | 1 | 1 | 100% |
-| `print-farm/post-processing` | 1 | 1 | 100% |
+| `print-farm/post-processing` | 2 | 2 | 100% |
 | `printers/fdm-process` | 1 | 1 | 100% |
 | `print-farm/toolpath` | 1 | 1 | 100% |
 
