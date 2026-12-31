@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-30  
-**Corpus:** 7,013 papers across 26 categories
+**Generated:** 2026-12-31  
+**Corpus:** 7,015 papers across 26 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -13,15 +13,15 @@
 |------|----------|--------|
 | 1 | Processes | 3032 |
 | 2 | Materials & Filaments | 2010 |
-| 3 | Part Quality & Strength | 423 |
+| 3 | Part Quality & Strength | 424 |
 | 4 | Generative Design | 385 |
 | 5 | FDM/FFF Process | 195 |
 | 6 | Slicing & Toolpath | 138 |
-| 7 | Surveys | 130 |
-| 8 | Lattice & Cellular | 130 |
+| 7 | Print Farms & Automation | 130 |
+| 8 | Surveys | 130 |
 
 **Time span:** 1968–2026 (median year 2019)
-**Dominant aspects:** FDM/FFF Process (2813), Polymers & Filaments (2042), SLA & DLP (448)
+**Dominant aspects:** FDM/FFF Process (2813), Polymers & Filaments (2043), SLA & DLP (448)
 
 ---
 
@@ -37,7 +37,7 @@
 | Composites | 56 | 54 | 2 | +2600% | 96% | 4.5 |
 | Defects | 46 | 44 | 2 | +2100% | 96% | 3.7 |
 | Infill | 19 | 17 | 2 | +750% | 90% | 1.4 |
-| Print Farm | 129 | 75 | 29 | +159% | 58% | 6.2 |
+| Print Farm | 130 | 75 | 30 | +150% | 58% | 6.2 |
 | Printers | 44 | 20 | 10 | +100% | 46% | 1.7 |
 | Calibration | 2 | 2 | 0 | — | 100% | 0.2 |
 | Post Processing | 1 | 1 | 0 | — | 100% | 0.1 |
@@ -88,7 +88,7 @@
 
 ### Part Quality & Strength (`part-quality`)
 
-**Corpus size:** 423 papers
+**Corpus size:** 424 papers
 
 **Recent papers:**
 
@@ -134,6 +134,18 @@
 
 ---
 
+### Print Farms & Automation (`print-farm`)
+
+**Corpus size:** 130 papers
+
+**Recent papers:**
+
+- [2026-12] Interaction-Aware Parking Spot Assignment for Automated Vehicle Fleets via Direct Policy Search — https://arxiv.org/abs/2612.02973
+- [2026-12] RONDO: Segment-Level Continuous Batching for Multi-Tenant Flow-VLA Serving — https://arxiv.org/abs/2612.00673
+- [2026-12] FSC-PPO: Multi-Agent Reinforcement Learning on ORCA Feasible Velocity Sets for Safe Navigation — https://arxiv.org/abs/2612.05478
+
+---
+
 ### Surveys (`survey`)
 
 **Corpus size:** 130 papers
@@ -155,18 +167,6 @@
 - [2026-12] Electrodeposition for Sustainable Water Treatment and Energy Applications — https://doi.org/10.1007/978-981-92-5924-3_8
 - [2026-12] Topology-dependent fatigue behaviour and damage tolerance of additively manufactured NiTi latti — https://doi.org/10.1016/j.tws.2026.116083
 - [2026-12] Additive manufacturing-assisted investment casting of aluminum alloy lattice structures: defect — https://doi.org/10.1108/rpj-05-2026-0291
-
----
-
-### Print Farms & Automation (`print-farm`)
-
-**Corpus size:** 129 papers
-
-**Recent papers:**
-
-- [2026-12] Interaction-Aware Parking Spot Assignment for Automated Vehicle Fleets via Direct Policy Search — https://arxiv.org/abs/2612.02973
-- [2026-12] RONDO: Segment-Level Continuous Batching for Multi-Tenant Flow-VLA Serving — https://arxiv.org/abs/2612.00673
-- [2026-12] FSC-PPO: Multi-Agent Reinforcement Learning on ORCA Feasible Velocity Sets for Safe Navigation — https://arxiv.org/abs/2612.05478
 
 ---
 

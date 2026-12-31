@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 7013,
+    "total_papers": 7015,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 26,
@@ -28,9 +28,9 @@
     "lattice-design": 130,
     "materials": 2010,
     "method": 4,
-    "part-quality": 423,
+    "part-quality": 424,
     "post-processing": 1,
-    "print-farm": 129,
+    "print-farm": 130,
     "printers": 44,
     "processes": 3032,
     "quality-control": 12,
@@ -58,9 +58,9 @@
     "maker-application": 15,
     "medical-application": 8,
     "non-agentic": 18,
-    "polymer-materials": 2042,
+    "polymer-materials": 2043,
     "post-processing": 158,
-    "quality-control": 85,
+    "quality-control": 86,
     "resin-materials": 18,
     "sla-dlp": 448,
     "strength": 35,
@@ -85,8 +85,8 @@
     "2022": 1,
     "2023": 453,
     "2024": 1825,
-    "2025": 1975,
-    "2026": 2737
+    "2025": 1976,
+    "2026": 2738
   },
   "by_cell": {
     "processes/fdm-process": 2493,
@@ -99,7 +99,7 @@
     "fdm-process/fdm-process": 162,
     "processes/post-processing": 137,
     "part-quality/tolerances": 91,
-    "print-farm/quality-control": 79,
+    "print-farm/quality-control": 80,
     "survey/polymer-materials": 62,
     "lattice-design/polymer-materials": 60,
     "slicing/infill": 58,
@@ -159,6 +159,7 @@
     "quality-control/sla-dlp": 4,
     "method/agentic": 4,
     "generative-design/dfam": 3,
+    "part-quality/polymer-materials": 3,
     "survey/defects": 3,
     "survey/supports": 3,
     "fleet-management/supports": 3,
@@ -166,7 +167,6 @@
     "sla-dlp/post-processing": 3,
     "print-farm/defects": 2,
     "print-farm/topology-optimization": 2,
-    "part-quality/polymer-materials": 2,
     "print-farm/post-processing": 2,
     "fdm-process/kinematics": 2,
     "fdm-process/maker-application": 2,
@@ -250,7 +250,7 @@
     },
     {
       "keyword": "additive manufacturing",
-      "papers": 1159
+      "papers": 1160
     },
     {
       "keyword": "topology optimization",
@@ -349,13 +349,13 @@
     {
       "id": "print-farm",
       "name": "Print Farm",
-      "total": 129,
+      "total": 130,
       "recent": 75,
-      "prior": 29,
-      "growth_pct": 158.6,
-      "recent_share": 0.581,
+      "prior": 30,
+      "growth_pct": 150.0,
+      "recent_share": 0.577,
       "papers_per_month": 6.2,
-      "score": 216.7
+      "score": 207.7
     },
     {
       "id": "printers",
@@ -481,13 +481,13 @@
     {
       "id": "part-quality",
       "name": "Part Quality",
-      "total": 423,
-      "recent": 137,
+      "total": 424,
+      "recent": 138,
       "prior": 153,
-      "growth_pct": -10.5,
-      "recent_share": 0.324,
-      "papers_per_month": 11.4,
-      "score": 21.9
+      "growth_pct": -9.8,
+      "recent_share": 0.325,
+      "papers_per_month": 11.5,
+      "score": 22.7
     },
     {
       "id": "generative-design",
@@ -614,7 +614,7 @@
       "2023": 21,
       "2024": 119,
       "2025": 162,
-      "2026": 121
+      "2026": 122
     },
     "post-processing": {
       "2026": 1
@@ -622,7 +622,7 @@
     "print-farm": {
       "2023": 2,
       "2024": 23,
-      "2025": 30,
+      "2025": 31,
       "2026": 74
     },
     "printers": {
@@ -709,7 +709,7 @@
       "recent": 311,
       "total": 826,
       "burst_score": 0.91,
-      "recent_share": 0.1076
+      "recent_share": 0.1075
     },
     {
       "keyword": "lattice",
@@ -720,10 +720,10 @@
     },
     {
       "keyword": "additive manufacturing",
-      "recent": 1159,
-      "total": 3174,
+      "recent": 1160,
+      "total": 3176,
       "burst_score": 0.89,
-      "recent_share": 0.4009
+      "recent_share": 0.4011
     },
     {
       "keyword": "topology optimization",
@@ -735,8 +735,8 @@
   ],
   "source_breakdown": {
     "arxiv": 586,
-    "doi": 6156,
-    "other": 271
+    "doi": 6157,
+    "other": 272
   },
   "venues": [
     {

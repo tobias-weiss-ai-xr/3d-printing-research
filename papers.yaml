@@ -187143,3 +187143,60 @@ papers:
     a more accurate formula for calculating their shear capacity, which addresses
     the oversight of friction forces in current standards, is introduced.'
   venue: Steel and Composite Structures
+- title: 'Anomaly Detection for Additive Manufacturing with Antenna-Based Embedding
+    Sensors: An Explainable, Instructive Learning Framework'
+  date: 2026-06
+  url: https://doi.org/10.1109/isie67414.2026.11838492
+  category: part-quality
+  subcategory: polymer-materials
+  authors:
+  - Wenkai Tan
+  - Jayaprakash B. Shivakumar
+  - Rishikesh Srinivasaraghavan Govindarajan
+  abstract: Deep learning models have demonstrated pattern recognition capabilities
+    in additive manufacturing defect detection, yet their reliance on labeled defect
+    data and opaque decision boundaries hinder deployment in quality-critical production
+    environments. To address this issue, we propose a zero-bias neural framework where
+    deep networks provide latent feature extraction while geometric statistical constraints
+    ensure interpretable anomaly detection, advancing trustworthy manufacturing intelligence.
+    The framework formalizes anomaly detection by computing cosine similarity between
+    latent features and learned class templates in a zero-bias layer, then applying
+    Mahalanobis distance thresholds to quantify deviations from normal distributions,
+    thereby establishing verifiable statistical decision boundaries with geometric
+    interpretability anchored to frequency-domain antenna signal characteristics.
+    We demonstrate that the framework enables threshold-based sensitivity adjustment
+    without retraining and supports visual latent space analysis for transparent reasoning,
+    operating exclusively on normal-class sensor data without requiring defect labels.
+  venue: IEEE International Symposium on Industrial Electronics (ISIE)
+- title: Smart Manufacturing, Digital Twins, and Advanced Additive Technologies for
+    Next-Generation Engineering Systems
+  date: 2025-01
+  url: https://bluemarkpublishers.com/index.php/RJIEE/article/view/1062
+  category: print-farm
+  subcategory: quality-control
+  authors:
+  - Felder Donald
+  abstract: The advent of Industry 4.0 is changing the way that manufacturing is done,
+    turning traditional manufacturing into intelligent, connected and data-driven
+    engineering environments. This review discusses the convergence of smart manufacturing,
+    the digital twin, the advanced additive manufacturing and the computational aspects
+    for next generation engineering systems. By combining cyber physical systems,
+    Industrial Internet of Things, cloud and edge computing, automation, robotics,
+    and advanced analytics, smart manufacturing provides enhanced production visibility,
+    efficiency, quality, and flexibility. Digital twins represent a virtual, dynamic
+    counterpart of physical assets, processes and systems, allowing for real-time
+    monitoring, predictive maintenance, simulation, optimization and lifecycle management.
+    Advanced additive manufacturing contributes to this transition by providing digitally
+    controlled fabrication, in situ monitoring, hybrid manufacturing, rapid prototyping
+    and closed loop process control. Under complex and uncertain operating conditions,
+    reliable prediction and adaptive decision making are enabled by computational
+    frameworks which integrate data fusion, machine learning, surrogate modeling,
+    uncertainty quantification, and model predictive control. The review also emphasizes
+    the need for digital twin architectures, interoperability, unified data environments,
+    governance and cybersecurity, validation and standardization for scalability in
+    the industrial world. Huge data challenges, computing power, model trustworthiness,
+    legacy system integration, cyber security risks and staff adaptation are all great
+    hurdles. The future research should focus on trustworthy artificial intelligence,
+    uncertainty aware digital twins, multimodal sensing, adaptive online simulation,
+    standardized frameworks, and approaches based on human-centred Industry 5.
+  venue: 'RePEc: Research Papers in Economics'

@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-30  
-**Window:** since 2025-12 — 2891 of 7013 papers
+**Generated:** 2026-12-31  
+**Window:** since 2025-12 — 2892 of 7015 papers
 
 ## 🔥 Keyword Bursts
 
@@ -10,7 +10,7 @@
 | calibration | 139 | 264 | 1.3× |
 | toolpath | 61 | 117 | 1.3× |
 | layer adhesion | 61 | 120 | 1.2× |
-| additive manufacturing | 1159 | 3174 | 0.9× |
+| additive manufacturing | 1160 | 3176 | 0.9× |
 | lattice | 358 | 966 | 0.9× |
 | infill | 311 | 826 | 0.9× |
 | topology optimization | 199 | 589 | 0.8× |
@@ -25,7 +25,7 @@
 | `processes/dfam` | 1 | 1 | 100% |
 | `applications/dfam` | 1 | 1 | 100% |
 | `print-farm/fdm-process` | 4 | 4 | 100% |
-| `part-quality/polymer-materials` | 2 | 2 | 100% |
+| `part-quality/polymer-materials` | 3 | 3 | 100% |
 | `slicing/polymer-materials` | 1 | 1 | 100% |
 | `generative-design/polymer-materials` | 5 | 5 | 100% |
 | `generative-design/composites` | 1 | 1 | 100% |

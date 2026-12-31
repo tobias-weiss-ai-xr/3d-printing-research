@@ -275,23 +275,23 @@
   {
    "id": "part-quality",
    "name": "Part Quality & Strength",
-   "count": 423,
+   "count": 424,
    "trajectory": {
     "2023": 21,
     "2024": 119,
     "2025": 162,
-    "2026": 121
+    "2026": 122
    },
    "momentum": {
     "id": "part-quality",
     "name": "Part Quality",
-    "total": 423,
-    "recent": 137,
+    "total": 424,
+    "recent": 138,
     "prior": 153,
-    "growth_pct": -10.5,
-    "recent_share": 0.324,
-    "papers_per_month": 11.4,
-    "score": 21.9
+    "growth_pct": -9.8,
+    "recent_share": 0.325,
+    "papers_per_month": 11.5,
+    "score": 22.7
    }
   },
   {
@@ -316,23 +316,23 @@
   {
    "id": "print-farm",
    "name": "Print Farms & Automation",
-   "count": 129,
+   "count": 130,
    "trajectory": {
     "2023": 2,
     "2024": 23,
-    "2025": 30,
+    "2025": 31,
     "2026": 74
    },
    "momentum": {
     "id": "print-farm",
     "name": "Print Farm",
-    "total": 129,
+    "total": 130,
     "recent": 75,
-    "prior": 29,
-    "growth_pct": 158.6,
-    "recent_share": 0.581,
+    "prior": 30,
+    "growth_pct": 150.0,
+    "recent_share": 0.577,
     "papers_per_month": 6.2,
-    "score": 216.7
+    "score": 207.7
    }
   },
   {
@@ -631,7 +631,7 @@
   {
    "id": "polymer-materials",
    "name": "Polymers & Filaments",
-   "count": 2042
+   "count": 2043
   },
   {
    "id": "post-processing",
@@ -641,7 +641,7 @@
   {
    "id": "quality-control",
    "name": "Quality Control",
-   "count": 85
+   "count": 86
   },
   {
    "id": "resin-materials",
@@ -13102,6 +13102,11 @@
   ],
   [
    "2025-01",
+   "print-farm",
+   "quality-control"
+  ],
+  [
+   "2025-01",
    "printers",
    "calibration"
   ],
@@ -26448,6 +26453,11 @@
   [
    "2026-06",
    "part-quality",
+   "polymer-materials"
+  ],
+  [
+   "2026-06",
+   "part-quality",
    "strength"
   ],
   [
@@ -35835,7 +35845,7 @@
    "recent": 311,
    "total": 826,
    "burst_score": 0.91,
-   "recent_share": 0.1076
+   "recent_share": 0.1075
   },
   {
    "keyword": "lattice",
@@ -35846,10 +35856,10 @@
   },
   {
    "keyword": "additive manufacturing",
-   "recent": 1159,
-   "total": 3174,
+   "recent": 1160,
+   "total": 3176,
    "burst_score": 0.89,
-   "recent_share": 0.4009
+   "recent_share": 0.4011
   },
   {
    "keyword": "topology optimization",

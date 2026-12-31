@@ -6,7 +6,7 @@ Bootstrap in progress.
 
 ## 📊 Corpus Statistics
 
-**7013 papers** across **26 categories**.  
+**7015 papers** across **26 categories**.  
 Sources: **arXiv** 586 (8%).  
 
 ### Top categories
@@ -15,13 +15,13 @@ Sources: **arXiv** 586 (8%).
 |----------|--------|--------|-|
 | processes | **3032** | 1092 | ████████████ |
 | materials | **2010** | 642 | ████████░░░░ |
-| part-quality | **423** | 137 | ██░░░░░░░░░░ |
+| part-quality | **424** | 138 | ██░░░░░░░░░░ |
 | generative-design | **385** | 98 | ██░░░░░░░░░░ |
 | fdm-process | **195** | 191 | █░░░░░░░░░░░ |
 | slicing | **138** | 54 | █░░░░░░░░░░░ |
 | lattice-design | **130** | 125 | █░░░░░░░░░░░ |
+| print-farm | **130** | 75 | █░░░░░░░░░░░ |
 | survey | **130** | 122 | █░░░░░░░░░░░ |
-| print-farm | **129** | 75 | █░░░░░░░░░░░ |
 | topology-optimization | **104** | 102 | █░░░░░░░░░░░ |
 | composites | **56** | 54 | █░░░░░░░░░░░ |
 | fleet-management | **52** | 51 | █░░░░░░░░░░░ |
@@ -58,8 +58,8 @@ Sources: **arXiv** 586 (8%).
 | 2022 | 1 | █░░░░░░░░░░░ |
 | 2023 | 453 | ██░░░░░░░░░░ |
 | 2024 | 1825 | ████████░░░░ |
-| 2025 | 1975 | █████████░░░ |
-| 2026 | 2737 | ████████████ |
+| 2025 | 1976 | █████████░░░ |
+| 2026 | 2738 | ████████████ |
 
 ### Momentum (hottest categories)
 
@@ -73,7 +73,7 @@ Sources: **arXiv** 586 (8%).
 | Composites | 56 | 4.5/mo | 96% | 2696 |
 | Defects | 46 | 3.7/mo | 96% | 2196 |
 | Infill | 19 | 1.4/mo | 90% | 840 |
-| Print Farm | 129 | 6.2/mo | 58% | 217 |
+| Print Farm | 130 | 6.2/mo | 58% | 208 |
 | Printers | 44 | 1.7/mo | 46% | 146 |
 | Calibration | 2 | 0.2/mo | 100% | 100 |
 | Post Processing | 1 | 0.1/mo | 100% | 100 |
@@ -85,7 +85,7 @@ Sources: **arXiv** 586 (8%).
 | Slicing | 138 | 4.5/mo | 39% | 93 |
 | Processes | 3032 | 91.0/mo | 36% | 54 |
 | Materials | 2010 | 53.5/mo | 32% | 29 |
-| Part Quality | 423 | 11.4/mo | 32% | 22 |
+| Part Quality | 424 | 11.5/mo | 32% | 23 |
 | Generative Design | 385 | 8.2/mo | 26% | 2 |
 | Applications | 23 | 0.3/mo | 17% | -38 |
 | Evaluation | 17 | 0.1/mo | 6% | -44 |
@@ -101,7 +101,7 @@ Sources: **arXiv** 586 (8%).
 | layer adhesion | 61 | 1.23 |
 | infill | 311 | 0.91 |
 | lattice | 358 | 0.9 |
-| additive manufacturing | 1159 | 0.89 |
+| additive manufacturing | 1160 | 0.89 |
 | topology optimization | 199 | 0.82 |
 
 ### Top venues
