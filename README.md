@@ -6,26 +6,26 @@ Bootstrap in progress.
 
 ## 📊 Corpus Statistics
 
-**7023 papers** across **26 categories**.  
+**7013 papers** across **26 categories**.  
 Sources: **arXiv** 586 (8%).  
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-|
-| processes | **3038** | 1022 | ████████████ |
-| materials | **2010** | 592 | ████████░░░░ |
+| processes | **3037** | 1022 | ████████████ |
+| materials | **2009** | 591 | ████████░░░░ |
 | part-quality | **424** | 122 | ██░░░░░░░░░░ |
-| generative-design | **385** | 94 | ██░░░░░░░░░░ |
-| fdm-process | **195** | 191 | █░░░░░░░░░░░ |
-| slicing | **138** | 49 | █░░░░░░░░░░░ |
-| print-farm | **131** | 75 | █░░░░░░░░░░░ |
+| generative-design | **384** | 93 | ██░░░░░░░░░░ |
+| fdm-process | **194** | 191 | █░░░░░░░░░░░ |
+| slicing | **135** | 48 | █░░░░░░░░░░░ |
 | lattice-design | **130** | 125 | █░░░░░░░░░░░ |
+| print-farm | **130** | 74 | █░░░░░░░░░░░ |
 | survey | **130** | 122 | █░░░░░░░░░░░ |
 | topology-optimization | **104** | 102 | █░░░░░░░░░░░ |
 | composites | **56** | 54 | █░░░░░░░░░░░ |
-| fleet-management | **52** | 51 | █░░░░░░░░░░░ |
-| defects | **46** | 43 | █░░░░░░░░░░░ |
+| fleet-management | **51** | 50 | █░░░░░░░░░░░ |
+| defects | **45** | 42 | █░░░░░░░░░░░ |
 | printers | **45** | 21 | █░░░░░░░░░░░ |
 | sla-dlp | **25** | 24 | █░░░░░░░░░░░ |
 | applications | **23** | 4 | █░░░░░░░░░░░ |
@@ -57,9 +57,9 @@ Sources: **arXiv** 586 (8%).
 | 2021 | 3 | █░░░░░░░░░░░ |
 | 2022 | 1 | █░░░░░░░░░░░ |
 | 2023 | 453 | ██░░░░░░░░░░ |
-| 2024 | 1825 | ████████░░░░ |
-| 2025 | 1976 | █████████░░░ |
-| 2026 | 2746 | ████████████ |
+| 2024 | 1823 | ████████░░░░ |
+| 2025 | 1974 | █████████░░░ |
+| 2026 | 2740 | ████████████ |
 
 ### Momentum (hottest categories)
 
@@ -67,13 +67,13 @@ Sources: **arXiv** 586 (8%).
 |----------|-------|------|--------|-------|
 | Survey | 130 | 10.2/mo | 94% | 12194 |
 | Topology Optimization | 104 | 8.5/mo | 98% | 10198 |
-| Fdm Process | 195 | 15.9/mo | 98% | 9548 |
+| Fdm Process | 194 | 15.9/mo | 98% | 9548 |
 | Lattice Design | 130 | 10.4/mo | 96% | 6246 |
-| Fleet Management | 52 | 4.2/mo | 98% | 5098 |
+| Fleet Management | 51 | 4.2/mo | 98% | 4998 |
 | Composites | 56 | 4.5/mo | 96% | 2696 |
-| Defects | 46 | 3.6/mo | 94% | 1427 |
+| Defects | 45 | 3.5/mo | 93% | 1393 |
 | Infill | 19 | 1.4/mo | 90% | 840 |
-| Print Farm | 131 | 6.2/mo | 57% | 199 |
+| Print Farm | 130 | 6.2/mo | 57% | 196 |
 | Printers | 45 | 1.8/mo | 47% | 180 |
 | Calibration | 2 | 0.2/mo | 100% | 100 |
 | Post Processing | 1 | 0.1/mo | 100% | 100 |
@@ -82,10 +82,10 @@ Sources: **arXiv** 586 (8%).
 | Toolpath | 2 | 0.2/mo | 100% | 100 |
 | Sla Dlp | 25 | 2.0/mo | 96% | 96 |
 | Application | 18 | 1.4/mo | 94% | 94 |
-| Slicing | 138 | 4.1/mo | 36% | 64 |
-| Processes | 3038 | 85.2/mo | 34% | 44 |
-| Materials | 2010 | 49.3/mo | 30% | 19 |
-| Generative Design | 385 | 7.8/mo | 24% | 5 |
+| Slicing | 135 | 4.0/mo | 36% | 69 |
+| Processes | 3037 | 85.2/mo | 34% | 44 |
+| Materials | 2009 | 49.2/mo | 29% | 19 |
+| Generative Design | 384 | 7.8/mo | 24% | 4 |
 | Part Quality | 424 | 10.2/mo | 29% | 4 |
 | Applications | 23 | 0.3/mo | 17% | -26 |
 | Evaluation | 17 | 0.1/mo | 6% | -44 |
@@ -99,9 +99,9 @@ Sources: **arXiv** 586 (8%).
 | calibration | 135 | 1.3 |
 | toolpath | 57 | 1.25 |
 | layer adhesion | 55 | 1.17 |
-| lattice | 340 | 0.9 |
-| infill | 285 | 0.88 |
-| additive manufacturing | 1082 | 0.87 |
+| lattice | 339 | 0.9 |
+| infill | 283 | 0.88 |
+| additive manufacturing | 1077 | 0.87 |
 | topology optimization | 191 | 0.83 |
 
 ### Top venues

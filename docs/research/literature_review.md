@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2027-01-02  
-**Corpus:** 7,023 papers across 26 categories
+**Corpus:** 7,013 papers across 26 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Processes | 3038 |
-| 2 | Materials & Filaments | 2010 |
+| 1 | Processes | 3037 |
+| 2 | Materials & Filaments | 2009 |
 | 3 | Part Quality & Strength | 424 |
-| 4 | Generative Design | 385 |
-| 5 | FDM/FFF Process | 195 |
-| 6 | Slicing & Toolpath | 138 |
-| 7 | Print Farms & Automation | 131 |
+| 4 | Generative Design | 384 |
+| 5 | FDM/FFF Process | 194 |
+| 6 | Slicing & Toolpath | 135 |
+| 7 | Print Farms & Automation | 130 |
 | 8 | Surveys | 130 |
 
 **Time span:** 1968–2026 (median year 2019)
-**Dominant aspects:** FDM/FFF Process (2817), Polymers & Filaments (2045), SLA & DLP (450)
+**Dominant aspects:** FDM/FFF Process (2811), Polymers & Filaments (2044), SLA & DLP (450)
 
 ---
 
@@ -31,13 +31,13 @@
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Survey | 130 | 122 | 1 | +12100% | 94% | 10.2 |
 | Topology Optimization | 104 | 102 | 1 | +10100% | 98% | 8.5 |
-| Fdm Process | 195 | 191 | 2 | +9450% | 98% | 15.9 |
+| Fdm Process | 194 | 191 | 2 | +9450% | 98% | 15.9 |
 | Lattice Design | 130 | 125 | 2 | +6150% | 96% | 10.4 |
-| Fleet Management | 52 | 51 | 1 | +5000% | 98% | 4.2 |
+| Fleet Management | 51 | 50 | 1 | +4900% | 98% | 4.2 |
 | Composites | 56 | 54 | 2 | +2600% | 96% | 4.5 |
-| Defects | 46 | 43 | 3 | +1333% | 94% | 3.6 |
+| Defects | 45 | 42 | 3 | +1300% | 93% | 3.5 |
 | Infill | 19 | 17 | 2 | +750% | 90% | 1.4 |
-| Print Farm | 131 | 75 | 31 | +142% | 57% | 6.2 |
+| Print Farm | 130 | 74 | 31 | +139% | 57% | 6.2 |
 | Printers | 45 | 21 | 9 | +133% | 47% | 1.8 |
 | Calibration | 2 | 2 | 0 | — | 100% | 0.2 |
 | Post Processing | 1 | 1 | 0 | — | 100% | 0.1 |
@@ -64,7 +64,7 @@
 
 ### Processes (`processes`)
 
-**Corpus size:** 3038 papers
+**Corpus size:** 3037 papers
 
 **Recent papers:**
 
@@ -76,7 +76,7 @@
 
 ### Materials & Filaments (`materials`)
 
-**Corpus size:** 2010 papers
+**Corpus size:** 2009 papers
 
 **Recent papers:**
 
@@ -100,7 +100,7 @@
 
 ### Generative Design (`generative-design`)
 
-**Corpus size:** 385 papers
+**Corpus size:** 384 papers
 
 **Recent papers:**
 
@@ -112,7 +112,7 @@
 
 ### FDM/FFF Process (`fdm-process`)
 
-**Corpus size:** 195 papers
+**Corpus size:** 194 papers
 
 **Recent papers:**
 
@@ -124,7 +124,7 @@
 
 ### Slicing & Toolpath (`slicing`)
 
-**Corpus size:** 138 papers
+**Corpus size:** 135 papers
 
 **Recent papers:**
 
@@ -136,7 +136,7 @@
 
 ### Print Farms & Automation (`print-farm`)
 
-**Corpus size:** 131 papers
+**Corpus size:** 130 papers
 
 **Recent papers:**
 
@@ -196,25 +196,13 @@
 
 ### Fleet Management (`fleet-management`)
 
-**Corpus size:** 52 papers
+**Corpus size:** 51 papers
 
 **Recent papers:**
 
 - [2026-12] Cross-scale modeling of β grain growth in directed energy deposited TC4-DT titanium alloy — https://doi.org/10.1108/rpj-06-2026-0379
 - [2026-12] Feed the Hungriest Robot First, but Not All at Once: De-synchronising Uploads for Robot Fleets  — https://arxiv.org/abs/2612.03963v1
 - [2026-12] Design, analysis, and implementation of ZER0: A low-cost, modular autonomous mobile robot vacuu — https://doi.org/10.11591/ijra.v15i4.pp902-912
-
----
-
-### Defects & Detection (`defects`)
-
-**Corpus size:** 46 papers
-
-**Recent papers:**
-
-- [2026-12] Artificial intelligence in additive manufacturing: applications, challenges, and perspectives — https://doi.org/10.1117/12.3121605
-- [2026-12] Research Progress in Deep Learning-Based Pore Defect Detection for Laser Powder Bed Fusion — https://doi.org/10.70267/cai.v3n7.104120
-- [2026-12] Evaluating Machine Tools for “Out-of-the-Box” AI Readiness: A Carbon Fiber-Reinforced Polymer ( — https://doi.org/10.3390/jmmp10120554
 
 ---
 
@@ -227,6 +215,18 @@
 - [2026-12] A Simulation Framework for Evaluating Deep-Sea Nodule Collection Using Digital Asset Decoupling — https://arxiv.org/abs/2612.05073
 - [2026-12] Supervise, Intervene, Improve: Interface Design for Human Oversight of Multiple Autonomous Robo — https://arxiv.org/abs/2612.02316
 - [2026-12] Development of a Web-Based Platform for Detecting and Classifying 3D Printing Defects Using Art — https://doi.org/10.5281/zenodo.25325489
+
+---
+
+### Defects & Detection (`defects`)
+
+**Corpus size:** 45 papers
+
+**Recent papers:**
+
+- [2026-12] Artificial intelligence in additive manufacturing: applications, challenges, and perspectives — https://doi.org/10.1117/12.3121605
+- [2026-12] Research Progress in Deep Learning-Based Pore Defect Detection for Laser Powder Bed Fusion — https://doi.org/10.70267/cai.v3n7.104120
+- [2026-12] Evaluating Machine Tools for “Out-of-the-Box” AI Readiness: A Carbon Fiber-Reinforced Polymer ( — https://doi.org/10.3390/jmmp10120554
 
 ---
 
