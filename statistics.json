@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 7015,
+    "total_papers": 7023,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 26,
@@ -11,7 +11,7 @@
       "empty_cells": 539
     },
     "analysis_window": {
-      "last_12m_start": "2025-12"
+      "last_12m_start": "2026-01"
     }
   },
   "by_category": {
@@ -30,9 +30,9 @@
     "method": 4,
     "part-quality": 424,
     "post-processing": 1,
-    "print-farm": 130,
-    "printers": 44,
-    "processes": 3032,
+    "print-farm": 131,
+    "printers": 45,
+    "processes": 3038,
     "quality-control": 12,
     "sla-dlp": 25,
     "slicing": 138,
@@ -48,7 +48,7 @@
     "composites": 247,
     "defects": 313,
     "dfam": 10,
-    "fdm-process": 2813,
+    "fdm-process": 2817,
     "firmware": 7,
     "fleet-management": 32,
     "hybrid": 25,
@@ -58,11 +58,11 @@
     "maker-application": 15,
     "medical-application": 8,
     "non-agentic": 18,
-    "polymer-materials": 2043,
+    "polymer-materials": 2045,
     "post-processing": 158,
     "quality-control": 86,
     "resin-materials": 18,
-    "sla-dlp": 448,
+    "sla-dlp": 450,
     "strength": 35,
     "supports": 52,
     "survey": 15,
@@ -86,12 +86,12 @@
     "2023": 453,
     "2024": 1825,
     "2025": 1976,
-    "2026": 2738
+    "2026": 2746
   },
   "by_cell": {
-    "processes/fdm-process": 2493,
+    "processes/fdm-process": 2495,
     "materials/polymer-materials": 1760,
-    "processes/sla-dlp": 395,
+    "processes/sla-dlp": 397,
     "part-quality/defects": 288,
     "materials/composites": 225,
     "generative-design/topology-optimization": 207,
@@ -134,24 +134,24 @@
     "defects/fdm-process": 9,
     "sla-dlp/sla-dlp": 9,
     "applications/medical-application": 8,
+    "processes/polymer-materials": 8,
     "materials/fdm-process": 8,
     "survey/hybrid": 8,
     "lattice-design/post-processing": 7,
     "composites/composites": 7,
     "printers/firmware": 6,
-    "processes/polymer-materials": 6,
     "part-quality/fdm-process": 6,
     "topology-optimization/post-processing": 6,
     "lattice-design/composites": 6,
     "quality-control/polymer-materials": 6,
     "composites/sla-dlp": 6,
+    "print-farm/fdm-process": 5,
     "slicing/fdm-process": 5,
     "generative-design/polymer-materials": 5,
     "lattice-design/infill": 5,
     "defects/tolerances": 5,
     "print-farm/dfam": 4,
     "print-farm/polymer-materials": 4,
-    "print-farm/fdm-process": 4,
     "survey/tolerances": 4,
     "survey/sla-dlp": 4,
     "topology-optimization/lattice-design": 4,
@@ -168,6 +168,7 @@
     "print-farm/defects": 2,
     "print-farm/topology-optimization": 2,
     "print-farm/post-processing": 2,
+    "printers/fdm-process": 2,
     "fdm-process/kinematics": 2,
     "fdm-process/maker-application": 2,
     "toolpath/sla-dlp": 2,
@@ -200,7 +201,6 @@
     "generative-design/post-processing": 1,
     "generative-design/fdm-process": 1,
     "part-quality/quality-control": 1,
-    "printers/fdm-process": 1,
     "print-farm/toolpath": 1,
     "fdm-process/defects": 1,
     "fdm-process/supports": 1,
@@ -230,31 +230,31 @@
   "emerging_themes_12m": [
     {
       "keyword": "calibration",
-      "papers": 139
+      "papers": 135
     },
     {
       "keyword": "toolpath",
-      "papers": 61
+      "papers": 57
     },
     {
       "keyword": "layer adhesion",
-      "papers": 61
-    },
-    {
-      "keyword": "infill",
-      "papers": 311
+      "papers": 55
     },
     {
       "keyword": "lattice",
-      "papers": 358
+      "papers": 340
+    },
+    {
+      "keyword": "infill",
+      "papers": 285
     },
     {
       "keyword": "additive manufacturing",
-      "papers": 1160
+      "papers": 1082
     },
     {
       "keyword": "topology optimization",
-      "papers": 199
+      "papers": 191
     }
   ],
   "momentum": [
@@ -285,11 +285,11 @@
       "name": "Fdm Process",
       "total": 195,
       "recent": 191,
-      "prior": 3,
-      "growth_pct": 6266.7,
+      "prior": 2,
+      "growth_pct": 9450.0,
       "recent_share": 0.979,
       "papers_per_month": 15.9,
-      "score": 6364.6
+      "score": 9547.9
     },
     {
       "id": "lattice-design",
@@ -328,12 +328,12 @@
       "id": "defects",
       "name": "Defects",
       "total": 46,
-      "recent": 44,
-      "prior": 2,
-      "growth_pct": 2100.0,
-      "recent_share": 0.957,
-      "papers_per_month": 3.7,
-      "score": 2195.7
+      "recent": 43,
+      "prior": 3,
+      "growth_pct": 1333.3,
+      "recent_share": 0.935,
+      "papers_per_month": 3.6,
+      "score": 1426.8
     },
     {
       "id": "infill",
@@ -349,24 +349,24 @@
     {
       "id": "print-farm",
       "name": "Print Farm",
-      "total": 130,
+      "total": 131,
       "recent": 75,
-      "prior": 30,
-      "growth_pct": 150.0,
-      "recent_share": 0.577,
+      "prior": 31,
+      "growth_pct": 141.9,
+      "recent_share": 0.573,
       "papers_per_month": 6.2,
-      "score": 207.7
+      "score": 199.2
     },
     {
       "id": "printers",
       "name": "Printers",
-      "total": 44,
-      "recent": 20,
-      "prior": 10,
-      "growth_pct": 100.0,
-      "recent_share": 0.455,
-      "papers_per_month": 1.7,
-      "score": 145.5
+      "total": 45,
+      "recent": 21,
+      "prior": 9,
+      "growth_pct": 133.3,
+      "recent_share": 0.467,
+      "papers_per_month": 1.8,
+      "score": 180.0
     },
     {
       "id": "calibration",
@@ -449,67 +449,67 @@
       "id": "slicing",
       "name": "Slicing",
       "total": 138,
-      "recent": 54,
-      "prior": 35,
-      "growth_pct": 54.3,
-      "recent_share": 0.391,
-      "papers_per_month": 4.5,
-      "score": 93.4
+      "recent": 49,
+      "prior": 38,
+      "growth_pct": 28.9,
+      "recent_share": 0.355,
+      "papers_per_month": 4.1,
+      "score": 64.4
     },
     {
       "id": "processes",
       "name": "Processes",
-      "total": 3032,
-      "recent": 1092,
-      "prior": 922,
-      "growth_pct": 18.4,
-      "recent_share": 0.36,
-      "papers_per_month": 91.0,
-      "score": 54.4
+      "total": 3038,
+      "recent": 1022,
+      "prior": 927,
+      "growth_pct": 10.2,
+      "recent_share": 0.336,
+      "papers_per_month": 85.2,
+      "score": 43.8
     },
     {
       "id": "materials",
       "name": "Materials",
       "total": 2010,
-      "recent": 642,
-      "prior": 659,
-      "growth_pct": -2.6,
-      "recent_share": 0.319,
-      "papers_per_month": 53.5,
-      "score": 29.3
-    },
-    {
-      "id": "part-quality",
-      "name": "Part Quality",
-      "total": 424,
-      "recent": 138,
-      "prior": 153,
-      "growth_pct": -9.8,
-      "recent_share": 0.325,
-      "papers_per_month": 11.5,
-      "score": 22.7
+      "recent": 592,
+      "prior": 661,
+      "growth_pct": -10.4,
+      "recent_share": 0.295,
+      "papers_per_month": 49.3,
+      "score": 19.1
     },
     {
       "id": "generative-design",
       "name": "Generative Design",
       "total": 385,
-      "recent": 98,
-      "prior": 129,
-      "growth_pct": -24.0,
-      "recent_share": 0.255,
-      "papers_per_month": 8.2,
-      "score": 1.5
+      "recent": 94,
+      "prior": 116,
+      "growth_pct": -19.0,
+      "recent_share": 0.244,
+      "papers_per_month": 7.8,
+      "score": 5.4
+    },
+    {
+      "id": "part-quality",
+      "name": "Part Quality",
+      "total": 424,
+      "recent": 122,
+      "prior": 162,
+      "growth_pct": -24.7,
+      "recent_share": 0.288,
+      "papers_per_month": 10.2,
+      "score": 4.1
     },
     {
       "id": "applications",
       "name": "Applications",
       "total": 23,
       "recent": 4,
-      "prior": 9,
-      "growth_pct": -55.6,
+      "prior": 7,
+      "growth_pct": -42.9,
       "recent_share": 0.174,
       "papers_per_month": 0.3,
-      "score": -38.2
+      "score": -25.5
     },
     {
       "id": "evaluation",
@@ -526,12 +526,12 @@
       "id": "surveys",
       "name": "Surveys",
       "total": 14,
-      "recent": 2,
-      "prior": 7,
-      "growth_pct": -71.4,
-      "recent_share": 0.143,
-      "papers_per_month": 0.2,
-      "score": -57.1
+      "recent": 1,
+      "prior": 8,
+      "growth_pct": -87.5,
+      "recent_share": 0.071,
+      "papers_per_month": 0.1,
+      "score": -80.4
     },
     {
       "id": "method",
@@ -623,13 +623,13 @@
       "2023": 2,
       "2024": 23,
       "2025": 31,
-      "2026": 74
+      "2026": 75
     },
     "printers": {
       "2023": 5,
       "2024": 10,
       "2025": 9,
-      "2026": 20
+      "2026": 21
     },
     "processes": {
       "1968": 1,
@@ -641,7 +641,7 @@
       "2023": 224,
       "2024": 858,
       "2025": 927,
-      "2026": 1016
+      "2026": 1022
     },
     "quality-control": {
       "2026": 12
@@ -685,58 +685,58 @@
   "keyword_bursts": [
     {
       "keyword": "calibration",
-      "recent": 139,
-      "total": 264,
-      "burst_score": 1.28,
-      "recent_share": 0.0481
+      "recent": 135,
+      "total": 265,
+      "burst_score": 1.3,
+      "recent_share": 0.0492
     },
     {
       "keyword": "toolpath",
-      "recent": 61,
+      "recent": 57,
       "total": 117,
-      "burst_score": 1.26,
-      "recent_share": 0.0211
+      "burst_score": 1.25,
+      "recent_share": 0.0208
     },
     {
       "keyword": "layer adhesion",
-      "recent": 61,
+      "recent": 55,
       "total": 120,
-      "burst_score": 1.23,
-      "recent_share": 0.0211
-    },
-    {
-      "keyword": "infill",
-      "recent": 311,
-      "total": 826,
-      "burst_score": 0.91,
-      "recent_share": 0.1075
+      "burst_score": 1.17,
+      "recent_share": 0.02
     },
     {
       "keyword": "lattice",
-      "recent": 358,
+      "recent": 340,
       "total": 966,
       "burst_score": 0.9,
       "recent_share": 0.1238
     },
     {
+      "keyword": "infill",
+      "recent": 285,
+      "total": 827,
+      "burst_score": 0.88,
+      "recent_share": 0.1038
+    },
+    {
       "keyword": "additive manufacturing",
-      "recent": 1160,
-      "total": 3176,
-      "burst_score": 0.89,
-      "recent_share": 0.4011
+      "recent": 1082,
+      "total": 3179,
+      "burst_score": 0.87,
+      "recent_share": 0.394
     },
     {
       "keyword": "topology optimization",
-      "recent": 199,
+      "recent": 191,
       "total": 589,
-      "burst_score": 0.82,
-      "recent_share": 0.0688
+      "burst_score": 0.83,
+      "recent_share": 0.0696
     }
   ],
   "source_breakdown": {
     "arxiv": 586,
-    "doi": 6157,
-    "other": 272
+    "doi": 6163,
+    "other": 274
   },
   "venues": [
     {

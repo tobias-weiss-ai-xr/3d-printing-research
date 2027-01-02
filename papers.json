@@ -1572,6 +1572,112 @@
   "venue": "ACS Omega"
  },
  {
+  "title": "Fused Deposition Modeling for Lunar Regolith",
+  "date": "2026-12",
+  "url": "https://doi.org/10.3724/j.issn.2096-9287.2026.20250110",
+  "category": "processes",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Mingqi Sun",
+   "Honglun Yang",
+   "Biao Xie"
+  ],
+  "abstract": "To address the requirements of high-performance rapid prototyping of lunar regolith, a method of lunar regolith modelling based on fused deposition modeling was prosposed. In view of the requirements of the molding process and engineering constraints, the scheme design of the lunar regolith fused deposition modeling device was carried out. By establishing a simulation model of the coupling of computational fluid dynamics and heat transfer, the sedimentary flow and phase transition behavior in the process of lunar regolith formation were numerically simulated. The simulation results show that in the temperature range of 1223 ℃ to 1323 ℃, the molten lunar soil has good fluidity and constraints, capable of realize continuous deposition molding, which verifies the feasibility of the method. When the movement rate of the forming platform was less than 6 mm/s, there is no significant change in the deposition line width, and the maximum value was 12.5 mm. As the movement rate increased, the line width showed a downward trend, reaching a minimum of 4 mm at 30 mm/s. The forming rate is determined by the line width and the movement rate of the forming platform, and the molding rate can reach a maximum of 1 000 mm3/s when the moving rate is 20 mm/s.",
+  "venue": "Journal of Deep Space of Exploration"
+ },
+ {
+  "title": "Methods for Constructing Multi-Response Prediction Models for Fused Deposition Modeling Processes",
+  "date": "2026-12",
+  "url": "https://pinnaclepubs.com/index.php/EJET/article/view/1512",
+  "category": "processes",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Guangyao Zhou"
+  ],
+  "abstract": "Accurate characterization of how process parameters affect printing time and energy consumption in fused deposition modeling (FDM) remains challenging with small samples. Using L18 orthogonal-array experiments on polylactic acid (PLA) with layer height, infill density, printing speed, and extrusion temperature as inputs, this study develops a Gaussian process regression (GPR) model to predict printing time and energy consumption, benchmarking it against multiple linear regression (MLR) and support vector regression (SVR). An influential observation, identified via studentized residuals and Cook’s distance, was removed from MLR and SVR training sets, whereas GPR utilized all 18 runs and was evaluated on the 17-run subset. GPR selected its kernel and input space from discrete candidates, quantifying factor relevance through automatic relevance determination (ARD) length scales, while MLR and SVR were configured via systematic candidate and grid searches. GPR achieved leave-one-out coefficients of determination of 0.9767 for printing time and 0.9766 for energy consumption, with root mean square errors of 3.86 min and 0.0059 kWh. These errors were 45% and 31% lower than MLR, and 40% and 26% lower than SVR, respectively, with all relative errors within ±20%. MLR standardized coefficients showed layer height and printing speed as dominant negative factors, and infill density as the main positive factor, while GPR ARD length scales revealed extrusion temperature's predominantly nonlinear influence. This framework provides a reference for rapid FDM build time and energy consumption estimation, and process-window screening.",
+  "venue": "European Journal of Engineering and Technologies"
+ },
+ {
+  "title": "Recent Advances in Sustainable 3D Printing Using Glycerol-derived Photopolymer Resins: A Review",
+  "date": "2026-12",
+  "url": "https://jjc.yu.edu.jo/index.php/jjc/article/view/977",
+  "category": "processes",
+  "subcategory": "sla-dlp",
+  "authors": [
+   "O’Brien Zakumi Obed",
+   "Taofik Olatunde Uthman",
+   "Serdar Surgun"
+  ],
+  "abstract": "The shift toward sustainable 3D printing has led to growing interest in bio-based photopolymer resins for vat photopolymerization. Glycerol, a renewable by-product of biodiesel production, offers chemical versatility, biocompatibility, and ready availability for this purpose. This review assesses recent developments in the use of glycerol derivatives in resin formulations for vat polymerization based on multiple indexed academic databases over the last ten years (2015-2025). The findings indicate that glycerol derivatives can be effectively incorporated into photopolymer resin systems, with some modifications, to exhibit a wider range of tensile strength (17.8 MPa up to 190 MPa), higher elongation at break (up to 809.3%), lower viscosity suitable for printing (258 mPa·s), lower glass transition temperatures (-11°C to 40°C), and reduced volumetric shrinkage (up to 50%). These enhancements are attributed to the multifunctional hydroxyl groups present in glycerol-based structures, which contribute to more uniform polymer networks. The modification of glycerol with other bio-based monomers through novel crosslinking strategies has shown potential to significantly improve the overall sustainability profile of 3D printing. Future research should focus on refining resin formulations, improving printing fidelity, and expanding the applicability of glycerol-derived resins in industrial settings",
+  "venue": "Jordan Journal of Chemistry"
+ },
+ {
+  "title": "Emerging Role of Liquid Resin in 3D Printing for Prosthodontic Applications: A Narrative Review",
+  "date": "2026-12",
+  "url": "https://doi.org/10.18231/j.ajohas.16664.1798449187",
+  "category": "processes",
+  "subcategory": "polymer-materials",
+  "authors": [
+   "Shashi Bala",
+   "Devendra Chopra",
+   "Abhishek Gaur"
+  ],
+  "abstract": "Digital dentistry has significantly advanced prosthodontic practice, with three-dimensional (3D) printing emerging as a transformative technology. Liquid photopolymer resins used in additive manufacturing have gained prominence due to their precision and versatility. The aim of this review is to evaluate the properties, clinical applications, advantages, and limitations of liquid resin materials used in 3D printing for prosthodontic applications. A narrative literature review was conducted using electronic databases including PubMed, Google Scholar, and Scopus to identify relevant English-language publications between 2010 and 2025. Articles were selected based on their relevance to resin-based 3D printing materials and prosthodontic applications. Resin-based 3D printing technologies demonstrated high accuracy, excellent surface detail, and reduced fabrication time compared to conventional methods. These materials are widely utilized in the fabrication of dental models, provisional restorations, surgical guides, and complete dentures. Improved workflow efficiency and integration into digital protocols were consistently observed. However, limitations such as suboptimal mechanical properties, potential dimensional instability, and concerns regarding long-term biocompatibility remain. Liquid resin-based additive manufacturing shows considerable potential in prosthodontics by enhancing precision and efficiency. Nevertheless, further long-term clinical studies are required to establish durability, safety, and reliability for routine clinical application.",
+  "venue": "Asian Journal of Oral Health and Allied Sciences"
+ },
+ {
+  "title": "Revealing the effect of 3D-printed photopolymer packaging materials on the preservation of food products",
+  "date": "2026-12",
+  "url": "https://doi.org/10.15587/1729-4061.2026.383121",
+  "category": "processes",
+  "subcategory": "polymer-materials",
+  "authors": [
+   "Аліна Ткаченко",
+   "Yurii S. Matviienko",
+   "Elena Goryachova"
+  ],
+  "abstract": "This study investigates the process of storing food products in packaging manufactured by 3D printing based on Anycubic Plant-Based Resin photopolymer resin made from soybean oil. The task addressed relates to the insufficient amount of experimental data on the capability of 3D-printed photopolymer packaging based on plant raw materials to preserve the quality of food products compared to conventional packaging. The packaging design was modeled in the Onshape CAD environment and manufactured by photopolymer 3D printing on a Creality HALO-MAGE 8K Pro printer. The tensile and mechanical characteristics of packaging materials were determined; their microstructure and changes after 10 days of contact with distilled water, 9% acetic acid solution, 0.5% HCl solution, 5% baking soda solution, and 0.1 N NaOH solution were studied. After exposure in model environments, no significant structural changes in the samples were detected. The preservation of various products: oranges, marmalade, sausages, and pickles was assessed by organoleptic indicators of appearance, consistency, color, smell, and taste. The highest stability in terms of microbiological parameters during storage was found for marmalade. For sausages, a significant deterioration in organoleptic characteristics was observed on the eighth day, regardless of the type of packaging. In oranges, the level of QMAFAnM in the designed packaging was lower than in PET packaging: 1.6 × 104 CFU/g versus 6.5 × 104 CFU/g on the eighth day. For marmalade, the amount of QMAFAnM remained practically unchanged in the studied packaging options. A feature of the results is the comparison of experimental data on the preservation of various food products. The practical significance of the results relates to the possibility of their implementation for further design of packaging prototypes",
+  "venue": "Eastern-European Journal of Enterprise Technologies"
+ },
+ {
+  "title": "Numerical Optimization and Fabrication Challenges of a Micromixer via Digital Light Processing 3D Printing",
+  "date": "2026-12",
+  "url": "https://doi.org/10.55549/epstem.1710",
+  "category": "processes",
+  "subcategory": "sla-dlp",
+  "authors": [
+   "Issam Fourar",
+   "Farouk Laidoudi",
+   "Kamel Chadi"
+  ],
+  "abstract": "Micromixers are essential components of microfluidic and lab-on-a-chip systems, where precise geometric control is required to achieve efficient fluid mixing. This study presents the numerical optimization and experimental fabrication of a passive micromixer using Digital Light Processing (DLP) 3D printing. Computational fluid dynamics (CFD) simulations were performed to evaluate different geometrical configurations and optimize the arrangement of internal vortex generators. The optimized design achieved a mixing index of up to 99.5%, demonstrating significant improvement compared with a conventional T-micromixer. The optimized geometry was subsequently fabricated using a DLP 3D printer and UV-curable photopolymer resin. Despite the excellent numerical performance, several fabrication defects prevented reliable operation of the printed device. The most critical issue was blockage of enclosed microchannels caused by trapped uncured resin and subsequent over-curing. In addition, thin structural features exhibited warping, while severe inter-layer delamination occurred during the printing and peeling processes. These results demonstrate that numerical optimization alone is insufficient to ensure successful fabrication of complex microfluidic devices. The study highlights the need to incorporate manufacturing constraints and optimize printing parameters to achieve functional 3D-printed micromixers",
+  "venue": "The Eurasia Proceedings of Science Technology Engineering and Mathematics"
+ },
+ {
+  "title": "A MULTI-PHYSICS MATHEMATICAL MODEL OF FDM 3D PRINTING: KINEMATIC, THERMAL, AND EXTRUSION SUBSYSTEMS VALIDATED WITH NEMA17 AND E3D-V6 HARDWARE PARAMETERS",
+  "date": "2026-12",
+  "url": "https://doi.org/10.46519/ij3dptdi.2001235",
+  "category": "printers",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Ebuzer Aygül"
+  ],
+  "abstract": "In additive manufacturing techniques, print quality/performance and equipment selection are key factors in product development. A mathematical model is needed to optimize these factors. In this study, a multi-physics mathematical model covering six sub-systems of a Fused Deposition Modeling (FDM) type 3D printer namely motion, dynamics, thermal, extrusion, layer formation, and material behavior was developed and validated. The validity of the proposed mathematical model was determined through a six-stage consistency check of parameters obtained from the actual datasheets of commonly used NEMA17 stepper motors and E3D-V6 hotend hardware in the literature. Analyses have shown that the motion and extrusion sub-models match the real hardware data with high accuracy. The thermal submodel yielded results with the same quantitative order as the heating data published by the manufacturer, although some deviation was attributed to convection and radiation losses that can occur under real engineering conditions. Although the shrinkage ratio calculated using the solid-state thermal expansion coefficient in the material tensile model was found to be above the actual shrinkage range reported in the literature, this indicates that component requires an additional calibration coefficient. In conclusion, this study numerically and graphically evaluates the consistency between theoretical FDM modeling in MATLAB (R2025b) and real hardware data; it systematically reveals which subsystems the model approximates the real behavior and which require additional calibration. The findings will provide a basis for simulation-based design and control algorithm development studies of low-cost FDM printers.",
+  "venue": "International Journal of 3D Printing Technologies and Digital Industry"
+ },
+ {
+  "title": "Smart Manufacturing in the Era of Industry 4.0",
+  "date": "2026-12",
+  "url": "https://doi.org/10.3390/books978-3-7258-9042-2",
+  "category": "print-farm",
+  "subcategory": "fdm-process",
+  "authors": [
+   "Enkhsaikhan Boldsaikhan"
+  ],
+  "abstract": "The Special Issue provides insights into recent advancements and innovations that enable smart manufacturing in the era of digital transformation. It contains high-quality contributions that demonstrate substantial advancements and novel applications, with emphasis on smart manufacturing and materials processing innovations. The contributions address the following topics of interest: • Artificial intelligence in manufacturing and materials processing; • Cyber–physical systems; • Industrial robotics and automation; • Digital engineering; • Digital twinning; • Additive manufacturing; • The Internet of Things (IoT); • Sensor fusion.",
+  "venue": "MDPI eBooks"
+ },
+ {
   "title": "Segmenting Geometric Textures of 3D Meshes",
   "date": "2026-11",
   "url": "https://arxiv.org/abs/2611.08897",

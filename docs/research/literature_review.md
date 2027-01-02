@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-31  
-**Corpus:** 7,015 papers across 26 categories
+**Generated:** 2027-01-02  
+**Corpus:** 7,023 papers across 26 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Processes | 3032 |
+| 1 | Processes | 3038 |
 | 2 | Materials & Filaments | 2010 |
 | 3 | Part Quality & Strength | 424 |
 | 4 | Generative Design | 385 |
 | 5 | FDM/FFF Process | 195 |
 | 6 | Slicing & Toolpath | 138 |
-| 7 | Print Farms & Automation | 130 |
+| 7 | Print Farms & Automation | 131 |
 | 8 | Surveys | 130 |
 
 **Time span:** 1968–2026 (median year 2019)
-**Dominant aspects:** FDM/FFF Process (2813), Polymers & Filaments (2043), SLA & DLP (448)
+**Dominant aspects:** FDM/FFF Process (2817), Polymers & Filaments (2045), SLA & DLP (450)
 
 ---
 
@@ -31,14 +31,14 @@
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Survey | 130 | 122 | 1 | +12100% | 94% | 10.2 |
 | Topology Optimization | 104 | 102 | 1 | +10100% | 98% | 8.5 |
-| Fdm Process | 195 | 191 | 3 | +6267% | 98% | 15.9 |
+| Fdm Process | 195 | 191 | 2 | +9450% | 98% | 15.9 |
 | Lattice Design | 130 | 125 | 2 | +6150% | 96% | 10.4 |
 | Fleet Management | 52 | 51 | 1 | +5000% | 98% | 4.2 |
 | Composites | 56 | 54 | 2 | +2600% | 96% | 4.5 |
-| Defects | 46 | 44 | 2 | +2100% | 96% | 3.7 |
+| Defects | 46 | 43 | 3 | +1333% | 94% | 3.6 |
 | Infill | 19 | 17 | 2 | +750% | 90% | 1.4 |
-| Print Farm | 130 | 75 | 30 | +150% | 58% | 6.2 |
-| Printers | 44 | 20 | 10 | +100% | 46% | 1.7 |
+| Print Farm | 131 | 75 | 31 | +142% | 57% | 6.2 |
+| Printers | 45 | 21 | 9 | +133% | 47% | 1.8 |
 | Calibration | 2 | 2 | 0 | — | 100% | 0.2 |
 | Post Processing | 1 | 1 | 0 | — | 100% | 0.1 |
 
@@ -64,7 +64,7 @@
 
 ### Processes (`processes`)
 
-**Corpus size:** 3032 papers
+**Corpus size:** 3038 papers
 
 **Recent papers:**
 
@@ -136,7 +136,7 @@
 
 ### Print Farms & Automation (`print-farm`)
 
-**Corpus size:** 130 papers
+**Corpus size:** 131 papers
 
 **Recent papers:**
 
@@ -220,7 +220,7 @@
 
 ### Printers & Firmware (`printers`)
 
-**Corpus size:** 44 papers
+**Corpus size:** 45 papers
 
 **Recent papers:**
 
